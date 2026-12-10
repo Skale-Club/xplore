@@ -45,6 +45,7 @@
         },
         {
           "key": "learn-octocamo",
+          "image_url": "https://www.youtube.com/watch?v=aOfdsZaPzbY",
           "title": "Let OctoCamo adapt to cover",
           "title_i18n": {
             "en": "Let OctoCamo adapt to cover",
@@ -309,6 +310,7 @@
       "items": [
         {
           "key": "survive-haven-troopers",
+          "image_url": "https://www.youtube.com/watch?v=nne17ZsgKhI",
           "title": "Survive the Haven Trooper assault",
           "title_i18n": {
             "en": "Survive the Haven Trooper assault",
@@ -322,6 +324,7 @@
         },
         {
           "key": "keep-team-supported",
+          "image_url": "https://www.youtube.com/watch?v=t2e9t0W9FKs",
           "title": "Keep the team supported",
           "title_i18n": {
             "en": "Keep the team supported",
@@ -529,6 +532,7 @@
         },
         {
           "key": "defeat-laughing-octopus",
+          "image_url": "https://www.youtube.com/watch?v=BKHuNE5AWUU",
           "title": "Complete the armored encounter",
           "title_i18n": {
             "en": "Complete the armored encounter",
@@ -542,6 +546,7 @@
         },
         {
           "key": "finish-laughing-beauty",
+          "image_url": "https://www.youtube.com/watch?v=cOlX7qBOEZE",
           "title": "Complete the second phase",
           "title_i18n": {
             "en": "Complete the second phase",
@@ -596,6 +601,7 @@
         },
         {
           "key": "compare-footprint-trails",
+          "image_url": "https://www.youtube.com/watch?v=Fb5Prfrb9TU",
           "title": "Compare the footprint trails",
           "title_i18n": {
             "en": "Compare the footprint trails",
@@ -772,6 +778,7 @@
         },
         {
           "key": "follow-resistance-discreetly",
+          "image_url": "https://www.youtube.com/watch?v=lN_yjuDVC4M",
           "title": "Follow the resistance member discreetly",
           "title_i18n": {
             "en": "Follow the resistance member discreetly",
@@ -852,6 +859,7 @@
         },
         {
           "key": "cover-motorcycle-route",
+          "image_url": "https://www.youtube.com/watch?v=zXrD2QiJQQU",
           "title": "Cover the motorcycle route",
           "title_i18n": {
             "en": "Cover the motorcycle route",
@@ -878,6 +886,7 @@
         },
         {
           "key": "track-raging-raven",
+          "image_url": "https://www.youtube.com/watch?v=XWAp-_0_QMw",
           "title": "Track Raging Raven around the tower",
           "title_i18n": {
             "en": "Track Raging Raven around the tower",
@@ -891,6 +900,7 @@
         },
         {
           "key": "complete-raven-phases",
+          "image_url": "https://www.youtube.com/watch?v=drDGOo00c5k",
           "title": "Complete both tower battle phases",
           "title_i18n": {
             "en": "Complete both tower battle phases",
@@ -1041,6 +1051,7 @@
         },
         {
           "key": "track-crying-wolf",
+          "image_url": "https://www.youtube.com/watch?v=D2QP0j8yloI",
           "title": "Track Crying Wolf in the snow",
           "title_i18n": {
             "en": "Track Crying Wolf in the snow",
@@ -1072,6 +1083,7 @@
         },
         {
           "key": "complete-wolf-phases",
+          "image_url": "https://www.youtube.com/watch?v=8Z55qt4KCF4",
           "title": "Complete both snowfield battle phases",
           "title_i18n": {
             "en": "Complete both snowfield battle phases",
@@ -1121,6 +1133,7 @@
         },
         {
           "key": "resolve-vamp-encounter",
+          "image_url": "https://www.youtube.com/watch?v=johHSdaVG2k",
           "title": "Resolve the Vamp encounter",
           "title_i18n": {
             "en": "Resolve the Vamp encounter",
@@ -1178,6 +1191,7 @@
         },
         {
           "key": "win-rex-ray-duel",
+          "image_url": "https://www.youtube.com/watch?v=_aV0_GvEGhk",
           "title": "Win the REX versus RAY duel",
           "title_i18n": {
             "en": "Win the REX versus RAY duel",
@@ -1245,6 +1259,7 @@
         },
         {
           "key": "pass-deck-patrols",
+          "image_url": "https://www.youtube.com/watch?v=eICVR-h0OwA",
           "title": "Pass the deck patrols",
           "title_i18n": {
             "en": "Pass the deck patrols",
@@ -1333,6 +1348,7 @@
         },
         {
           "key": "resolve-screaming-mantis",
+          "image_url": "https://www.youtube.com/watch?v=8D3YKj2L5AU",
           "title": "Resolve Screaming Mantis's defense",
           "title_i18n": {
             "en": "Resolve Screaming Mantis's defense",
@@ -1400,6 +1416,7 @@
         },
         {
           "key": "cross-microwave-corridor",
+          "image_url": "https://www.youtube.com/watch?v=mdjLBYxAcUI",
           "title": "Cross the hazardous corridor",
           "title_i18n": {
             "en": "Cross the hazardous corridor",
@@ -1431,6 +1448,7 @@
         },
         {
           "key": "win-final-duel",
+          "image_url": "https://www.youtube.com/watch?v=iCOxzBu0f48",
           "title": "Win the final duel",
           "title_i18n": {
             "en": "Win the final duel",
@@ -1519,6 +1537,7 @@
         },
         {
           "key": "configure-drebin-attachment",
+          "image_url": "https://www.youtube.com/watch?v=NjUXrmB1cvc",
           "title": "Test a Drebin weapon attachment",
           "title_i18n": {
             "en": "Test a Drebin weapon attachment",
@@ -1569,6 +1588,7 @@
       "items": [
         {
           "key": "collect-five-battle-dolls",
+          "image_url": "https://www.youtube.com/watch?v=hJEKuek7j18",
           "title": "Collect the five battle dolls",
           "title_i18n": {
             "en": "Collect the five battle dolls",
@@ -1582,6 +1602,7 @@
         },
         {
           "key": "collect-ipod-tracks",
+          "image_url": "https://www.youtube.com/watch?v=yCaczMeKN00",
           "title": "Complete the required iPod track collection",
           "title_i18n": {
             "en": "Complete the required iPod track collection",
@@ -1595,6 +1616,7 @@
         },
         {
           "key": "collect-weapon-catalog",
+          "image_url": "https://www.youtube.com/watch?v=Cl4l8BDNhuw",
           "title": "Complete the required weapon collection",
           "title_i18n": {
             "en": "Complete the required weapon collection",
@@ -1608,6 +1630,7 @@
         },
         {
           "key": "collect-ten-facecamos",
+          "image_url": "https://www.youtube.com/watch?v=-mBisYKFJoI",
           "title": "Collect ten qualifying FaceCamo types",
           "title_i18n": {
             "en": "Collect ten qualifying FaceCamo types",
@@ -1621,6 +1644,7 @@
         },
         {
           "key": "collect-forty-emblems",
+          "image_url": "https://www.youtube.com/watch?v=a_E91TwObEQ",
           "title": "Long-term goal: collect all forty emblems",
           "title_i18n": {
             "en": "Long-term goal: collect all forty emblems",

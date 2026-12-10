@@ -120,6 +120,7 @@
         },
         {
           "key": "cross-outer-perimeter",
+          "image_url": "https://www.youtube.com/watch?v=e-9R-HoR0XU",
           "title": "Cross the outer perimeter",
           "title_i18n": {
             "en": "Cross the outer perimeter",
@@ -133,6 +134,7 @@
         },
         {
           "key": "practice-quiet-interrogation",
+          "image_url": "https://www.youtube.com/watch?v=HdFnuD0B-wk",
           "title": "Question an isolated guard",
           "title_i18n": {
             "en": "Question an isolated guard",
@@ -159,6 +161,7 @@
         },
         {
           "key": "reunite-with-chico",
+          "image_url": "https://www.youtube.com/watch?v=BxJm5i7OhYo",
           "title": "Find Chico",
           "title_i18n": {
             "en": "Find Chico",
@@ -172,6 +175,7 @@
         },
         {
           "key": "carry-chico-to-safety",
+          "image_url": "https://www.youtube.com/watch?v=dZqb6d7WHxM",
           "title": "Move Chico to a safe position",
           "title_i18n": {
             "en": "Move Chico to a safe position",
@@ -226,6 +230,7 @@
         },
         {
           "key": "extract-chico",
+          "image_url": "https://www.youtube.com/watch?v=GWPUWkJQzi8",
           "title": "Extract Chico",
           "title_i18n": {
             "en": "Extract Chico",
@@ -288,6 +293,7 @@
         },
         {
           "key": "locate-paz",
+          "image_url": "https://www.youtube.com/watch?v=S0CQcUV2wD0",
           "title": "Locate Paz",
           "title_i18n": {
             "en": "Locate Paz",
@@ -319,6 +325,7 @@
         },
         {
           "key": "carry-paz-out",
+          "image_url": "https://www.youtube.com/watch?v=RdnXY-IJqWA",
           "title": "Carry Paz out of the compound",
           "title_i18n": {
             "en": "Carry Paz out of the compound",
@@ -332,6 +339,7 @@
         },
         {
           "key": "extract-paz",
+          "image_url": "https://www.youtube.com/watch?v=494uunKrvLQ",
           "title": "Complete the final pickup",
           "title_i18n": {
             "en": "Complete the final pickup",
@@ -381,6 +389,7 @@
         },
         {
           "key": "identify-eye-finger",
+          "image_url": "https://www.youtube.com/watch?v=V0UeoefZ_TE",
           "title": "Identify both targets",
           "title_i18n": {
             "en": "Identify both targets",
@@ -420,6 +429,7 @@
         },
         {
           "key": "extract-both-renegades",
+          "image_url": "https://www.youtube.com/watch?v=4ijqa_GRw4w",
           "title": "Try the live-extraction objective",
           "title_i18n": {
             "en": "Try the live-extraction objective",
@@ -462,6 +472,7 @@
       "items": [
         {
           "key": "start-operative-rescue",
+          "image_url": "https://www.youtube.com/watch?v=NlaV_geX4pk",
           "title": "Begin Intel Operative Rescue",
           "title_i18n": {
             "en": "Begin Intel Operative Rescue",
@@ -527,6 +538,7 @@
         },
         {
           "key": "try-pacifist-rescue",
+          "image_url": "https://www.youtube.com/watch?v=km5OvgzQUYs",
           "title": "Replay for a pacifist rescue",
           "title_i18n": {
             "en": "Replay for a pacifist rescue",
@@ -569,6 +581,7 @@
         },
         {
           "key": "ride-entry-truck",
+          "image_url": "https://www.youtube.com/watch?v=Ms_hxgiIWuM",
           "title": "Use the starting truck",
           "title_i18n": {
             "en": "Use the starting truck",
@@ -595,6 +608,7 @@
         },
         {
           "key": "recover-objective-recording",
+          "image_url": "https://www.youtube.com/watch?v=GPkgRVgrfrQ",
           "title": "Recover the objective recording",
           "title_i18n": {
             "en": "Recover the objective recording",
@@ -626,6 +640,7 @@
         },
         {
           "key": "investigate-second-recording",
+          "image_url": "https://www.youtube.com/watch?v=yYDVucydjD0",
           "title": "Investigate the additional recording",
           "title_i18n": {
             "en": "Investigate the additional recording",
@@ -676,6 +691,7 @@
         },
         {
           "key": "rescue-anti-air-prisoners",
+          "image_url": "https://www.youtube.com/watch?v=6KxcrFosSWc",
           "title": "Attempt the prisoner-rescue objective",
           "title_i18n": {
             "en": "Attempt the prisoner-rescue objective",
@@ -694,6 +710,7 @@
         },
         {
           "key": "destroy-required-emplacements",
+          "image_url": "https://www.youtube.com/watch?v=wGQcKIPeuQk",
           "title": "Destroy the required emplacements",
           "title_i18n": {
             "en": "Destroy the required emplacements",
@@ -757,6 +774,7 @@
         },
         {
           "key": "review-deja-vu-photographs",
+          "image_url": "https://www.youtube.com/watch?v=OhmVla9P2eU",
           "title": "Review the scene photographs",
           "title_i18n": {
             "en": "Review the scene photographs",
@@ -783,6 +801,7 @@
         },
         {
           "key": "recreate-all-seven-scenes",
+          "image_url": "https://www.youtube.com/watch?v=UW-3N84QF1s",
           "title": "Recreate all seven scenes",
           "title_i18n": {
             "en": "Recreate all seven scenes",
@@ -814,6 +833,7 @@
         },
         {
           "key": "try-deja-vu-hard",
+          "image_url": "https://www.youtube.com/watch?v=DKx-U1aWcVI",
           "title": "Revisit Déjà-Vu on Hard",
           "title_i18n": {
             "en": "Revisit Déjà-Vu on Hard",
@@ -851,6 +871,7 @@
         },
         {
           "key": "learn-bioroid-identification",
+          "image_url": "https://www.youtube.com/watch?v=uox1-HwnE7o",
           "title": "Learn the target-identification mechanic",
           "title_i18n": {
             "en": "Learn the target-identification mechanic",
@@ -869,6 +890,7 @@
         },
         {
           "key": "clear-jamais-vu-infiltration",
+          "image_url": "https://www.youtube.com/watch?v=5SERQ72Dh3A",
           "title": "Clear the infiltration objectives",
           "title_i18n": {
             "en": "Clear the infiltration objectives",
@@ -908,6 +930,7 @@
         },
         {
           "key": "replay-jamais-vu-cleanly",
+          "image_url": "https://www.youtube.com/watch?v=qLHoAVdTKo4",
           "title": "Replay Jamais Vu more cleanly",
           "title_i18n": {
             "en": "Replay Jamais Vu more cleanly",
@@ -932,6 +955,7 @@
       "items": [
         {
           "key": "collect-nine-xof-patches",
+          "image_url": "https://www.youtube.com/watch?v=iMj-Hqb6YQs",
           "title": "Collect all nine XOF patches",
           "title_i18n": {
             "en": "Collect all nine XOF patches",
@@ -963,6 +987,7 @@
         },
         {
           "key": "collect-main-mission-recordings",
+          "image_url": "https://www.youtube.com/watch?v=7yCOvxnFscg",
           "title": "Collect the main-mission recordings",
           "title_i18n": {
             "en": "Collect the main-mission recordings",
@@ -981,6 +1006,7 @@
         },
         {
           "key": "collect-side-op-recordings",
+          "image_url": "https://www.youtube.com/watch?v=LSzh3r9NnPg",
           "title": "Collect the Side Op recordings",
           "title_i18n": {
             "en": "Collect the Side Op recordings",
@@ -994,6 +1020,7 @@
         },
         {
           "key": "collect-extra-op-recordings",
+          "image_url": "https://www.youtube.com/watch?v=ms0XuBpvJFg",
           "title": "Collect the Extra Op recordings",
           "title_i18n": {
             "en": "Collect the Extra Op recordings",
@@ -1044,6 +1071,7 @@
       "items": [
         {
           "key": "rescue-execution-prisoner",
+          "image_url": "https://www.youtube.com/watch?v=D7qSS8Z1zsc",
           "title": "Rescue the threatened prisoner",
           "title_i18n": {
             "en": "Rescue the threatened prisoner",
@@ -1062,6 +1090,7 @@
         },
         {
           "key": "extract-prison-compound-captives",
+          "image_url": "https://www.youtube.com/watch?v=HPDLlZh_k9U",
           "title": "Extract the other prison captives",
           "title_i18n": {
             "en": "Extract the other prison captives",
@@ -1075,6 +1104,7 @@
         },
         {
           "key": "earn-first-s-rank",
+          "image_url": "https://www.youtube.com/watch?v=aqKPnONkoms",
           "title": "Earn a first S rank",
           "title_i18n": {
             "en": "Earn a first S rank",

@@ -247,6 +247,7 @@
         },
         {
           "key": "main-04-complete",
+          "image_url": "https://www.youtube.com/watch?v=pflXAISEjtw",
           "title": "4 — LAV-Type G: finish the battle",
           "title_i18n": {
             "en": "4 — LAV-Type G: finish the battle",
@@ -278,6 +279,7 @@
         },
         {
           "key": "main-05-rescue",
+          "image_url": "https://www.youtube.com/watch?v=owXB8p3aX_8",
           "title": "5 — Rescue Chico: complete the rescue",
           "title_i18n": {
             "en": "5 — Rescue Chico: complete the rescue",
@@ -340,6 +342,7 @@
         },
         {
           "key": "main-07-complete",
+          "image_url": "https://www.youtube.com/watch?v=PkcV8HtFonQ",
           "title": "7 — T-72U: complete the battle",
           "title_i18n": {
             "en": "7 — T-72U: complete the battle",
@@ -379,6 +382,7 @@
         },
         {
           "key": "main-10-pupa",
+          "image_url": "https://www.youtube.com/watch?v=WhHoLDnq0LY",
           "title": "10 — Pupa Battle: defeat the AI weapon",
           "title_i18n": {
             "en": "10 — Pupa Battle: defeat the AI weapon",
@@ -446,6 +450,7 @@
         },
         {
           "key": "main-12-helicopter-win",
+          "image_url": "https://www.youtube.com/watch?v=0TBU__6bSn4",
           "title": "12 — Mi-24A: finish the encounter",
           "title_i18n": {
             "en": "12 — Mi-24A: finish the encounter",
@@ -472,6 +477,7 @@
         },
         {
           "key": "main-14-id-search",
+          "image_url": "https://www.youtube.com/watch?v=kA4FTADE5Nc",
           "title": "14 — Locate the ID Card: search the patrol areas",
           "title_i18n": {
             "en": "14 — Locate the ID Card: search the patrol areas",
@@ -521,6 +527,7 @@
         },
         {
           "key": "main-15-chrysalis",
+          "image_url": "https://www.youtube.com/watch?v=vQYP8bzQl3A",
           "title": "15 — Chrysalis Battle",
           "title_i18n": {
             "en": "15 — Chrysalis Battle",
@@ -640,6 +647,7 @@
         },
         {
           "key": "main-18-cocoon-battle",
+          "image_url": "https://www.youtube.com/watch?v=mR57mb6Bm9I",
           "title": "18 — Cocoon Battle: disable the machine",
           "title_i18n": {
             "en": "18 — Cocoon Battle: disable the machine",
@@ -707,6 +715,7 @@
         },
         {
           "key": "main-20-captivity",
+          "image_url": "https://www.youtube.com/watch?v=o512kBASWGM",
           "title": "20 — Torture Chamber Escape: survive the sequence",
           "title_i18n": {
             "en": "20 — Torture Chamber Escape: survive the sequence",
@@ -751,6 +760,7 @@
         },
         {
           "key": "main-22-peace-walker",
+          "image_url": "https://www.youtube.com/watch?v=3AiNeNT_VLI",
           "title": "22 — Peace Walker Battle",
           "title_i18n": {
             "en": "22 — Peace Walker Battle",
@@ -839,6 +849,7 @@
         },
         {
           "key": "main-25-complete",
+          "image_url": "https://www.youtube.com/watch?v=ZrsdaVOU424",
           "title": "25 — Peace Walker Battle 2: finish the encounter",
           "title_i18n": {
             "en": "25 — Peace Walker Battle 2: finish the encounter",
@@ -857,6 +868,7 @@
         },
         {
           "key": "main-26-complete",
+          "image_url": "https://www.youtube.com/watch?v=qlrIU0RzISo",
           "title": "26 — Peace Walker Battle 3",
           "title_i18n": {
             "en": "26 — Peace Walker Battle 3",
@@ -1030,6 +1042,7 @@
         },
         {
           "key": "obtain-zeke-railgun",
+          "image_url": "https://www.youtube.com/watch?v=l66Bjhgx3rc",
           "title": "Obtain ZEKE's railgun",
           "title_i18n": {
             "en": "Obtain ZEKE's railgun",
@@ -1110,6 +1123,7 @@
         },
         {
           "key": "main-33-complete",
+          "image_url": "https://www.youtube.com/watch?v=UUHc5133ZgM",
           "title": "33 — ZEKE Battle: complete the encounter",
           "title_i18n": {
             "en": "33 — ZEKE Battle: complete the encounter",
@@ -1267,6 +1281,7 @@
       "items": [
         {
           "key": "extra-010-fulton",
+          "image_url": "https://www.youtube.com/watch?v=nL1V8NWvh6Q",
           "title": "Extra Op 010 — Fulton Recovery",
           "title_i18n": {
             "en": "Extra Op 010 — Fulton Recovery",
@@ -1293,6 +1308,7 @@
         },
         {
           "key": "extra-029-item-capture",
+          "image_url": "https://www.youtube.com/watch?v=oluLReSEVLM",
           "title": "Extra Op 029 — Item Capture",
           "title_i18n": {
             "en": "Extra Op 029 — Item Capture",
@@ -1306,6 +1322,7 @@
         },
         {
           "key": "extra-033-claymores",
+          "image_url": "https://www.youtube.com/watch?v=JzvF-tv1wYU",
           "title": "Extra Op 033 — Claymore Disarmament",
           "title_i18n": {
             "en": "Extra Op 033 — Claymore Disarmament",
@@ -1319,6 +1336,7 @@
         },
         {
           "key": "extra-035-hold-up",
+          "image_url": "https://www.youtube.com/watch?v=Md_THmie6rE",
           "title": "Extra Op 035 — Hold Up",
           "title_i18n": {
             "en": "Extra Op 035 — Hold Up",
@@ -1345,6 +1363,7 @@
         },
         {
           "key": "extra-045-perfect-stealth",
+          "image_url": "https://www.youtube.com/watch?v=xDdri-du6YM",
           "title": "Extra Op 045 — Perfect Stealth",
           "title_i18n": {
             "en": "Extra Op 045 — Perfect Stealth",
@@ -1358,6 +1377,7 @@
         },
         {
           "key": "extra-054-equipment",
+          "image_url": "https://www.youtube.com/watch?v=58CTIshb--0",
           "title": "Extra Op 054 — Recover Snake's Equipment",
           "title_i18n": {
             "en": "Extra Op 054 — Recover Snake's Equipment",
@@ -1382,6 +1402,7 @@
       "items": [
         {
           "key": "extra-pupa-variants",
+          "image_url": "https://www.youtube.com/watch?v=fCSsaBXVCFg",
           "title": "Extra Ops 112–113 — Pupa variants",
           "title_i18n": {
             "en": "Extra Ops 112–113 — Pupa variants",
@@ -1395,6 +1416,7 @@
         },
         {
           "key": "extra-chrysalis-variants",
+          "image_url": "https://www.youtube.com/watch?v=9e2d_kTnSGQ",
           "title": "Extra Ops 114–115 — Chrysalis variants",
           "title_i18n": {
             "en": "Extra Ops 114–115 — Chrysalis variants",
@@ -1421,6 +1443,7 @@
         },
         {
           "key": "extra-peace-walker-variants",
+          "image_url": "https://www.youtube.com/watch?v=JO1bA0wXDBg",
           "title": "Extra Ops 118–119 — Peace Walker variants",
           "title_i18n": {
             "en": "Extra Ops 118–119 — Peace Walker variants",
@@ -1434,6 +1457,7 @@
         },
         {
           "key": "extra-120-zeke",
+          "image_url": "https://www.youtube.com/watch?v=nylwVsNEimQ",
           "title": "Extra Op 120 — ZEKE mock battle",
           "title_i18n": {
             "en": "Extra Op 120 — ZEKE mock battle",
@@ -1484,6 +1508,7 @@
         },
         {
           "key": "meet-trenya",
+          "image_url": "https://www.youtube.com/watch?v=IWoiG1NOE30",
           "title": "Investigate the coastal discovery",
           "title_i18n": {
             "en": "Investigate the coastal discovery",
@@ -1502,6 +1527,7 @@
         },
         {
           "key": "extra-121-122-rathalos",
+          "image_url": "https://www.youtube.com/watch?v=eaSEtN1JS3U",
           "title": "Extra Ops 121–122 — Rathalos hunts",
           "title_i18n": {
             "en": "Extra Ops 121–122 — Rathalos hunts",
@@ -1515,6 +1541,7 @@
         },
         {
           "key": "extra-123-124-tigrex",
+          "image_url": "https://www.youtube.com/watch?v=pJ6gUieZeTc",
           "title": "Extra Ops 123–124 — Tigrex hunts",
           "title_i18n": {
             "en": "Extra Ops 123–124 — Tigrex hunts",
@@ -1528,6 +1555,7 @@
         },
         {
           "key": "extra-125-126-gear-rex",
+          "image_url": "https://www.youtube.com/watch?v=-rz8tRCyKRE",
           "title": "Extra Ops 125–126 — Gear REX hunts",
           "title_i18n": {
             "en": "Extra Ops 125–126 — Gear REX hunts",
@@ -1541,6 +1569,7 @@
         },
         {
           "key": "extra-127-128-gear-rex",
+          "image_url": "https://www.youtube.com/watch?v=oFOsqyO2EBY",
           "title": "Extra Ops 127–128 — Later Gear REX encounters",
           "title_i18n": {
             "en": "Extra Ops 127–128 — Later Gear REX encounters",
@@ -1604,6 +1633,7 @@
         },
         {
           "key": "collect-ai-memory-boards",
+          "image_url": "https://www.youtube.com/watch?v=90gBwhP20vs",
           "title": "Complete your AI memory-board collection",
           "title_i18n": {
             "en": "Complete your AI memory-board collection",
@@ -1724,6 +1754,7 @@
         },
         {
           "key": "capture-vehicle-crew",
+          "image_url": "https://www.youtube.com/watch?v=Gkn5cjIiO2w",
           "title": "Capture a vehicle and its crew",
           "title_i18n": {
             "en": "Capture a vehicle and its crew",
