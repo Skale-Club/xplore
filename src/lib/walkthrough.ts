@@ -3,13 +3,18 @@
 
 type ChapterLike = { id: string; items: { id: string }[] };
 
-/** checklist_categories.kind */
-export type ChapterKind = "story" | "side" | "collectible";
+/**
+ * checklist_categories.kind: main story, side missions, random events/encounters,
+ * open-world activities, or collectibles. Listed in display order.
+ */
+export type ChapterKind = "story" | "side" | "random" | "activity" | "collectible";
 
-export const CHAPTER_KINDS: ChapterKind[] = ["story", "side", "collectible"];
+export const CHAPTER_KINDS: ChapterKind[] = ["story", "side", "random", "activity", "collectible"];
 
 export function asChapterKind(value: string | null | undefined): ChapterKind {
-  return value === "side" || value === "collectible" ? value : "story";
+  return (CHAPTER_KINDS as (string | null | undefined)[]).includes(value)
+    ? (value as ChapterKind)
+    : "story";
 }
 
 /**

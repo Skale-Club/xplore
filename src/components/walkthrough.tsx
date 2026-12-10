@@ -707,7 +707,11 @@ export function Walkthrough({
                           })
                         : active.kind === "side"
                           ? w.sideQuest
-                          : w.collectibleChapter}
+                          : active.kind === "random"
+                            ? w.randomEvent
+                            : active.kind === "activity"
+                              ? w.activityChapter
+                              : w.collectibleChapter}
                     </p>
                     <h2
                       id="active-chapter-title"
