@@ -133,6 +133,7 @@
         },
         {
           "key": "defeat-olga",
+          "image_url": "https://www.youtube.com/watch?v=XEpzI_Can9Q",
           "title": "Defeat Olga",
           "title_i18n": {
             "en": "Defeat Olga",
@@ -146,6 +147,7 @@
         },
         {
           "key": "collect-usp",
+          "image_url": "https://www.youtube.com/watch?v=QdnTj-nzbgA",
           "title": "Collect the USP after the battle",
           "title_i18n": {
             "en": "Collect the USP after the battle",
@@ -252,6 +254,7 @@
         },
         {
           "key": "photograph-ray-front",
+          "image_url": "https://www.youtube.com/watch?v=RZp63CvUiUY",
           "title": "Photograph RAY from the front",
           "title_i18n": {
             "en": "Photograph RAY from the front",
@@ -265,6 +268,7 @@
         },
         {
           "key": "photograph-ray-angles",
+          "image_url": "https://www.youtube.com/watch?v=cyDsYoXB8YM",
           "title": "Photograph RAY's front-left and front-right views",
           "title_i18n": {
             "en": "Photograph RAY's front-left and front-right views",
@@ -278,6 +282,7 @@
         },
         {
           "key": "photograph-marines-marking",
+          "image_url": "https://www.youtube.com/watch?v=2HBaJaAZ2pg",
           "title": "Photograph the MARINES marking",
           "title_i18n": {
             "en": "Photograph the MARINES marking",
@@ -291,6 +296,7 @@
         },
         {
           "key": "upload-tanker-evidence",
+          "image_url": "https://www.youtube.com/watch?v=aDuqc_W6Phc",
           "title": "Upload the four required photographs",
           "title_i18n": {
             "en": "Upload the four required photographs",
@@ -433,6 +439,7 @@
         },
         {
           "key": "freeze-strut-b-bombs",
+          "image_url": "https://www.youtube.com/watch?v=-vxsuS9p-t4",
           "title": "Search Strut B for C4",
           "title_i18n": {
             "en": "Search Strut B for C4",
@@ -459,6 +466,7 @@
         },
         {
           "key": "freeze-strut-f-bombs",
+          "image_url": "https://www.youtube.com/watch?v=OCXJ93U3T2U",
           "title": "Search Strut F for C4",
           "title_i18n": {
             "en": "Search Strut F for C4",
@@ -472,6 +480,7 @@
         },
         {
           "key": "freeze-strut-e-bombs",
+          "image_url": "https://www.youtube.com/watch?v=3hdnsa6XYQ0",
           "title": "Search Strut E for C4",
           "title_i18n": {
             "en": "Search Strut E for C4",
@@ -485,6 +494,7 @@
         },
         {
           "key": "freeze-strut-d-bombs",
+          "image_url": "https://www.youtube.com/watch?v=BJicWFNrG8Y",
           "title": "Search Strut D for C4",
           "title_i18n": {
             "en": "Search Strut D for C4",
@@ -511,6 +521,7 @@
         },
         {
           "key": "freeze-dock-bomb",
+          "image_url": "https://www.youtube.com/watch?v=oYs8vUkLDpA",
           "title": "Freeze the large Strut A dock bomb",
           "title_i18n": {
             "en": "Freeze the large Strut A dock bomb",
@@ -539,6 +550,7 @@
       "items": [
         {
           "key": "survive-fortune",
+          "image_url": "https://www.youtube.com/watch?v=hxG8SMAGFmE",
           "title": "Survive Fortune's attack",
           "title_i18n": {
             "en": "Survive Fortune's attack",
@@ -591,6 +603,7 @@
         },
         {
           "key": "knock-fatman-down",
+          "image_url": "https://www.youtube.com/watch?v=aCmdYbg25go",
           "title": "Knock Fatman down and punish the opening",
           "title_i18n": {
             "en": "Knock Fatman down and punish the opening",
@@ -604,6 +617,7 @@
         },
         {
           "key": "defeat-fatman",
+          "image_url": "https://www.youtube.com/watch?v=HkmIeENHCYU",
           "title": "Defeat Fatman",
           "title_i18n": {
             "en": "Defeat Fatman",
@@ -658,6 +672,7 @@
         },
         {
           "key": "retrieve-ak-warehouse",
+          "image_url": "https://www.youtube.com/watch?v=bTGcpvIYBfM",
           "title": "Retrieve the AKS-74u in Strut F",
           "title_i18n": {
             "en": "Retrieve the AKS-74u in Strut F",
@@ -697,6 +712,7 @@
         },
         {
           "key": "retrieve-directional-mic",
+          "image_url": "https://www.youtube.com/watch?v=8bLe6GzmcWg",
           "title": "Retrieve the Directional Microphone",
           "title_i18n": {
             "en": "Retrieve the Directional Microphone",
@@ -710,6 +726,7 @@
         },
         {
           "key": "identify-ames",
+          "image_url": "https://www.youtube.com/watch?v=KMNUNMh0jTo",
           "title": "Identify Ames among the hostages",
           "title_i18n": {
             "en": "Identify Ames among the hostages",
@@ -751,6 +768,7 @@
       "items": [
         {
           "key": "prepare-sniper-equipment",
+          "image_url": "https://www.youtube.com/watch?v=eNkNgtLiEcM",
           "title": "Collect the PSG1 before the bridge",
           "title_i18n": {
             "en": "Collect the PSG1 before the bridge",
@@ -777,6 +795,7 @@
         },
         {
           "key": "locate-bridge-control-units",
+          "image_url": "https://www.youtube.com/watch?v=NokLXqKV-S4",
           "title": "Locate every bridge control unit",
           "title_i18n": {
             "en": "Locate every bridge control unit",
@@ -790,6 +809,7 @@
         },
         {
           "key": "disable-bridge-explosives",
+          "image_url": "https://www.youtube.com/watch?v=xxMVRSJ0Tv8",
           "title": "Disable the bridge explosives",
           "title_i18n": {
             "en": "Disable the bridge explosives",
@@ -808,6 +828,7 @@
         },
         {
           "key": "collect-stinger",
+          "image_url": "https://www.youtube.com/watch?v=HLvKtzMQrG8",
           "title": "Collect the Stinger during the attack",
           "title_i18n": {
             "en": "Collect the Stinger during the attack",
@@ -834,6 +855,7 @@
         },
         {
           "key": "defeat-harrier",
+          "image_url": "https://www.youtube.com/watch?v=F6mbDLxCrU4",
           "title": "Defeat the Harrier",
           "title_i18n": {
             "en": "Defeat the Harrier",
@@ -896,6 +918,7 @@
         },
         {
           "key": "retrieve-nikita",
+          "image_url": "https://www.youtube.com/watch?v=BsJFWRjxK9I",
           "title": "Retrieve the Nikita launcher",
           "title_i18n": {
             "en": "Retrieve the Nikita launcher",
@@ -1002,6 +1025,7 @@
         },
         {
           "key": "defeat-vamp",
+          "image_url": "https://www.youtube.com/watch?v=CT1DKC_OjME",
           "title": "Defeat Vamp",
           "title_i18n": {
             "en": "Defeat Vamp",
@@ -1095,6 +1119,7 @@
         },
         {
           "key": "scout-oil-fence",
+          "image_url": "https://www.youtube.com/watch?v=5ebEYp0p-Rg",
           "title": "Scout Emma's crossing route",
           "title_i18n": {
             "en": "Scout Emma's crossing route",
@@ -1108,6 +1133,7 @@
         },
         {
           "key": "cover-emma-first-section",
+          "image_url": "https://www.youtube.com/watch?v=JgvxxY00WpA",
           "title": "Cover Emma's first crossing",
           "title_i18n": {
             "en": "Cover Emma's first crossing",
@@ -1121,6 +1147,7 @@
         },
         {
           "key": "coordinate-sniper-support",
+          "image_url": "https://www.youtube.com/watch?v=wwgiXE555T8",
           "title": "Coordinate with Snake's support",
           "title_i18n": {
             "en": "Coordinate with Snake's support",
@@ -1165,6 +1192,7 @@
         },
         {
           "key": "finish-emma-sequence",
+          "image_url": "https://www.youtube.com/watch?v=7nniwPYlikA",
           "title": "Complete Emma's computer-room sequence",
           "title_i18n": {
             "en": "Complete Emma's computer-room sequence",
@@ -1253,6 +1281,7 @@
         },
         {
           "key": "practice-hf-blade",
+          "image_url": "https://www.youtube.com/watch?v=Xg4xTfGf5zw",
           "title": "Practice the HF Blade controls",
           "title_i18n": {
             "en": "Practice the HF Blade controls",
@@ -1266,6 +1295,7 @@
         },
         {
           "key": "fight-tengu-corridor",
+          "image_url": "https://www.youtube.com/watch?v=Xy6MSy5Kn_8",
           "title": "Fight through the Tengu corridor",
           "title_i18n": {
             "en": "Fight through the Tengu corridor",
@@ -1315,6 +1345,7 @@
         },
         {
           "key": "expose-ray-mouth",
+          "image_url": "https://www.youtube.com/watch?v=vm9dRwHdIzo",
           "title": "Stun a RAY and expose its mouth",
           "title_i18n": {
             "en": "Stun a RAY and expose its mouth",
@@ -1346,6 +1377,7 @@
         },
         {
           "key": "continue-ray-waves",
+          "image_url": "https://www.youtube.com/watch?v=z9GwJt3pHl4",
           "title": "Continue until the RAY encounter ends",
           "title_i18n": {
             "en": "Continue until the RAY encounter ends",
@@ -1421,6 +1453,7 @@
         },
         {
           "key": "defeat-solidus",
+          "image_url": "https://www.youtube.com/watch?v=V-wxedKhLP0",
           "title": "Defeat Solidus",
           "title_i18n": {
             "en": "Defeat Solidus",
@@ -1546,6 +1579,7 @@
       "items": [
         {
           "key": "learn-guard-hold-up",
+          "image_url": "https://www.youtube.com/watch?v=yeULANYyb18",
           "title": "Collect a guard's dog tag",
           "title_i18n": {
             "en": "Collect a guard's dog tag",
@@ -1585,6 +1619,7 @@
         },
         {
           "key": "track-tags-by-chapter",
+          "image_url": "https://www.youtube.com/watch?v=umlYDaKAaeg",
           "title": "Track Tanker and Plant tags separately",
           "title_i18n": {
             "en": "Track Tanker and Plant tags separately",
@@ -1598,6 +1633,7 @@
         },
         {
           "key": "expand-tags-across-difficulties",
+          "image_url": "https://www.youtube.com/watch?v=XhtU_ZhDBdI",
           "title": "Expand the collection on other difficulties",
           "title_i18n": {
             "en": "Expand the collection on other difficulties",
