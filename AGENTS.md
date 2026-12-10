@@ -70,8 +70,9 @@ Xplore is a bilingual game‑completion checklist tracker (Next.js 16 + Supabase
   `user_*_progress`) survive re‑imports. `key` is **frozen** once assigned: edit titles
   freely, never edit keys. Always `games:import -- <slug> --dry-run` first; `--prune` deletes
   DB rows absent from the file (destructive — removes their user progress).
-- **Category kinds**: `checklist_categories.kind` is `story` (default), `side` or
-  `collectible`; in a content file set `"kind": "side"` on a category (omit for story). The
+- **Category kinds**: `checklist_categories.kind` is `story` (default), `side`, `random`
+  (random events/encounters), `activity` (open-world activities) or `collectible`; in a
+  content file set e.g. `"kind": "side"` on a category (omit for story). The
   walkthrough groups the chapter index by kind (headings only when a game mixes kinds),
   numbers only story chapters, shows story progress in the header ring with the 100% total
   beside it, and keeps "Next up", resume-where-you-left-off and the chapter auto-advance on

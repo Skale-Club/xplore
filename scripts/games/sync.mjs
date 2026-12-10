@@ -98,9 +98,9 @@ function exportKey(existing, fallback, taken) {
   return existing;
 }
 
-// checklist_categories.kind: main story, side quest, or collectibles. Omitted
-// in a content file means "story".
-const CATEGORY_KINDS = ["story", "side", "collectible"];
+// checklist_categories.kind: main story, side quest, random events/encounters,
+// open-world activities, or collectibles. Omitted in a content file means "story".
+const CATEGORY_KINDS = ["story", "side", "random", "activity", "collectible"];
 
 const eng = (i18n, fallback) =>
   (i18n && typeof i18n === "object" && i18n.en) || fallback || "";

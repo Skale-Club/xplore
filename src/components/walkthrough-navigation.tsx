@@ -1,10 +1,19 @@
 "use client";
 
 import { useId, useMemo, useRef, useState } from "react";
-import { ArrowLeft, Check, Compass, Gem, Menu, Search, X } from "lucide-react";
+import { ArrowLeft, Check, Compass, Flag, Gem, Menu, Search, Shuffle, X } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
-import { CHAPTER_KINDS } from "@/lib/walkthrough";
+import { CHAPTER_KINDS, type ChapterKind } from "@/lib/walkthrough";
 import { cn } from "@/lib/utils";
+
+// Story chapters show their number instead of an icon.
+const KIND_ICONS: Record<ChapterKind, typeof Compass | null> = {
+  story: null,
+  side: Compass,
+  random: Shuffle,
+  activity: Flag,
+  collectible: Gem,
+};
 import { searchWalkthroughChapters } from "@/lib/walkthrough-search";
 import type { WalkthroughChapter } from "@/components/walkthrough";
 import type { Dictionary } from "@/i18n/dictionaries/en";
@@ -122,7 +131,7 @@ function ChapterIndex({ sections, activeId, stats, labels, onChoose, query, resu
             {chapters.map(({ section, index, items }) => {
               const count = stats[index];
               const complete = count.total > 0 && count.done === count.total;
-              const Icon = complete ? Check : kind === "side" ? Compass : kind === "collectible" ? Gem : null;
+              const Icon = complete ? Check : KIND_ICONS[kind];
               return (
                 <div key={section.id} className="flex flex-col gap-1">
                 <button type="button" onClick={() => onChoose(section.id)} aria-current={activeId === section.id ? "step" : undefined} className={cn("flex min-h-14 items-start gap-3 rounded-xl px-3 py-3 text-left outline-none focus-visible:ring-3 focus-visible:ring-ring/50", activeId === section.id ? "bg-accent text-accent-foreground" : "text-muted-foreground hover:bg-muted/60")}>
