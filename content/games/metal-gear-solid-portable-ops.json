@@ -120,6 +120,7 @@
         },
         {
           "key": "leave-prison-cell",
+          "image_url": "https://www.youtube.com/watch?v=36x8wzqwhYY",
           "title": "Leave the prison cell",
           "title_i18n": {
             "en": "Leave the prison cell",
@@ -133,6 +134,7 @@
         },
         {
           "key": "cross-prison-compound",
+          "image_url": "https://www.youtube.com/watch?v=B48tNviSKY0",
           "title": "Cross the prison compound",
           "title_i18n": {
             "en": "Cross the prison compound",
@@ -146,6 +148,7 @@
         },
         {
           "key": "enter-communications-base",
+          "image_url": "https://www.youtube.com/watch?v=RLhFieVgSEY",
           "title": "Infiltrate the Communications Base",
           "title_i18n": {
             "en": "Infiltrate the Communications Base",
@@ -172,6 +175,7 @@
         },
         {
           "key": "collect-patrol-base-intel",
+          "image_url": "https://www.youtube.com/watch?v=RInUChfjmck",
           "title": "Gather intel at the Soviet Patrol Base",
           "title_i18n": {
             "en": "Gather intel at the Soviet Patrol Base",
@@ -195,6 +199,7 @@
       "items": [
         {
           "key": "capture-first-recruit",
+          "image_url": "https://www.youtube.com/watch?v=Zw4S9OJe9mo",
           "title": "Capture the first recruit",
           "title_i18n": {
             "en": "Capture the first recruit",
@@ -213,6 +218,7 @@
         },
         {
           "key": "finish-jonathan-recruitment",
+          "image_url": "https://www.youtube.com/watch?v=-_OGCT_vNZc",
           "title": "Complete Jonathan's recruitment",
           "title_i18n": {
             "en": "Complete Jonathan's recruitment",
@@ -301,6 +307,7 @@
         },
         {
           "key": "search-hospital",
+          "image_url": "https://www.youtube.com/watch?v=6g_6Ud9jVFo",
           "title": "Search the Hospital",
           "title_i18n": {
             "en": "Search the Hospital",
@@ -327,6 +334,7 @@
         },
         {
           "key": "enter-research-lab",
+          "image_url": "https://www.youtube.com/watch?v=FaD8a0ZDzbA",
           "title": "Enter the Research Lab",
           "title_i18n": {
             "en": "Enter the Research Lab",
@@ -389,6 +397,7 @@
         },
         {
           "key": "scout-rail-bridge",
+          "image_url": "https://www.youtube.com/watch?v=2ADxh0kG2QM",
           "title": "Scout the Rail Bridge",
           "title_i18n": {
             "en": "Scout the Rail Bridge",
@@ -446,6 +455,7 @@
         },
         {
           "key": "diversion-patrol-base",
+          "image_url": "https://www.youtube.com/watch?v=8Y8MzQXdom8",
           "title": "Complete the Soviet Patrol Base diversion",
           "title_i18n": {
             "en": "Complete the Soviet Patrol Base diversion",
@@ -472,6 +482,7 @@
         },
         {
           "key": "cross-opened-rail-route",
+          "image_url": "https://www.youtube.com/watch?v=VvpeQpQsBgA",
           "title": "Cross the Rail Bridge route",
           "title_i18n": {
             "en": "Cross the Rail Bridge route",
@@ -495,6 +506,7 @@
       "items": [
         {
           "key": "infiltrate-harbor",
+          "image_url": "https://www.youtube.com/watch?v=jDqgy7ia1mM",
           "title": "Infiltrate the Harbor",
           "title_i18n": {
             "en": "Infiltrate the Harbor",
@@ -534,6 +546,7 @@
         },
         {
           "key": "retrieve-security-base-map",
+          "image_url": "https://www.youtube.com/watch?v=BW8UkY2C5lw",
           "title": "Retrieve the Security Base map",
           "title_i18n": {
             "en": "Retrieve the Security Base map",
@@ -547,6 +560,7 @@
         },
         {
           "key": "prepare-warhead-storage",
+          "image_url": "https://www.youtube.com/watch?v=4AbU0jRcFP4",
           "title": "Prepare for Warhead Storage",
           "title_i18n": {
             "en": "Prepare for Warhead Storage",
@@ -573,6 +587,7 @@
         },
         {
           "key": "defeat-python",
+          "image_url": "https://www.youtube.com/watch?v=VUOdc-nij24",
           "title": "Defeat Python",
           "title_i18n": {
             "en": "Defeat Python",
@@ -614,6 +629,7 @@
         },
         {
           "key": "infiltrate-airport",
+          "image_url": "https://www.youtube.com/watch?v=LvvRCGctAKk",
           "title": "Infiltrate the Airport",
           "title_i18n": {
             "en": "Infiltrate the Airport",
@@ -627,6 +643,7 @@
         },
         {
           "key": "interrogate-airport-official",
+          "image_url": "https://www.youtube.com/watch?v=MsP_EDz19DU",
           "title": "Interrogate the Airport official",
           "title_i18n": {
             "en": "Interrogate the Airport official",
@@ -666,6 +683,7 @@
         },
         {
           "key": "defeat-first-null",
+          "image_url": "https://www.youtube.com/watch?v=jpqKHfiZ4P8",
           "title": "Complete the first Null encounter",
           "title_i18n": {
             "en": "Complete the first Null encounter",
@@ -746,6 +764,7 @@
         },
         {
           "key": "infiltrate-guest-house",
+          "image_url": "https://www.youtube.com/watch?v=7U6AcCrjZHI",
           "title": "Infiltrate the Guest House",
           "title_i18n": {
             "en": "Infiltrate the Guest House",
@@ -759,6 +778,7 @@
         },
         {
           "key": "complete-snake-rescue",
+          "image_url": "https://www.youtube.com/watch?v=9eeiVKJog_8",
           "title": "Complete the rescue",
           "title_i18n": {
             "en": "Complete the rescue",
@@ -875,6 +895,7 @@
         },
         {
           "key": "cross-ravine",
+          "image_url": "https://www.youtube.com/watch?v=QC82k7UGkj8",
           "title": "Cross the Ravine",
           "title_i18n": {
             "en": "Cross the Ravine",
@@ -914,6 +935,7 @@
         },
         {
           "key": "complete-substation-sabotage",
+          "image_url": "https://www.youtube.com/watch?v=MpaZBtJwPq8",
           "title": "Complete the substation sabotage",
           "title_i18n": {
             "en": "Complete the substation sabotage",
@@ -927,6 +949,7 @@
         },
         {
           "key": "defeat-second-null",
+          "image_url": "https://www.youtube.com/watch?v=9SUSzMSLPaQ",
           "title": "Complete the second Null encounter",
           "title_i18n": {
             "en": "Complete the second Null encounter",
@@ -963,6 +986,7 @@
         },
         {
           "key": "complete-timed-silo-entry",
+          "image_url": "https://www.youtube.com/watch?v=LLmr4ruTlis",
           "title": "Reach the silo door in time",
           "title_i18n": {
             "en": "Reach the silo door in time",
@@ -976,6 +1000,7 @@
         },
         {
           "key": "enter-silo-complex",
+          "image_url": "https://www.youtube.com/watch?v=4yG24k9NxnY",
           "title": "Enter the Silo Complex",
           "title_i18n": {
             "en": "Enter the Silo Complex",
@@ -1033,6 +1058,7 @@
         },
         {
           "key": "defeat-cunningham",
+          "image_url": "https://www.youtube.com/watch?v=vsO0gJhUkLY",
           "title": "Defeat Cunningham",
           "title_i18n": {
             "en": "Defeat Cunningham",
@@ -1082,6 +1108,7 @@
         },
         {
           "key": "defeat-gene",
+          "image_url": "https://www.youtube.com/watch?v=vg-BXM8OuHg",
           "title": "Defeat Gene",
           "title_i18n": {
             "en": "Defeat Gene",
@@ -1136,6 +1163,7 @@
       "items": [
         {
           "key": "recruit-para-medic",
+          "image_url": "https://www.youtube.com/watch?v=EEbeQFQ6toQ",
           "title": "Recruit Para-Medic",
           "title_i18n": {
             "en": "Recruit Para-Medic",
@@ -1154,6 +1182,7 @@
         },
         {
           "key": "recruit-sigint",
+          "image_url": "https://www.youtube.com/watch?v=_tllo4oBQjg",
           "title": "Recruit Sigint",
           "title_i18n": {
             "en": "Recruit Sigint",
@@ -1172,6 +1201,7 @@
         },
         {
           "key": "recruit-raikov",
+          "image_url": "https://www.youtube.com/watch?v=CpQ0UbxTa4g",
           "title": "Recruit Raikov",
           "title_i18n": {
             "en": "Recruit Raikov",
@@ -1203,6 +1233,7 @@
         },
         {
           "key": "recruit-sokolov",
+          "image_url": "https://www.youtube.com/watch?v=b6k_4WeXqL4",
           "title": "Recruit Sokolov",
           "title_i18n": {
             "en": "Recruit Sokolov",

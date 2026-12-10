@@ -71,6 +71,7 @@
         },
         {
           "key": "cross-dolinovodno-bridge",
+          "image_url": "https://www.youtube.com/watch?v=zbUAgYrnhKk",
           "title": "Cross the Dolinovodno bridge",
           "title_i18n": {
             "en": "Cross the Dolinovodno bridge",
@@ -172,6 +173,7 @@
         },
         {
           "key": "use-cure-menu",
+          "image_url": "https://www.youtube.com/watch?v=mNH1tBM2rRI",
           "title": "Treat injuries in the Cure menu",
           "title_i18n": {
             "en": "Treat injuries in the Cure menu",
@@ -278,6 +280,7 @@
         },
         {
           "key": "defeat-rassvet-ambush",
+          "image_url": "https://www.youtube.com/watch?v=6HZUKgLVS-M",
           "title": "Escape the Rassvet ambush",
           "title_i18n": {
             "en": "Escape the Rassvet ambush",
@@ -379,6 +382,7 @@
         },
         {
           "key": "defeat-ocelot",
+          "image_url": "https://www.youtube.com/watch?v=ZuXBbzds2x0",
           "title": "Defeat Ocelot and enter the caves",
           "title_i18n": {
             "en": "Defeat Ocelot and enter the caves",
@@ -415,6 +419,7 @@
         },
         {
           "key": "recover-cave-supplies",
+          "image_url": "https://www.youtube.com/watch?v=HYtupEMUwhY",
           "title": "Recover supplies inside the caves",
           "title_i18n": {
             "en": "Recover supplies inside the caves",
@@ -454,6 +459,7 @@
         },
         {
           "key": "defeat-the-pain",
+          "image_url": "https://www.youtube.com/watch?v=gB2d7PeEm9Y",
           "title": "Defeat The Pain",
           "title_i18n": {
             "en": "Defeat The Pain",
@@ -467,6 +473,7 @@
         },
         {
           "key": "leave-peschera",
+          "image_url": "https://www.youtube.com/watch?v=ge9l3Q3v4_c",
           "title": "Exit toward Ponizovje",
           "title_i18n": {
             "en": "Exit toward Ponizovje",
@@ -542,6 +549,7 @@
         },
         {
           "key": "enter-laboratory-grounds",
+          "image_url": "https://www.youtube.com/watch?v=GeUiXrQBZbA",
           "title": "Enter the laboratory grounds",
           "title_i18n": {
             "en": "Enter the laboratory grounds",
@@ -643,6 +651,7 @@
         },
         {
           "key": "defeat-the-fear",
+          "image_url": "https://www.youtube.com/watch?v=U8Scg2aehlA",
           "title": "Defeat The Fear",
           "title_i18n": {
             "en": "Defeat The Fear",
@@ -744,6 +753,7 @@
         },
         {
           "key": "defeat-the-end",
+          "image_url": "https://www.youtube.com/watch?v=BZLJmWGs_tg",
           "title": "Defeat The End in the sniper duel",
           "title_i18n": {
             "en": "Defeat The End in the sniper duel",
@@ -785,6 +795,7 @@
       "items": [
         {
           "key": "enter-mountain-base",
+          "image_url": "https://www.youtube.com/watch?v=mQ_OWPrI_Kg",
           "title": "Enter the mountain base",
           "title_i18n": {
             "en": "Enter the mountain base",
@@ -863,6 +874,7 @@
         },
         {
           "key": "descend-secret-tunnel",
+          "image_url": "https://www.youtube.com/watch?v=uJlusLDK9kY",
           "title": "Enter the tunnel beneath the ruins",
           "title_i18n": {
             "en": "Enter the tunnel beneath the ruins",
@@ -912,6 +924,7 @@
         },
         {
           "key": "attack-fury-openings",
+          "image_url": "https://www.youtube.com/watch?v=w6mKs3__5J4",
           "title": "Attack during flamethrower pauses",
           "title_i18n": {
             "en": "Attack during flamethrower pauses",
@@ -938,6 +951,7 @@
         },
         {
           "key": "defeat-the-fury",
+          "image_url": "https://www.youtube.com/watch?v=nn_BipOgjqU",
           "title": "Defeat The Fury and reach Groznyj Grad",
           "title_i18n": {
             "en": "Defeat The Fury and reach Groznyj Grad",
@@ -1000,6 +1014,7 @@
         },
         {
           "key": "subdue-raikov",
+          "image_url": "https://www.youtube.com/watch?v=sLdjrM0-2Ak",
           "title": "Subdue Raikov without raising the alarm",
           "title_i18n": {
             "en": "Subdue Raikov without raising the alarm",
@@ -1013,6 +1028,7 @@
         },
         {
           "key": "carry-raikov-locker",
+          "image_url": "https://www.youtube.com/watch?v=Yga6s5BlqxE",
           "title": "Carry Raikov to the locker area",
           "title_i18n": {
             "en": "Carry Raikov to the locker area",
@@ -1026,6 +1042,7 @@
         },
         {
           "key": "equip-officer-disguise",
+          "image_url": "https://www.youtube.com/watch?v=M0wpIupbR_c",
           "title": "Equip the Officer uniform and Mask",
           "title_i18n": {
             "en": "Equip the Officer uniform and Mask",
@@ -1075,6 +1092,7 @@
         },
         {
           "key": "inspect-cell-equipment",
+          "image_url": "https://www.youtube.com/watch?v=T8H8klpjcIA",
           "title": "Inspect the cell and available equipment",
           "title_i18n": {
             "en": "Inspect the cell and available equipment",
@@ -1088,6 +1106,7 @@
         },
         {
           "key": "escape-cell-fake-death",
+          "image_url": "https://www.youtube.com/watch?v=c61q1fahY6s",
           "title": "Escape the cell with a staged death",
           "title_i18n": {
             "en": "Escape the cell with a staged death",
@@ -1101,6 +1120,7 @@
         },
         {
           "key": "reach-prison-drain",
+          "image_url": "https://www.youtube.com/watch?v=7Jl5swtChq0",
           "title": "Reach the drainage route",
           "title_i18n": {
             "en": "Reach the drainage route",
@@ -1114,6 +1134,7 @@
         },
         {
           "key": "escape-through-waterfall",
+          "image_url": "https://www.youtube.com/watch?v=Wm3C8bQ4O1E",
           "title": "Escape through the waterfall",
           "title_i18n": {
             "en": "Escape through the waterfall",
@@ -1127,6 +1148,7 @@
         },
         {
           "key": "walk-sorrows-river",
+          "image_url": "https://www.youtube.com/watch?v=SiwFTvGqRos",
           "title": "Walk The Sorrow's river",
           "title_i18n": {
             "en": "Walk The Sorrow's river",
@@ -1194,6 +1216,7 @@
         },
         {
           "key": "plant-four-c3-charges",
+          "image_url": "https://www.youtube.com/watch?v=3YvFwq8UYFE",
           "title": "Plant C3 on all four fuel tanks",
           "title_i18n": {
             "en": "Plant C3 on all four fuel tanks",
@@ -1233,6 +1256,7 @@
         },
         {
           "key": "attack-volgin-openings",
+          "image_url": "https://www.youtube.com/watch?v=ny-ARgn_WEk",
           "title": "Attack Volgin during recovery",
           "title_i18n": {
             "en": "Attack Volgin during recovery",
@@ -1246,6 +1270,7 @@
         },
         {
           "key": "defeat-volgin-hangar",
+          "image_url": "https://www.youtube.com/watch?v=mV-OBgqkAKo",
           "title": "Defeat Volgin in the hangar",
           "title_i18n": {
             "en": "Defeat Volgin in the hangar",
@@ -1334,6 +1359,7 @@
         },
         {
           "key": "stop-shagohod-treads",
+          "image_url": "https://www.youtube.com/watch?v=N1xLhGpg-9Y",
           "title": "Stop the Shagohod with rocket fire",
           "title_i18n": {
             "en": "Stop the Shagohod with rocket fire",
@@ -1360,6 +1386,7 @@
         },
         {
           "key": "defeat-volgin-on-shagohod",
+          "image_url": "https://www.youtube.com/watch?v=GEBw5JYEVVg",
           "title": "Defeat Volgin on the disabled Shagohod",
           "title_i18n": {
             "en": "Defeat Volgin on the disabled Shagohod",
@@ -1484,6 +1511,7 @@
         },
         {
           "key": "counter-boss-cqc",
+          "image_url": "https://www.youtube.com/watch?v=diO81muZrFo",
           "title": "Counter The Boss's CQC",
           "title_i18n": {
             "en": "Counter The Boss's CQC",
@@ -1502,6 +1530,7 @@
         },
         {
           "key": "finish-boss-duel",
+          "image_url": "https://www.youtube.com/watch?v=alWrj9mGXKo",
           "title": "Win The Boss's timed duel",
           "title_i18n": {
             "en": "Win The Boss's timed duel",
@@ -1564,6 +1593,7 @@
       "items": [
         {
           "key": "capture-animal-alive",
+          "image_url": "https://www.youtube.com/watch?v=B7gfy4RiztM",
           "title": "Capture an animal alive",
           "title_i18n": {
             "en": "Capture an animal alive",
@@ -1666,6 +1696,7 @@
       "items": [
         {
           "key": "shoot-first-kerotan",
+          "image_url": "https://www.youtube.com/watch?v=_DzPh7zOsek",
           "title": "Shoot a Kerotan figure",
           "title_i18n": {
             "en": "Shoot a Kerotan figure",
@@ -1679,6 +1710,7 @@
         },
         {
           "key": "shoot-all-kerotans",
+          "image_url": "https://www.youtube.com/watch?v=fbr6kzjoR-g",
           "title": "Shoot all 64 Kerotan figures",
           "title_i18n": {
             "en": "Shoot all 64 Kerotan figures",
@@ -1705,6 +1737,7 @@
         },
         {
           "key": "shoot-all-ga-kos",
+          "image_url": "https://www.youtube.com/watch?v=E2Vk3HMqHZA",
           "title": "Shoot all 64 GA-KO figures",
           "title_i18n": {
             "en": "Shoot all 64 GA-KO figures",
