@@ -1,3 +1,4 @@
+import { getSession } from "@/lib/auth/session";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Pencil } from "lucide-react";
@@ -42,7 +43,7 @@ export default async function GameDetailPage({
   const d = dict.gameDetail;
   const td = dict.trophies;
 
-  const [{ data: game }, { data: claimsData }] = await Promise.all([
+  const [{ data: game }, session] = await Promise.all([
     supabase
       .from("games")
       .select(
@@ -50,11 +51,11 @@ export default async function GameDetailPage({
       )
       .eq("slug", slug)
       .maybeSingle(),
-    supabase.auth.getClaims(),
+    getSession(),
   ]);
 
   if (!game) notFound();
-  const userId = claimsData?.claims?.sub;
+  const userId = session?.sub;
 
   // These requests share the game ID but do not depend on each other's rows.
   const [{ data: categories }, { data: library }, { data: trophies }] = await Promise.all([

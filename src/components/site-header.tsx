@@ -1,3 +1,4 @@
+import { getSession } from "@/lib/auth/session";
 import Image from "next/image";
 import Link from "next/link";
 import { LogOut } from "lucide-react";
@@ -13,8 +14,7 @@ import { NavigationPending } from "@/components/navigation-pending";
 
 export async function SiteHeader() {
   const supabase = await createClient();
-  const { data } = await supabase.auth.getClaims();
-  const claims = data?.claims;
+  const claims = await getSession();
 
   if (!claims) return null;
 

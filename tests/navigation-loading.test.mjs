@@ -24,6 +24,7 @@ function loader(db) {
     }).outputText;
     const localRequire = (name) => {
       if (name === "@/lib/supabase/server") return { createClient: async () => db.client };
+      if (name === "@/lib/auth/session") return { getSession: async () => (await db.request("auth")).data };
       if (name === "@/i18n/get-locale") return { getLocale: async () => "pt" };
       if (name === "next/navigation") return { notFound() { throw new Error("NOT_FOUND"); } };
       if (name === "next/link" || name === "next/image") return { __esModule: true, default: name };
@@ -44,7 +45,7 @@ function loader(db) {
 }
 
 const fixture = () => ({
-  auth: { claims: { sub: "player-1" } },
+  auth: { sub: "player-1" },
   games: { id: "game-1", slug: "sample", title: "Sample", title_i18n: {}, platform: "PS5", created_by: "player-1", guides: [], walkthrough_routes: [] },
   checklist_categories: [{ id: "chapter-1", key: "opening", kind: "story", title: "Opening", title_i18n: {}, game_id: "game-1" }],
   checklist_items: [{ id: "task-1", key: "first", category_id: "chapter-1", title: "First", title_i18n: {}, description: null, details: null, details_i18n: {}, image_url: null }],
@@ -64,10 +65,9 @@ function database(rows, controlled = false) {
     return new Promise((resolve) => releases.set(name, () => resolve({ data: rows[name] ?? null, error: null })));
   }
   return {
-    started, queries,
+    started, queries, request,
     release(name) { assert.ok(releases.has(name), `${name} has started`); releases.get(name)(); },
     client: {
-      auth: { getClaims: () => request("auth") },
       from(table) {
         const filters = [];
         queries.push({ table, filters });

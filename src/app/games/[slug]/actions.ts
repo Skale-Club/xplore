@@ -1,5 +1,7 @@
 "use server";
 
+import { getSession } from "@/lib/auth/session";
+
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
@@ -9,8 +11,8 @@ import { parseRouteDefinitions } from "@/lib/walkthrough-routes";
 export async function selectWalkthroughRouteAction(gameId: string, routeKey: string | null) {
   if (typeof gameId !== "string" || (routeKey !== null && typeof routeKey !== "string")) throw new Error("Invalid request");
   const supabase = await createClient();
-  const { data } = await supabase.auth.getClaims();
-  const userId = data?.claims?.sub;
+  const session = await getSession();
+  const userId = session?.sub;
   if (!userId) redirect("/login");
   const { data: game, error: gameError } = await supabase.from("games")
     .select("id, walkthrough_routes").eq("id", gameId).maybeSingle();
@@ -30,8 +32,8 @@ export async function toggleItemCompletionAction(
   completed: boolean
 ) {
   const supabase = await createClient();
-  const { data } = await supabase.auth.getClaims();
-  const userId = data?.claims?.sub;
+  const claims = await getSession();
+  const userId = claims?.sub;
   if (!userId) redirect("/login");
 
   const { error } = await supabase.from("user_item_progress").upsert(
@@ -70,8 +72,8 @@ export async function setItemsCompletionAction(
   }
 
   const supabase = await createClient();
-  const { data } = await supabase.auth.getClaims();
-  const userId = data?.claims?.sub;
+  const claims = await getSession();
+  const userId = claims?.sub;
   if (!userId) redirect("/login");
 
   const completedAt = completed ? new Date().toISOString() : null;
@@ -98,8 +100,8 @@ export async function toggleTrophyCompletionAction(
   completed: boolean
 ) {
   const supabase = await createClient();
-  const { data } = await supabase.auth.getClaims();
-  const userId = data?.claims?.sub;
+  const claims = await getSession();
+  const userId = claims?.sub;
   if (!userId) redirect("/login");
 
   const { error } = await supabase.from("user_trophy_progress").upsert(
