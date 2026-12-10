@@ -8,7 +8,3271 @@
   "platform": "PlayStation 5",
   "cover_url": "/covers/grand-theft-auto-vi.png",
   "created_by": "dd5c4bf0-85ea-4986-9c04-b37e8c986150",
-  "categories": [],
+  "categories": [
+    {
+      "key": "chapter-1-just-like-paradise",
+      "title": "Chapter 1: Just Like Paradise",
+      "title_i18n": {
+        "en": "Chapter 1: Just Like Paradise",
+        "pt": "Capítulo 1: Just Like Paradise"
+      },
+      "items": [
+        {
+          "key": "prologue",
+          "title": "Prologue",
+          "title_i18n": {
+            "en": "Prologue",
+            "pt": "Prologue"
+          },
+          "description": "Lucia: the opening sequence.",
+          "description_i18n": {
+            "en": "Lucia: the opening sequence.",
+            "pt": "Lucia: a sequência de abertura."
+          }
+        },
+        {
+          "key": "gone-fishing",
+          "title": "Gone Fishing",
+          "title_i18n": {
+            "en": "Gone Fishing",
+            "pt": "Gone Fishing"
+          },
+          "description": "Jason: follow the plane by boat, then fly the seaplane back.",
+          "description_i18n": {
+            "en": "Jason: follow the plane by boat, then fly the seaplane back.",
+            "pt": "Jason: siga o avião de barco e depois volte pilotando o hidroavião."
+          },
+          "details": "Completing this mission unlocks the Just Like Paradise trophy. Missions Gear Up through Pipework can be done in any order afterwards.",
+          "details_i18n": {
+            "en": "Completing this mission unlocks the Just Like Paradise trophy. Missions Gear Up through Pipework can be done in any order afterwards.",
+            "pt": "Concluir esta missão desbloqueia o troféu Just Like Paradise. Depois dela, as missões de Gear Up até Pipework podem ser feitas em qualquer ordem."
+          }
+        },
+        {
+          "key": "gear-up",
+          "title": "Gear Up",
+          "title_i18n": {
+            "en": "Gear Up",
+            "pt": "Gear Up"
+          },
+          "description": "Jason: buy a long gun and deal with the Kingfishers.",
+          "description_i18n": {
+            "en": "Jason: buy a long gun and deal with the Kingfishers.",
+            "pt": "Jason: compre uma arma longa e lide com os Kingfishers."
+          }
+        },
+        {
+          "key": "just-a-scratch",
+          "title": "Just a Scratch",
+          "title_i18n": {
+            "en": "Just a Scratch",
+            "pt": "Just a Scratch"
+          },
+          "description": "Jason: get the car repaired and resprayed.",
+          "description_i18n": {
+            "en": "Jason: get the car repaired and resprayed.",
+            "pt": "Jason: conserte e repinte o carro."
+          }
+        },
+        {
+          "key": "lab-fees",
+          "title": "Lab Fees",
+          "title_i18n": {
+            "en": "Lab Fees",
+            "pt": "Lab Fees"
+          },
+          "description": "Jason: collect the rent and make Brian's delivery.",
+          "description_i18n": {
+            "en": "Jason: collect the rent and make Brian's delivery.",
+            "pt": "Jason: cobre o aluguel e faça a entrega do Brian."
+          }
+        },
+        {
+          "key": "unwanted-attention",
+          "title": "Unwanted Attention",
+          "title_i18n": {
+            "en": "Unwanted Attention",
+            "pt": "Unwanted Attention"
+          },
+          "description": "Jason: meet Cal and steal a car for Brian.",
+          "description_i18n": {
+            "en": "Jason: meet Cal and steal a car for Brian.",
+            "pt": "Jason: conheça o Cal e roube um carro para o Brian."
+          }
+        },
+        {
+          "key": "pipework",
+          "title": "Pipework",
+          "title_i18n": {
+            "en": "Pipework",
+            "pt": "Pipework"
+          },
+          "description": "Jason: handle Mandy's rent and the sink job.",
+          "description_i18n": {
+            "en": "Jason: handle Mandy's rent and the sink job.",
+            "pt": "Jason: resolva o aluguel da Mandy e o serviço da pia."
+          }
+        },
+        {
+          "key": "hey-arnold",
+          "title": "Hey Arnold!",
+          "title_i18n": {
+            "en": "Hey Arnold!",
+            "pt": "Hey Arnold!"
+          },
+          "description": "Jason: track down Arnold.",
+          "description_i18n": {
+            "en": "Jason: track down Arnold.",
+            "pt": "Jason: encontre o Arnold."
+          },
+          "details": "At the end you choose whether Arnold lives. Guides report that killing him pushes the Criminal Profile toward Hardened and sparing him toward Restrained; one guide says it has no other effect. Missions cannot be replayed, so the choice is permanent on this save.",
+          "details_i18n": {
+            "en": "At the end you choose whether Arnold lives. Guides report that killing him pushes the Criminal Profile toward Hardened and sparing him toward Restrained; one guide says it has no other effect. Missions cannot be replayed, so the choice is permanent on this save.",
+            "pt": "No final você escolhe se o Arnold vive. Os guias dizem que matá-lo puxa o Perfil Criminal para Hardened e poupá-lo para Restrained; um guia diz que não há outro efeito. Missões não podem ser repetidas, então a escolha é permanente neste save."
+          }
+        },
+        {
+          "key": "island-dreams",
+          "title": "Island Dreams",
+          "title_i18n": {
+            "en": "Island Dreams",
+            "pt": "Island Dreams"
+          },
+          "description": "Jason: Kenton's first dive job off Key Lento.",
+          "description_i18n": {
+            "en": "Jason: Kenton's first dive job off Key Lento.",
+            "pt": "Jason: o primeiro mergulho para o Kenton, em Key Lento."
+          },
+          "details": "Unlocks Kenton's dive sites (see Character questlines).",
+          "details_i18n": {
+            "en": "Unlocks Kenton's dive sites (see Character questlines).",
+            "pt": "Desbloqueia os pontos de mergulho do Kenton (veja Linhas de personagens)."
+          }
+        },
+        {
+          "key": "feng-shui",
+          "title": "Feng Shui",
+          "title_i18n": {
+            "en": "Feng Shui",
+            "pt": "Feng Shui"
+          },
+          "description": "Jason: help Cal and get the house ready for Lucia.",
+          "description_i18n": {
+            "en": "Jason: help Cal and get the house ready for Lucia.",
+            "pt": "Jason: ajude o Cal e prepare a casa para a Lucia."
+          },
+          "details": "Unlocks Cal's fishing challenge (Baited My Tackle trophy).",
+          "details_i18n": {
+            "en": "Unlocks Cal's fishing challenge (Baited My Tackle trophy).",
+            "pt": "Desbloqueia o desafio de pesca do Cal (troféu Baited My Tackle)."
+          }
+        },
+        {
+          "key": "coming-home",
+          "title": "Coming Home",
+          "title_i18n": {
+            "en": "Coming Home",
+            "pt": "Coming Home"
+          },
+          "description": "Jason: pick Lucia up from Hamlet Correctional.",
+          "description_i18n": {
+            "en": "Jason: pick Lucia up from Hamlet Correctional.",
+            "pt": "Jason: busque a Lucia na Hamlet Correctional."
+          },
+          "details": "Optional errands before this mission (flowers, groceries, the necklace, her clothes) raise the couple's relationship level.",
+          "details_i18n": {
+            "en": "Optional errands before this mission (flowers, groceries, the necklace, her clothes) raise the couple's relationship level.",
+            "pt": "Tarefas opcionais antes desta missão (flores, compras, o colar, as roupas dela) aumentam o nível de relacionamento do casal."
+          }
+        },
+        {
+          "key": "buck-me",
+          "title": "Buck Me",
+          "title_i18n": {
+            "en": "Buck Me",
+            "pt": "Buck Me"
+          },
+          "description": "Jason: open a BuckMe account.",
+          "description_i18n": {
+            "en": "Jason: open a BuckMe account.",
+            "pt": "Jason: abra uma conta no BuckMe."
+          },
+          "details": "Must be done before Down to Earth.",
+          "details_i18n": {
+            "en": "Must be done before Down to Earth.",
+            "pt": "Precisa ser feita antes de Down to Earth."
+          }
+        },
+        {
+          "key": "clean-up-after-donnie",
+          "title": "Clean Up After Donnie",
+          "title_i18n": {
+            "en": "Clean Up After Donnie",
+            "pt": "Clean Up After Donnie"
+          },
+          "description": "Jason: recover Donnie's package.",
+          "description_i18n": {
+            "en": "Jason: recover Donnie's package.",
+            "pt": "Jason: recupere o pacote do Donnie."
+          },
+          "details": "Must be done before Down to Earth.",
+          "details_i18n": {
+            "en": "Must be done before Down to Earth.",
+            "pt": "Precisa ser feita antes de Down to Earth."
+          }
+        },
+        {
+          "key": "down-to-earth",
+          "title": "Down to Earth",
+          "title_i18n": {
+            "en": "Down to Earth",
+            "pt": "Down to Earth"
+          },
+          "description": "Jason and Lucia: the seaplane package drops.",
+          "description_i18n": {
+            "en": "Jason and Lucia: the seaplane package drops.",
+            "pt": "Jason e Lucia: as entregas de pacotes com o hidroavião."
+          },
+          "details": "The next morning, accept Lucia's invitation to meditate on the balcony. Three guides report that this meditation spot is lost after Chapter 1 and that it is needed for the Positive Mental Attitude trophy.",
+          "details_i18n": {
+            "en": "The next morning, accept Lucia's invitation to meditate on the balcony. Three guides report that this meditation spot is lost after Chapter 1 and that it is needed for the Positive Mental Attitude trophy.",
+            "pt": "Na manhã seguinte, aceite o convite da Lucia para meditar na varanda. Três guias dizem que esse ponto de meditação se perde depois do Capítulo 1 e que ele é necessário para o troféu Positive Mental Attitude."
+          }
+        },
+        {
+          "key": "clear-skies",
+          "title": "Clear Skies",
+          "title_i18n": {
+            "en": "Clear Skies",
+            "pt": "Clear Skies"
+          },
+          "description": "Jason: a job with Donnie.",
+          "description_i18n": {
+            "en": "Jason: a job with Donnie.",
+            "pt": "Jason: um serviço com o Donnie."
+          }
+        },
+        {
+          "key": "day-release",
+          "title": "Day Release",
+          "title_i18n": {
+            "en": "Day Release",
+            "pt": "Day Release"
+          },
+          "description": "Jason and Lucia: a night out in Vice City with Mattia and Kat.",
+          "description_i18n": {
+            "en": "Jason and Lucia: a night out in Vice City with Mattia and Kat.",
+            "pt": "Jason e Lucia: uma noite em Vice City com Mattia e Kat."
+          },
+          "details": "Dialogue choices here change the relationship level; riding the jet ski with Lucia raises it.",
+          "details_i18n": {
+            "en": "Dialogue choices here change the relationship level; riding the jet ski with Lucia raises it.",
+            "pt": "As escolhas de diálogo mudam o nível de relacionamento; andar de jet ski com a Lucia aumenta."
+          }
+        },
+        {
+          "key": "swamped",
+          "title": "Swamped",
+          "title_i18n": {
+            "en": "Swamped",
+            "pt": "Swamped"
+          },
+          "description": "Jason: meet the Kingfishers and find Donnie.",
+          "description_i18n": {
+            "en": "Jason: meet the Kingfishers and find Donnie.",
+            "pt": "Jason: encontre os Kingfishers e procure o Donnie."
+          }
+        },
+        {
+          "key": "don-gone",
+          "title": "Don Gone",
+          "title_i18n": {
+            "en": "Don Gone",
+            "pt": "Don Gone"
+          },
+          "description": "Jason: deal with Donnie's trailer.",
+          "description_i18n": {
+            "en": "Jason: deal with Donnie's trailer.",
+            "pt": "Jason: resolva a situação do trailer do Donnie."
+          }
+        },
+        {
+          "key": "recalibration",
+          "title": "Recalibration",
+          "title_i18n": {
+            "en": "Recalibration",
+            "pt": "Recalibration"
+          },
+          "description": "Jason: fishing and dinner with Cal and Lucia.",
+          "description_i18n": {
+            "en": "Jason: fishing and dinner with Cal and Lucia.",
+            "pt": "Jason: pescaria e jantar com o Cal e a Lucia."
+          },
+          "details": "This is the last chance to roam Key Lento as Jason in Chapter 1. Before starting Tourist Trap: finish Shirley's errands, the meditation at Jason's house and anything else you want there, move at least $5,000 into Family Savings and make a manual save.",
+          "details_i18n": {
+            "en": "This is the last chance to roam Key Lento as Jason in Chapter 1. Before starting Tourist Trap: finish Shirley's errands, the meditation at Jason's house and anything else you want there, move at least $5,000 into Family Savings and make a manual save.",
+            "pt": "Esta é a última chance de andar por Key Lento como Jason no Capítulo 1. Antes de começar Tourist Trap: termine os pedidos da Shirley, a meditação na casa do Jason e o que mais quiser por lá, transfira pelo menos US$ 5.000 para a Family Savings e faça um save manual."
+          }
+        },
+        {
+          "key": "tourist-trap",
+          "title": "Tourist Trap",
+          "title_i18n": {
+            "en": "Tourist Trap",
+            "pt": "Tourist Trap"
+          },
+          "description": "Jason and Lucia: Mattia's job.",
+          "description_i18n": {
+            "en": "Jason and Lucia: Mattia's job.",
+            "pt": "Jason e Lucia: o serviço do Mattia."
+          },
+          "details": "Point of no return. After this mission Jason's Key Lento house, the cash he carries and his personal vehicles are gone. The Criminal Profile, relationship level and BuckMe balance carry over.",
+          "details_i18n": {
+            "en": "Point of no return. After this mission Jason's Key Lento house, the cash he carries and his personal vehicles are gone. The Criminal Profile, relationship level and BuckMe balance carry over.",
+            "pt": "Ponto sem volta. Depois desta missão, a casa do Jason em Key Lento, o dinheiro que ele carrega e os veículos pessoais dele somem. O Perfil Criminal, o nível de relacionamento e o saldo do BuckMe continuam."
+          }
+        },
+        {
+          "key": "home-sweet-home",
+          "title": "Home Sweet Home",
+          "title_i18n": {
+            "en": "Home Sweet Home",
+            "pt": "Home Sweet Home"
+          },
+          "description": "Lucia: escape the burning house.",
+          "description_i18n": {
+            "en": "Lucia: escape the burning house.",
+            "pt": "Lucia: fuja da casa em chamas."
+          }
+        },
+        {
+          "key": "discharge-time",
+          "title": "Discharge Time",
+          "title_i18n": {
+            "en": "Discharge Time",
+            "pt": "Discharge Time"
+          },
+          "description": "Jason and Lucia: get Jason out of the hospital.",
+          "description_i18n": {
+            "en": "Jason and Lucia: get Jason out of the hospital.",
+            "pt": "Jason e Lucia: tire o Jason do hospital."
+          },
+          "details": "Ends Chapter 1 and unlocks the Paradise Lost trophy.",
+          "details_i18n": {
+            "en": "Ends Chapter 1 and unlocks the Paradise Lost trophy.",
+            "pt": "Encerra o Capítulo 1 e desbloqueia o troféu Paradise Lost."
+          }
+        }
+      ]
+    },
+    {
+      "key": "chapter-2-paradise-lost",
+      "title": "Chapter 2: Paradise Lost",
+      "title_i18n": {
+        "en": "Chapter 2: Paradise Lost",
+        "pt": "Capítulo 2: Paradise Lost"
+      },
+      "items": [
+        {
+          "key": "whats-in-the-bag",
+          "title": "What's in the Bag?",
+          "title_i18n": {
+            "en": "What's in the Bag?",
+            "pt": "What's in the Bag?"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          }
+        },
+        {
+          "key": "ambulance-chaser",
+          "title": "Ambulance Chaser",
+          "title_i18n": {
+            "en": "Ambulance Chaser",
+            "pt": "Ambulance Chaser"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          }
+        },
+        {
+          "key": "just-moved-in",
+          "title": "Just Moved In",
+          "title_i18n": {
+            "en": "Just Moved In",
+            "pt": "Just Moved In"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          }
+        },
+        {
+          "key": "girls-trip",
+          "title": "Girls' Trip",
+          "title_i18n": {
+            "en": "Girls' Trip",
+            "pt": "Girls' Trip"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          },
+          "details": "One guide reports that defusing or provoking the situation changes the Criminal Profile.",
+          "details_i18n": {
+            "en": "One guide reports that defusing or provoking the situation changes the Criminal Profile.",
+            "pt": "Um guia diz que acalmar ou provocar a situação muda o Perfil Criminal."
+          }
+        },
+        {
+          "key": "moses",
+          "title": "Moses",
+          "title_i18n": {
+            "en": "Moses",
+            "pt": "Moses"
+          },
+          "description": "Lucia: a vehicle assignment for Moses.",
+          "description_i18n": {
+            "en": "Lucia: a vehicle assignment for Moses.",
+            "pt": "Lucia: um serviço de veículo para o Moses."
+          },
+          "details": "Opens Moses's vehicle jobs and vehicle fencing.",
+          "details_i18n": {
+            "en": "Opens Moses's vehicle jobs and vehicle fencing.",
+            "pt": "Abre os serviços de veículos do Moses e a venda de veículos."
+          }
+        },
+        {
+          "key": "daily-driver",
+          "title": "Daily Driver",
+          "title_i18n": {
+            "en": "Daily Driver",
+            "pt": "Daily Driver"
+          },
+          "description": "Lucia: steal and deliver a car.",
+          "description_i18n": {
+            "en": "Lucia: steal and deliver a car.",
+            "pt": "Lucia: roube e entregue um carro."
+          },
+          "details": "Unlocks garage purchases in the Vice City Real Estate app (Little Boxes trophy).",
+          "details_i18n": {
+            "en": "Unlocks garage purchases in the Vice City Real Estate app (Little Boxes trophy).",
+            "pt": "Desbloqueia a compra de garagens no app Vice City Real Estate (troféu Little Boxes)."
+          }
+        },
+        {
+          "key": "slam-dunk",
+          "title": "Slam Dunk",
+          "title_i18n": {
+            "en": "Slam Dunk",
+            "pt": "Slam Dunk"
+          },
+          "description": "Lucia: get painkillers through Dunk.",
+          "description_i18n": {
+            "en": "Lucia: get painkillers through Dunk.",
+            "pt": "Lucia: consiga analgésicos com o Dunk."
+          }
+        },
+        {
+          "key": "breakfast-run",
+          "title": "Breakfast Run",
+          "title_i18n": {
+            "en": "Breakfast Run",
+            "pt": "Breakfast Run"
+          },
+          "description": "Jason and Lucia: a breakfast outing.",
+          "description_i18n": {
+            "en": "Jason and Lucia: a breakfast outing.",
+            "pt": "Jason e Lucia: uma saída para o café da manhã."
+          },
+          "details": "Unlocks the Trust trophy.",
+          "details_i18n": {
+            "en": "Unlocks the Trust trophy.",
+            "pt": "Desbloqueia o troféu Trust."
+          }
+        },
+        {
+          "key": "coffee-break",
+          "title": "Coffee Break",
+          "title_i18n": {
+            "en": "Coffee Break",
+            "pt": "Coffee Break"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "Opens a lot of side content: Bret, Billy, fitness clubs (Personal Best), the Kingpin Bowling job, pawn-shop Smash 'N' Grabs and the Hot Together trophy.",
+          "details_i18n": {
+            "en": "Opens a lot of side content: Bret, Billy, fitness clubs (Personal Best), the Kingpin Bowling job, pawn-shop Smash 'N' Grabs and the Hot Together trophy.",
+            "pt": "Abre muito conteúdo paralelo: Bret, Billy, academias (Personal Best), o golpe no Kingpin Bowling, os Smash 'N' Grabs em casas de penhores e o troféu Hot Together."
+          }
+        },
+        {
+          "key": "afternoon-delight",
+          "title": "Afternoon Delight",
+          "title_i18n": {
+            "en": "Afternoon Delight",
+            "pt": "Afternoon Delight"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "You choose whether to help Frankie: helping is easier and avoids a wanted level; refusing gives a harder escape.",
+          "details_i18n": {
+            "en": "You choose whether to help Frankie: helping is easier and avoids a wanted level; refusing gives a harder escape.",
+            "pt": "Você escolhe se ajuda o Frankie: ajudar é mais fácil e evita procurado; recusar deixa a fuga mais difícil."
+          }
+        },
+        {
+          "key": "checking-out",
+          "title": "Checking Out",
+          "title_i18n": {
+            "en": "Checking Out",
+            "pt": "Checking Out"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "Closes Chapter 2 and the motel. Guides recommend having at least $15,000 and making a manual save before starting.",
+          "details_i18n": {
+            "en": "Closes Chapter 2 and the motel. Guides recommend having at least $15,000 and making a manual save before starting.",
+            "pt": "Encerra o Capítulo 2 e o motel. Os guias recomendam ter pelo menos US$ 15.000 e fazer um save manual antes de começar."
+          }
+        }
+      ]
+    },
+    {
+      "key": "chapter-3-tits-ass-drug-money",
+      "title": "Chapter 3: T**s Ass Drug Money",
+      "title_i18n": {
+        "en": "Chapter 3: T**s Ass Drug Money",
+        "pt": "Capítulo 3: T**s Ass Drug Money"
+      },
+      "items": [
+        {
+          "key": "welcome-to-vice-city",
+          "title": "Welcome to Vice City",
+          "title_i18n": {
+            "en": "Welcome to Vice City",
+            "pt": "Welcome to Vice City"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "You can take or decline Dre'Quan's money.",
+          "details_i18n": {
+            "en": "You can take or decline Dre'Quan's money.",
+            "pt": "Você pode aceitar ou recusar o dinheiro do Dre'Quan."
+          }
+        },
+        {
+          "key": "dealers-choice",
+          "title": "Dealer's Choice",
+          "title_i18n": {
+            "en": "Dealer's Choice",
+            "pt": "Dealer's Choice"
+          },
+          "description": "Jason.",
+          "description_i18n": {
+            "en": "Jason.",
+            "pt": "Jason."
+          },
+          "details": "You choose between selling pure or cut product. Also starts the path to Yago's street races.",
+          "details_i18n": {
+            "en": "You choose between selling pure or cut product. Also starts the path to Yago's street races.",
+            "pt": "Você escolhe vender o produto puro ou batizado. Também abre o caminho para as corridas do Yago."
+          }
+        },
+        {
+          "key": "meet-the-heders",
+          "title": "Meet the Heders",
+          "title_i18n": {
+            "en": "Meet the Heders",
+            "pt": "Meet the Heders"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "dubious-provenance",
+          "title": "Dubious Provenance",
+          "title_i18n": {
+            "en": "Dubious Provenance",
+            "pt": "Dubious Provenance"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "One guide reports that backing Halifax on the statue deal locks Parts 2 and 3 of that thread, costing $2,500 and a '32 Hustler. Missions cannot be replayed, so save first if you care about it.",
+          "details_i18n": {
+            "en": "One guide reports that backing Halifax on the statue deal locks Parts 2 and 3 of that thread, costing $2,500 and a '32 Hustler. Missions cannot be replayed, so save first if you care about it.",
+            "pt": "Um guia diz que apoiar o Halifax no negócio da estátua bloqueia as Partes 2 e 3 dessa linha, custando US$ 2.500 e um '32 Hustler. Missões não podem ser repetidas, então salve antes se isso importar para você."
+          }
+        },
+        {
+          "key": "mami-knows-best",
+          "title": "Mami Knows Best",
+          "title_i18n": {
+            "en": "Mami Knows Best",
+            "pt": "Mami Knows Best"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          }
+        },
+        {
+          "key": "south-leonida-real-estate",
+          "title": "South Leonida Real Estate",
+          "title_i18n": {
+            "en": "South Leonida Real Estate",
+            "pt": "South Leonida Real Estate"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          }
+        },
+        {
+          "key": "tyrone",
+          "title": "Tyrone",
+          "title_i18n": {
+            "en": "Tyrone",
+            "pt": "Tyrone"
+          },
+          "description": "Jason.",
+          "description_i18n": {
+            "en": "Jason.",
+            "pt": "Jason."
+          }
+        },
+        {
+          "key": "here-kitty-kitty",
+          "title": "Here, Kitty Kitty",
+          "title_i18n": {
+            "en": "Here, Kitty Kitty",
+            "pt": "Here, Kitty Kitty"
+          },
+          "description": "Jason.",
+          "description_i18n": {
+            "en": "Jason.",
+            "pt": "Jason."
+          },
+          "details": "Opens Tyrone's Kitty Litter Labs jobs.",
+          "details_i18n": {
+            "en": "Opens Tyrone's Kitty Litter Labs jobs.",
+            "pt": "Abre os serviços do Tyrone nos laboratórios Kitty Litter."
+          }
+        },
+        {
+          "key": "car-service",
+          "title": "Car Service",
+          "title_i18n": {
+            "en": "Car Service",
+            "pt": "Car Service"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          },
+          "details": "With Mami Knows Best, opens Andy's questline.",
+          "details_i18n": {
+            "en": "With Mami Knows Best, opens Andy's questline.",
+            "pt": "Junto com Mami Knows Best, abre a linha do Andy."
+          }
+        },
+        {
+          "key": "top-billing",
+          "title": "Top Billing",
+          "title_i18n": {
+            "en": "Top Billing",
+            "pt": "Top Billing"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "boobie-time",
+          "title": "Boobie Time",
+          "title_i18n": {
+            "en": "Boobie Time",
+            "pt": "Boobie Time"
+          },
+          "description": "Jason.",
+          "description_i18n": {
+            "en": "Jason.",
+            "pt": "Jason."
+          }
+        },
+        {
+          "key": "first-impressions",
+          "title": "First Impressions",
+          "title_i18n": {
+            "en": "First Impressions",
+            "pt": "First Impressions"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "caught-slipping",
+          "title": "Caught Slipping",
+          "title_i18n": {
+            "en": "Caught Slipping",
+            "pt": "Caught Slipping"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "crosstown-traffic",
+          "title": "Crosstown Traffic",
+          "title_i18n": {
+            "en": "Crosstown Traffic",
+            "pt": "Crosstown Traffic"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "credit-check",
+          "title": "Credit Check",
+          "title_i18n": {
+            "en": "Credit Check",
+            "pt": "Credit Check"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "Unlocks Payday Loans robberies, bank jobs, the Dye Pack Jammer and marked-bill fencing (Bad Luck, I Guess and Dime on the Dollar trophies).",
+          "details_i18n": {
+            "en": "Unlocks Payday Loans robberies, bank jobs, the Dye Pack Jammer and marked-bill fencing (Bad Luck, I Guess and Dime on the Dollar trophies).",
+            "pt": "Desbloqueia os assaltos às Payday Loans, os serviços em bancos, o Dye Pack Jammer e a lavagem de notas marcadas (troféus Bad Luck, I Guess e Dime on the Dollar)."
+          }
+        },
+        {
+          "key": "steal-the-zorrusso-for-randy",
+          "title": "Steal the Zorrusso for Randy",
+          "title_i18n": {
+            "en": "Steal the Zorrusso for Randy",
+            "pt": "Steal the Zorrusso for Randy"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "Also listed as Clonin' Keys, Makin' Gs. Unlocks the Key Cloner (needed for Capital Offense) and Randy's wish list.",
+          "details_i18n": {
+            "en": "Also listed as Clonin' Keys, Makin' Gs. Unlocks the Key Cloner (needed for Capital Offense) and Randy's wish list.",
+            "pt": "Também aparece como Clonin' Keys, Makin' Gs. Desbloqueia o Key Cloner (necessário para Capital Offense) e a lista de desejos do Randy."
+          }
+        },
+        {
+          "key": "sinfrontera-national-bank",
+          "title": "Sinfrontera National Bank",
+          "title_i18n": {
+            "en": "Sinfrontera National Bank",
+            "pt": "Sinfrontera National Bank"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "security-expert",
+          "title": "Security Expert",
+          "title_i18n": {
+            "en": "Security Expert",
+            "pt": "Security Expert"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "ride-or-die",
+          "title": "Ride or Die",
+          "title_i18n": {
+            "en": "Ride or Die",
+            "pt": "Ride or Die"
+          },
+          "description": "Jason.",
+          "description_i18n": {
+            "en": "Jason.",
+            "pt": "Jason."
+          }
+        },
+        {
+          "key": "company-property",
+          "title": "Company Property",
+          "title_i18n": {
+            "en": "Company Property",
+            "pt": "Company Property"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "the-missing-link",
+          "title": "The Missing Link",
+          "title_i18n": {
+            "en": "The Missing Link",
+            "pt": "The Missing Link"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          }
+        },
+        {
+          "key": "safe-word",
+          "title": "Safe Word",
+          "title_i18n": {
+            "en": "Safe Word",
+            "pt": "Safe Word"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "cooties",
+          "title": "Cooties",
+          "title_i18n": {
+            "en": "Cooties",
+            "pt": "Cooties"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          }
+        },
+        {
+          "key": "bricked-up",
+          "title": "Bricked Up",
+          "title_i18n": {
+            "en": "Bricked Up",
+            "pt": "Bricked Up"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "hidden-charges",
+          "title": "Hidden Charges",
+          "title_i18n": {
+            "en": "Hidden Charges",
+            "pt": "Hidden Charges"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "the-cartel-heist",
+          "title": "The Cartel Heist",
+          "title_i18n": {
+            "en": "The Cartel Heist",
+            "pt": "The Cartel Heist"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "Ends Chapter 3. Unlocks Break the Bank and the chapter trophy Vice City, Baby!",
+          "details_i18n": {
+            "en": "Ends Chapter 3. Unlocks Break the Bank and the chapter trophy Vice City, Baby!",
+            "pt": "Encerra o Capítulo 3. Desbloqueia Break the Bank e o troféu de capítulo Vice City, Baby!"
+          }
+        }
+      ]
+    },
+    {
+      "key": "chapter-4-vice-city-baby",
+      "title": "Chapter 4: Vice City, Baby",
+      "title_i18n": {
+        "en": "Chapter 4: Vice City, Baby",
+        "pt": "Capítulo 4: Vice City, Baby"
+      },
+      "items": [
+        {
+          "key": "ocean-beach",
+          "title": "Ocean Beach",
+          "title_i18n": {
+            "en": "Ocean Beach",
+            "pt": "Ocean Beach"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "another-life",
+          "title": "Another Life",
+          "title_i18n": {
+            "en": "Another Life",
+            "pt": "Another Life"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          }
+        },
+        {
+          "key": "company-cars",
+          "title": "Company Cars",
+          "title_i18n": {
+            "en": "Company Cars",
+            "pt": "Company Cars"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "You pick which cars to take; it does not block anything.",
+          "details_i18n": {
+            "en": "You pick which cars to take; it does not block anything.",
+            "pt": "Você escolhe quais carros levar; isso não bloqueia nada."
+          }
+        },
+        {
+          "key": "lawyer-up",
+          "title": "Lawyer Up",
+          "title_i18n": {
+            "en": "Lawyer Up",
+            "pt": "Lawyer Up"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "party-hard",
+          "title": "Party Hard",
+          "title_i18n": {
+            "en": "Party Hard",
+            "pt": "Party Hard"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "heavy-lifting",
+          "title": "Heavy Lifting",
+          "title_i18n": {
+            "en": "Heavy Lifting",
+            "pt": "Heavy Lifting"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "photo-shoot",
+          "title": "Photo/Shoot",
+          "title_i18n": {
+            "en": "Photo/Shoot",
+            "pt": "Photo/Shoot"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "making-gainz",
+          "title": "Making Gainz",
+          "title_i18n": {
+            "en": "Making Gainz",
+            "pt": "Making Gainz"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          },
+          "details": "One guide reports that accepting Nate's offer permanently changes Lucia's look.",
+          "details_i18n": {
+            "en": "One guide reports that accepting Nate's offer permanently changes Lucia's look.",
+            "pt": "Um guia diz que aceitar a proposta do Nate muda o visual da Lucia de forma permanente."
+          }
+        },
+        {
+          "key": "watch-it",
+          "title": "Watch It",
+          "title_i18n": {
+            "en": "Watch It",
+            "pt": "Watch It"
+          },
+          "description": "Jason.",
+          "description_i18n": {
+            "en": "Jason.",
+            "pt": "Jason."
+          }
+        },
+        {
+          "key": "cash-injections",
+          "title": "Cash Injections",
+          "title_i18n": {
+            "en": "Cash Injections",
+            "pt": "Cash Injections"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          }
+        },
+        {
+          "key": "amateur-hour",
+          "title": "Amateur Hour",
+          "title_i18n": {
+            "en": "Amateur Hour",
+            "pt": "Amateur Hour"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          }
+        },
+        {
+          "key": "dirty-work",
+          "title": "Dirty Work",
+          "title_i18n": {
+            "en": "Dirty Work",
+            "pt": "Dirty Work"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "too-much-baggage",
+          "title": "Too Much Baggage",
+          "title_i18n": {
+            "en": "Too Much Baggage",
+            "pt": "Too Much Baggage"
+          },
+          "description": "Jason.",
+          "description_i18n": {
+            "en": "Jason.",
+            "pt": "Jason."
+          }
+        },
+        {
+          "key": "adventures-in-babysitting",
+          "title": "Adventures in Babysitting",
+          "title_i18n": {
+            "en": "Adventures in Babysitting",
+            "pt": "Adventures in Babysitting"
+          },
+          "description": "Jason.",
+          "description_i18n": {
+            "en": "Jason.",
+            "pt": "Jason."
+          }
+        },
+        {
+          "key": "fresh-evidence",
+          "title": "Fresh Evidence",
+          "title_i18n": {
+            "en": "Fresh Evidence",
+            "pt": "Fresh Evidence"
+          },
+          "description": "Jason.",
+          "description_i18n": {
+            "en": "Jason.",
+            "pt": "Jason."
+          }
+        },
+        {
+          "key": "power-play",
+          "title": "Power Play",
+          "title_i18n": {
+            "en": "Power Play",
+            "pt": "Power Play"
+          },
+          "description": "Story mission.",
+          "description_i18n": {
+            "en": "Story mission.",
+            "pt": "Missão da história."
+          }
+        },
+        {
+          "key": "childs-play",
+          "title": "Child's Play",
+          "title_i18n": {
+            "en": "Child's Play",
+            "pt": "Child's Play"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "Unlocks the Family Matters trophy.",
+          "details_i18n": {
+            "en": "Unlocks the Family Matters trophy.",
+            "pt": "Desbloqueia o troféu Family Matters."
+          }
+        },
+        {
+          "key": "headliners",
+          "title": "Headliners",
+          "title_i18n": {
+            "en": "Headliners",
+            "pt": "Headliners"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "Unlocks the DWNFALL trophy.",
+          "details_i18n": {
+            "en": "Unlocks the DWNFALL trophy.",
+            "pt": "Desbloqueia o troféu DWNFALL."
+          }
+        },
+        {
+          "key": "close-surveillance",
+          "title": "Close Surveillance",
+          "title_i18n": {
+            "en": "Close Surveillance",
+            "pt": "Close Surveillance"
+          },
+          "description": "Jason.",
+          "description_i18n": {
+            "en": "Jason.",
+            "pt": "Jason."
+          }
+        },
+        {
+          "key": "delivery-method",
+          "title": "Delivery Method",
+          "title_i18n": {
+            "en": "Delivery Method",
+            "pt": "Delivery Method"
+          },
+          "description": "Jason.",
+          "description_i18n": {
+            "en": "Jason.",
+            "pt": "Jason."
+          }
+        },
+        {
+          "key": "team-building",
+          "title": "Team Building",
+          "title_i18n": {
+            "en": "Team Building",
+            "pt": "Team Building"
+          },
+          "description": "Lucia.",
+          "description_i18n": {
+            "en": "Lucia.",
+            "pt": "Lucia."
+          }
+        },
+        {
+          "key": "fully-catered",
+          "title": "Fully Catered",
+          "title_i18n": {
+            "en": "Fully Catered",
+            "pt": "Fully Catered"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "vcia-takedown",
+          "title": "VCIA Takedown",
+          "title_i18n": {
+            "en": "VCIA Takedown",
+            "pt": "VCIA Takedown"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "Unlocks the Hi-Jacked trophy.",
+          "details_i18n": {
+            "en": "Unlocks the Hi-Jacked trophy.",
+            "pt": "Desbloqueia o troféu Hi-Jacked."
+          }
+        },
+        {
+          "key": "sunset",
+          "title": "Sunset",
+          "title_i18n": {
+            "en": "Sunset",
+            "pt": "Sunset"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "starting-from-zero",
+          "title": "Starting From Zero",
+          "title_i18n": {
+            "en": "Starting From Zero",
+            "pt": "Starting From Zero"
+          },
+          "description": "Story mission.",
+          "description_i18n": {
+            "en": "Story mission.",
+            "pt": "Missão da história."
+          },
+          "details": "Ends Chapter 4 and unlocks Top Of The World, Ma.",
+          "details_i18n": {
+            "en": "Ends Chapter 4 and unlocks Top Of The World, Ma.",
+            "pt": "Encerra o Capítulo 4 e desbloqueia Top Of The World, Ma."
+          }
+        }
+      ]
+    },
+    {
+      "key": "chapter-5-top-of-the-world-ma",
+      "title": "Chapter 5: Top of the World, Ma",
+      "title_i18n": {
+        "en": "Chapter 5: Top of the World, Ma",
+        "pt": "Capítulo 5: Top of the World, Ma"
+      },
+      "items": [
+        {
+          "key": "bird-in-the-hand",
+          "title": "Bird in the Hand",
+          "title_i18n": {
+            "en": "Bird in the Hand",
+            "pt": "Bird in the Hand"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          }
+        },
+        {
+          "key": "taking-liberties",
+          "title": "Taking Liberties",
+          "title_i18n": {
+            "en": "Taking Liberties",
+            "pt": "Taking Liberties"
+          },
+          "description": "Story mission.",
+          "description_i18n": {
+            "en": "Story mission.",
+            "pt": "Missão da história."
+          }
+        },
+        {
+          "key": "vc-baby",
+          "title": "VC Baby",
+          "title_i18n": {
+            "en": "VC Baby",
+            "pt": "VC Baby"
+          },
+          "description": "Story mission.",
+          "description_i18n": {
+            "en": "Story mission.",
+            "pt": "Missão da história."
+          }
+        },
+        {
+          "key": "doggie-bag",
+          "title": "Doggie Bag",
+          "title_i18n": {
+            "en": "Doggie Bag",
+            "pt": "Doggie Bag"
+          },
+          "description": "Story mission.",
+          "description_i18n": {
+            "en": "Story mission.",
+            "pt": "Missão da história."
+          }
+        },
+        {
+          "key": "operation-savage-glory",
+          "title": "Operation Savage Glory",
+          "title_i18n": {
+            "en": "Operation Savage Glory",
+            "pt": "Operation Savage Glory"
+          },
+          "description": "Story mission.",
+          "description_i18n": {
+            "en": "Story mission.",
+            "pt": "Missão da história."
+          },
+          "details": "Unlocks the Snow Storm trophy.",
+          "details_i18n": {
+            "en": "Unlocks the Snow Storm trophy.",
+            "pt": "Desbloqueia o troféu Snow Storm."
+          }
+        },
+        {
+          "key": "protective-custody",
+          "title": "Protective Custody",
+          "title_i18n": {
+            "en": "Protective Custody",
+            "pt": "Protective Custody"
+          },
+          "description": "Jason and Lucia.",
+          "description_i18n": {
+            "en": "Jason and Lucia.",
+            "pt": "Jason e Lucia."
+          },
+          "details": "A relationship decision happens at the start of this mission and shapes the ending. Make a manual save before starting.",
+          "details_i18n": {
+            "en": "A relationship decision happens at the start of this mission and shapes the ending. Make a manual save before starting.",
+            "pt": "Uma decisão de relacionamento acontece no início desta missão e influencia o final. Faça um save manual antes de começar."
+          }
+        },
+        {
+          "key": "the-end-of-the-road",
+          "title": "The End of the Road",
+          "title_i18n": {
+            "en": "The End of the Road",
+            "pt": "The End of the Road"
+          },
+          "description": "The final mission.",
+          "description_i18n": {
+            "en": "The final mission.",
+            "pt": "A missão final."
+          },
+          "details": "Unlocks You Gotta Know When to Get Off (gold). The ending depends on choices in this mission and earlier ones (relationship level, Criminal Profile, savings); guides do not agree on the total number of endings and no trophy is tied to a specific one. After the credits the game returns you to just before this mission, so you can play the finale again for a different ending. Keep a manual save from before the point-of-no-return warning.",
+          "details_i18n": {
+            "en": "Unlocks You Gotta Know When to Get Off (gold). The ending depends on choices in this mission and earlier ones (relationship level, Criminal Profile, savings); guides do not agree on the total number of endings and no trophy is tied to a specific one. After the credits the game returns you to just before this mission, so you can play the finale again for a different ending. Keep a manual save from before the point-of-no-return warning.",
+            "pt": "Desbloqueia You Gotta Know When to Get Off (ouro). O final depende das escolhas desta missão e de antes (relacionamento, Perfil Criminal, economias); os guias não concordam sobre quantos finais existem e nenhum troféu exige um final específico. Depois dos créditos o jogo volta para logo antes desta missão, então dá para jogar o final de novo para ver outro desfecho. Guarde um save manual de antes do aviso de ponto sem volta."
+          }
+        }
+      ]
+    },
+    {
+      "key": "strangers-and-freaks",
+      "title": "Strangers & Freaks",
+      "title_i18n": {
+        "en": "Strangers & Freaks",
+        "pt": "Strangers & Freaks"
+      },
+      "kind": "side",
+      "description": "Eight finished strands unlock the Strangers & Freaks trophy. Guides do not agree on exactly which strands count, so watch the in-game trophy counter.",
+      "description_i18n": {
+        "en": "Eight finished strands unlock the Strangers & Freaks trophy. Guides do not agree on exactly which strands count, so watch the in-game trophy counter.",
+        "pt": "Oito linhas concluídas desbloqueiam o troféu Strangers & Freaks. Os guias não concordam sobre quais linhas contam, então acompanhe o contador do troféu no jogo."
+      },
+      "items": [
+        {
+          "key": "dr-merle-no-flushers",
+          "title": "Dr. Merle: No Flushers",
+          "title_i18n": {
+            "en": "Dr. Merle: No Flushers",
+            "pt": "Dr. Merle: No Flushers"
+          },
+          "description": "Scan a No Flushers poster, answer TRUTH and meet at Frank's Waffles.",
+          "description_i18n": {
+            "en": "Scan a No Flushers poster, answer TRUTH and meet at Frank's Waffles.",
+            "pt": "Escaneie um cartaz No Flushers, responda TRUTH e vá ao Frank's Waffles."
+          },
+          "details": "One mission, The Final Flush, ending at the sewage plant. Available any time. Reward reported as a permanent Stamina boost.",
+          "details_i18n": {
+            "en": "One mission, The Final Flush, ending at the sewage plant. Available any time. Reward reported as a permanent Stamina boost.",
+            "pt": "Uma missão, The Final Flush, que termina na estação de esgoto. Disponível a qualquer momento. A recompensa relatada é um aumento permanente de Stamina."
+          },
+          "image_url": "https://www.youtube.com/watch?v=uBfV-VIV8b0"
+        },
+        {
+          "key": "freddie-bunker",
+          "title": "Freddie: Retest Freddie's Defenses",
+          "title_i18n": {
+            "en": "Freddie: Retest Freddie's Defenses",
+            "pt": "Freddie: Retest Freddie's Defenses"
+          },
+          "description": "Visit Freddie's compound north of Lake Leonida.",
+          "description_i18n": {
+            "en": "Visit Freddie's compound north of Lake Leonida.",
+            "pt": "Visite o complexo do Freddie ao norte do Lake Leonida."
+          },
+          "details": "One mission. Reward: $10,000 and the hurricane weather unlock.",
+          "details_i18n": {
+            "en": "One mission. Reward: $10,000 and the hurricane weather unlock.",
+            "pt": "Uma missão. Recompensa: US$ 10.000 e a liberação do clima de furacão."
+          },
+          "image_url": "https://www.youtube.com/watch?v=FUYuWqYZrqU"
+        },
+        {
+          "key": "dodos-rising",
+          "title": "Dodos Rising",
+          "title_i18n": {
+            "en": "Dodos Rising",
+            "pt": "Dodos Rising"
+          },
+          "description": "Help the protesters from the Vice City Oceanarium on Catalan Key.",
+          "description_i18n": {
+            "en": "Help the protesters from the Vice City Oceanarium on Catalan Key.",
+            "pt": "Ajude os manifestantes do Vice City Oceanarium, em Catalan Key."
+          },
+          "details": "Four missions: Bring Out the Chimp, Sisters of the Sea, Twin Flames and Dodo Rise. One ends at a lab south of Vice City's airport. Reward: $5,000.",
+          "details_i18n": {
+            "en": "Four missions: Bring Out the Chimp, Sisters of the Sea, Twin Flames and Dodo Rise. One ends at a lab south of Vice City's airport. Reward: $5,000.",
+            "pt": "Quatro missões: Bring Out the Chimp, Sisters of the Sea, Twin Flames e Dodo Rise. Uma termina num laboratório ao sul do aeroporto de Vice City. Recompensa: US$ 5.000."
+          }
+        },
+        {
+          "key": "kirk-skunk-ape",
+          "title": "Kirk: the Skunk Ape",
+          "title_i18n": {
+            "en": "Kirk: the Skunk Ape",
+            "pt": "Kirk: the Skunk Ape"
+          },
+          "description": "Take a flyer at Skeeter's or the Rusty Anchor and call Kirk.",
+          "description_i18n": {
+            "en": "Take a flyer at Skeeter's or the Rusty Anchor and call Kirk.",
+            "pt": "Pegue um panfleto no Skeeter's ou no Rusty Anchor e ligue para o Kirk."
+          },
+          "details": "Three missions (from Chapter 1): Skunk Apeology 101, Search for Tree Effigies and Advanced Skunk Apeonomics. Two of them only work at night in the swamp. Rewards include the Mister Mangrove Laird 350 and up to $11,000.",
+          "details_i18n": {
+            "en": "Three missions (from Chapter 1): Skunk Apeology 101, Search for Tree Effigies and Advanced Skunk Apeonomics. Two of them only work at night in the swamp. Rewards include the Mister Mangrove Laird 350 and up to $11,000.",
+            "pt": "Três missões (a partir do Capítulo 1): Skunk Apeology 101, Search for Tree Effigies e Advanced Skunk Apeonomics. Duas só funcionam à noite, no pântano. As recompensas incluem o Mister Mangrove Laird 350 e até US$ 11.000."
+          },
+          "image_url": "https://www.youtube.com/watch?v=2F0Sz7f_ACo"
+        },
+        {
+          "key": "kyle-mckittrick",
+          "title": "Kyle McKittrick",
+          "title_i18n": {
+            "en": "Kyle McKittrick",
+            "pt": "Kyle McKittrick"
+          },
+          "description": "Take the flyer outside the Starlet Motel; the farm is near Port Gellhorn.",
+          "description_i18n": {
+            "en": "Take the flyer outside the Starlet Motel; the farm is near Port Gellhorn.",
+            "pt": "Pegue o panfleto em frente ao Starlet Motel; a fazenda fica perto de Port Gellhorn."
+          },
+          "details": "Three missions: Check Out McKittrick Farm, Collect Chemicals for Kyle and Buddy?. In Collect Chemicals you can take $1,000 or haggle for more, which starts a gunfight.",
+          "details_i18n": {
+            "en": "Three missions: Check Out McKittrick Farm, Collect Chemicals for Kyle and Buddy?. In Collect Chemicals you can take $1,000 or haggle for more, which starts a gunfight.",
+            "pt": "Três missões: Check Out McKittrick Farm, Collect Chemicals for Kyle e Buddy?. Em Collect Chemicals você pode aceitar US$ 1.000 ou pechinchar por mais, o que começa um tiroteio."
+          }
+        },
+        {
+          "key": "alvan-missing-tourists",
+          "title": "Alvan: Gellhorn's Missing Tourists",
+          "title_i18n": {
+            "en": "Alvan: Gellhorn's Missing Tourists",
+            "pt": "Alvan: Gellhorn's Missing Tourists"
+          },
+          "description": "Port Gellhorn, from Chapter 2.",
+          "description_i18n": {
+            "en": "Port Gellhorn, from Chapter 2.",
+            "pt": "Port Gellhorn, a partir do Capítulo 2."
+          },
+          "details": "Two missions: Gellhorn's Missing Tourists and Missing Person (Return to the Trophy Room). Only one guide lists this strand, so check it with the in-game counter.",
+          "details_i18n": {
+            "en": "Two missions: Gellhorn's Missing Tourists and Missing Person (Return to the Trophy Room). Only one guide lists this strand, so check it with the in-game counter.",
+            "pt": "Duas missões: Gellhorn's Missing Tourists e Missing Person (Return to the Trophy Room). Só um guia lista esta linha, então confira no contador do jogo."
+          }
+        },
+        {
+          "key": "yago-street-racing",
+          "title": "Yago: street racing",
+          "title_i18n": {
+            "en": "Yago: street racing",
+            "pt": "Yago: street racing"
+          },
+          "description": "Salton, Vice City, after Dealer's Choice and Manuel's message.",
+          "description_i18n": {
+            "en": "Salton, Vice City, after Dealer's Choice and Manuel's message.",
+            "pt": "Salton, Vice City, depois de Dealer's Choice e da mensagem do Manuel."
+          },
+          "details": "Four missions: Join a Street Race, Bumper to Bumper, Race Against Yago and Brother to Brother. Race Against Yago has a time limit (hourglass icon) and can be missed; save before letting time pass.",
+          "details_i18n": {
+            "en": "Four missions: Join a Street Race, Bumper to Bumper, Race Against Yago and Brother to Brother. Race Against Yago has a time limit (hourglass icon) and can be missed; save before letting time pass.",
+            "pt": "Quatro missões: Join a Street Race, Bumper to Bumper, Race Against Yago e Brother to Brother. Race Against Yago tem prazo (ícone de ampulheta) e pode ser perdida; salve antes de deixar o tempo passar."
+          },
+          "image_url": "https://www.youtube.com/watch?v=K9qVzggPYTA"
+        },
+        {
+          "key": "papa-audacity",
+          "title": "Papa Audacity: the Unknown Stuntman",
+          "title_i18n": {
+            "en": "Papa Audacity: the Unknown Stuntman",
+            "pt": "Papa Audacity: the Unknown Stuntman"
+          },
+          "description": "Park at the south end of Ocean Beach, from Chapter 3.",
+          "description_i18n": {
+            "en": "Park at the south end of Ocean Beach, from Chapter 3.",
+            "pt": "Parque no extremo sul de Ocean Beach, a partir do Capítulo 3."
+          },
+          "details": "Up to six missions: The Unknown Stuntman, Trial by Tire, Quit Your Job, Sell Your House, AudaCity Stunts, Catching a Whale and The Audacity. Guides disagree on the count.",
+          "details_i18n": {
+            "en": "Up to six missions: The Unknown Stuntman, Trial by Tire, Quit Your Job, Sell Your House, AudaCity Stunts, Catching a Whale and The Audacity. Guides disagree on the count.",
+            "pt": "Até seis missões: The Unknown Stuntman, Trial by Tire, Quit Your Job, Sell Your House, AudaCity Stunts, Catching a Whale e The Audacity. Os guias não concordam sobre a quantidade."
+          }
+        },
+        {
+          "key": "pilot-pete-the-last-mile",
+          "title": "Pilot Pete: The Last Mile",
+          "title_i18n": {
+            "en": "Pilot Pete: The Last Mile",
+            "pt": "Pilot Pete: The Last Mile"
+          },
+          "description": "Jason: Sundown Private Airfield, Leonard County, from Chapter 4.",
+          "description_i18n": {
+            "en": "Jason: Sundown Private Airfield, Leonard County, from Chapter 4.",
+            "pt": "Jason: Sundown Private Airfield, Leonard County, a partir do Capítulo 4."
+          },
+          "details": "Five delivery missions, starting with Passing the Torch and Backseat Pilot.",
+          "details_i18n": {
+            "en": "Five delivery missions, starting with Passing the Torch and Backseat Pilot.",
+            "pt": "Cinco missões de entrega, começando com Passing the Torch e Backseat Pilot."
+          },
+          "image_url": "https://www.youtube.com/watch?v=0gIs_xHAXhw"
+        }
+      ]
+    },
+    {
+      "key": "character-questlines",
+      "title": "Character questlines",
+      "title_i18n": {
+        "en": "Character questlines",
+        "pt": "Linhas de personagens"
+      },
+      "kind": "side",
+      "description": "Each of these characters has a trophy for finishing their line. They do not count toward Strangers & Freaks.",
+      "description_i18n": {
+        "en": "Each of these characters has a trophy for finishing their line. They do not count toward Strangers & Freaks.",
+        "pt": "Cada um destes personagens tem um troféu por concluir sua linha. Eles não contam para Strangers & Freaks."
+      },
+      "items": [
+        {
+          "key": "kenton-treasure-diving",
+          "title": "Kenton: treasure diving",
+          "title_i18n": {
+            "en": "Kenton: treasure diving",
+            "pt": "Kenton: treasure diving"
+          },
+          "description": "Search the dive sites around Key Lento, unlocked by Island Dreams.",
+          "description_i18n": {
+            "en": "Search the dive sites around Key Lento, unlocked by Island Dreams.",
+            "pt": "Explore os pontos de mergulho em Key Lento, liberados por Island Dreams."
+          },
+          "details": "Three missions: Search the Dive Sites, Check in with Kenton and Maritime Dispute. Finishing Maritime Dispute unlocks This Was No Boat Accident. Kenton comes back between Chapters 2 and 3, so it cannot be missed.",
+          "details_i18n": {
+            "en": "Three missions: Search the Dive Sites, Check in with Kenton and Maritime Dispute. Finishing Maritime Dispute unlocks This Was No Boat Accident. Kenton comes back between Chapters 2 and 3, so it cannot be missed.",
+            "pt": "Três missões: Search the Dive Sites, Check in with Kenton e Maritime Dispute. Concluir Maritime Dispute desbloqueia This Was No Boat Accident. O Kenton volta entre os Capítulos 2 e 3, então não dá para perder."
+          },
+          "image_url": "https://www.youtube.com/watch?v=t03FfdUQcBw"
+        },
+        {
+          "key": "cal-fishing-challenge",
+          "title": "Cal: Catch a Bigger Fish",
+          "title_i18n": {
+            "en": "Cal: Catch a Bigger Fish",
+            "pt": "Cal: Catch a Bigger Fish"
+          },
+          "description": "After Feng Shui, go to the purple fishing pin west of Key Lento and beat Cal.",
+          "description_i18n": {
+            "en": "After Feng Shui, go to the purple fishing pin west of Key Lento and beat Cal.",
+            "pt": "Depois de Feng Shui, vá ao marcador roxo de pesca a oeste de Key Lento e vença o Cal."
+          },
+          "details": "Unlocks Baited My Tackle.",
+          "details_i18n": {
+            "en": "Unlocks Baited My Tackle.",
+            "pt": "Desbloqueia Baited My Tackle."
+          },
+          "image_url": "https://www.youtube.com/watch?v=oZwAcK0bjkE"
+        },
+        {
+          "key": "bret-vogel-hunting",
+          "title": "Bret Vogel: hunting",
+          "title_i18n": {
+            "en": "Bret Vogel: hunting",
+            "pt": "Bret Vogel: hunting"
+          },
+          "description": "Jason: meet Bret in Lummox County after Coffee Break.",
+          "description_i18n": {
+            "en": "Jason: meet Bret in Lummox County after Coffee Break.",
+            "pt": "Jason: encontre o Bret em Lummox County depois de Coffee Break."
+          },
+          "details": "Hunt a unique animal for Bret (photograph it and call him) to unlock Fair Game. The last three of his 15 Target Decks include unique animals. Reward includes the Killtelligence SM-69 rifle.",
+          "details_i18n": {
+            "en": "Hunt a unique animal for Bret (photograph it and call him) to unlock Fair Game. The last three of his 15 Target Decks include unique animals. Reward includes the Killtelligence SM-69 rifle.",
+            "pt": "Cace um animal único para o Bret (fotografe e ligue para ele) para desbloquear Fair Game. Os três últimos dos 15 Target Decks dele incluem animais únicos. A recompensa inclui o rifle Killtelligence SM-69."
+          },
+          "image_url": "https://www.youtube.com/watch?v=6I2biQoz4S0"
+        },
+        {
+          "key": "bret-target-decks",
+          "title": "Bret's Target Decks (15)",
+          "title_i18n": {
+            "en": "Bret's Target Decks (15)",
+            "pt": "Bret's Target Decks (15)"
+          },
+          "description": "Jason: complete all 15 hunting Target Decks.",
+          "description_i18n": {
+            "en": "Jason: complete all 15 hunting Target Decks.",
+            "pt": "Jason: complete os 15 Target Decks de caça."
+          },
+          "details": "All 15 count toward 100% completion.",
+          "details_i18n": {
+            "en": "All 15 count toward 100% completion.",
+            "pt": "Os 15 contam para os 100%."
+          }
+        },
+        {
+          "key": "billy-thrillbillies",
+          "title": "Billy: Thrillbillies",
+          "title_i18n": {
+            "en": "Billy: Thrillbillies",
+            "pt": "Billy: Thrillbillies"
+          },
+          "description": "Thrillbilly Mud Club, Kelly County, after Coffee Break.",
+          "description_i18n": {
+            "en": "Thrillbilly Mud Club, Kelly County, after Coffee Break.",
+            "pt": "Thrillbilly Mud Club, Kelly County, depois de Coffee Break."
+          },
+          "details": "Missions include Thrillbillies, Twist Wrist, Smash, Grab, Mall Rats, The Impaler and Hometown Heroes. Finishing Hometown Heroes unlocks The Lone Rider.",
+          "details_i18n": {
+            "en": "Missions include Thrillbillies, Twist Wrist, Smash, Grab, Mall Rats, The Impaler and Hometown Heroes. Finishing Hometown Heroes unlocks The Lone Rider.",
+            "pt": "As missões incluem Thrillbillies, Twist Wrist, Smash, Grab, Mall Rats, The Impaler e Hometown Heroes. Concluir Hometown Heroes desbloqueia The Lone Rider."
+          },
+          "image_url": "https://www.youtube.com/watch?v=-QXBctKeVfY"
+        },
+        {
+          "key": "andy-cellerica",
+          "title": "Andy: Cellerica",
+          "title_i18n": {
+            "en": "Andy: Cellerica",
+            "pt": "Andy: Cellerica"
+          },
+          "description": "Lucia: Belville, after Mami Knows Best and Car Service.",
+          "description_i18n": {
+            "en": "Lucia: Belville, after Mami Knows Best and Car Service.",
+            "pt": "Lucia: Belville, depois de Mami Knows Best e Car Service."
+          },
+          "details": "Missions include Climbing the Cellerichain (three parts), Pay the Cellerica Fee, Peach!, Read the Label and Puff Puff Pass. Finishing Puff Puff Pass unlocks Road to Rehabilitation.",
+          "details_i18n": {
+            "en": "Missions include Climbing the Cellerichain (three parts), Pay the Cellerica Fee, Peach!, Read the Label and Puff Puff Pass. Finishing Puff Puff Pass unlocks Road to Rehabilitation.",
+            "pt": "As missões incluem Climbing the Cellerichain (três partes), Pay the Cellerica Fee, Peach!, Read the Label e Puff Puff Pass. Concluir Puff Puff Pass desbloqueia Road to Rehabilitation."
+          },
+          "image_url": "https://www.youtube.com/watch?v=MOOyUX4KNJw"
+        },
+        {
+          "key": "randy-wish-list",
+          "title": "Randy: the wish list",
+          "title_i18n": {
+            "en": "Randy: the wish list",
+            "pt": "Randy: the wish list"
+          },
+          "description": "After Steal the Zorrusso for Randy, use the wish-list board.",
+          "description_i18n": {
+            "en": "After Steal the Zorrusso for Randy, use the wish-list board.",
+            "pt": "Depois de Steal the Zorrusso for Randy, use o quadro da lista de desejos."
+          },
+          "details": "Six jobs: Randy's Wish List, Steal the Coquette D10, Dale Mamba, Mansion Thrax, Delivery Day and Collect the Tempesta. Finishing Delivery Day unlocks Supply & Demand.",
+          "details_i18n": {
+            "en": "Six jobs: Randy's Wish List, Steal the Coquette D10, Dale Mamba, Mansion Thrax, Delivery Day and Collect the Tempesta. Finishing Delivery Day unlocks Supply & Demand.",
+            "pt": "Seis serviços: Randy's Wish List, Steal the Coquette D10, Dale Mamba, Mansion Thrax, Delivery Day e Collect the Tempesta. Concluir Delivery Day desbloqueia Supply & Demand."
+          }
+        },
+        {
+          "key": "tyrone-kitty-litter-labs",
+          "title": "Tyrone: Kitty Litter Labs",
+          "title_i18n": {
+            "en": "Tyrone: Kitty Litter Labs",
+            "pt": "Tyrone: Kitty Litter Labs"
+          },
+          "description": "Jason: after Here, Kitty Kitty, hit the synthetic lab markers.",
+          "description_i18n": {
+            "en": "Jason: after Here, Kitty Kitty, hit the synthetic lab markers.",
+            "pt": "Jason: depois de Here, Kitty Kitty, ataque os laboratórios marcados no mapa."
+          },
+          "details": "Two missions: Take Out Kitty Litter and Spin On This. Finishing Spin On This unlocks Spin On This!",
+          "details_i18n": {
+            "en": "Two missions: Take Out Kitty Litter and Spin On This. Finishing Spin On This unlocks Spin On This!",
+            "pt": "Duas missões: Take Out Kitty Litter e Spin On This. Concluir Spin On This desbloqueia Spin On This!"
+          },
+          "image_url": "https://www.youtube.com/watch?v=6ILipDmaYhc"
+        }
+      ]
+    },
+    {
+      "key": "other-contacts-and-jobs",
+      "title": "Other contacts and jobs",
+      "title_i18n": {
+        "en": "Other contacts and jobs",
+        "pt": "Outros contatos e serviços"
+      },
+      "kind": "side",
+      "items": [
+        {
+          "key": "shirley-errands",
+          "title": "Shirley: rum and the scooter",
+          "title_i18n": {
+            "en": "Shirley: rum and the scooter",
+            "pt": "Shirley: rum and the scooter"
+          },
+          "description": "Chapter 1: Get Shirley's Rum and Steal the Scooter.",
+          "description_i18n": {
+            "en": "Chapter 1: Get Shirley's Rum and Steal the Scooter.",
+            "pt": "Capítulo 1: Get Shirley's Rum e Steal the Scooter."
+          },
+          "details": "Missable: these errands disappear after Tourist Trap. Steal the Scooter gives the Penumbra.",
+          "details_i18n": {
+            "en": "Missable: these errands disappear after Tourist Trap. Steal the Scooter gives the Penumbra.",
+            "pt": "Pode ser perdido: estes pedidos somem depois de Tourist Trap. Steal the Scooter dá o Penumbra."
+          }
+        },
+        {
+          "key": "moses-vehicles",
+          "title": "Moses: vehicle deliveries",
+          "title_i18n": {
+            "en": "Moses: vehicle deliveries",
+            "pt": "Moses: vehicle deliveries"
+          },
+          "description": "Chapter 2: steal and deliver vehicles for Moses.",
+          "description_i18n": {
+            "en": "Chapter 2: steal and deliver vehicles for Moses.",
+            "pt": "Capítulo 2: roube e entregue veículos para o Moses."
+          },
+          "details": "Includes Collect Moses' Gift. Moses also buys vehicles (fencing).",
+          "details_i18n": {
+            "en": "Includes Collect Moses' Gift. Moses also buys vehicles (fencing).",
+            "pt": "Inclui Collect Moses' Gift. O Moses também compra veículos (receptação)."
+          }
+        },
+        {
+          "key": "kingpin-bowling-job",
+          "title": "Hit Kingpin Bowling",
+          "title_i18n": {
+            "en": "Hit Kingpin Bowling",
+            "pt": "Hit Kingpin Bowling"
+          },
+          "description": "Chapter 2 job in Port Gellhorn, after Coffee Break: steal three valuables and escape.",
+          "description_i18n": {
+            "en": "Chapter 2 job in Port Gellhorn, after Coffee Break: steal three valuables and escape.",
+            "pt": "Serviço do Capítulo 2 em Port Gellhorn, depois de Coffee Break: roube três objetos de valor e fuja."
+          },
+          "details": "Take the luxury watch (south-east office), the Gutterball Moreland 850 shotgun (north-east, by the pool table) and the safe in the north-east office (code 0300, or bring sticky bombs from Ammu-Nation). Escaping with all three unlocks Let's Go Bowling. If you miss items the job comes back later.",
+          "details_i18n": {
+            "en": "Take the luxury watch (south-east office), the Gutterball Moreland 850 shotgun (north-east, by the pool table) and the safe in the north-east office (code 0300, or bring sticky bombs from Ammu-Nation). Escaping with all three unlocks Let's Go Bowling. If you miss items the job comes back later.",
+            "pt": "Pegue o relógio de luxo (escritório sudeste), a escopeta Gutterball Moreland 850 (nordeste, perto da mesa de sinuca) e o cofre no escritório nordeste (código 0300 ou leve bombas adesivas da Ammu-Nation). Fugir com os três desbloqueia Let's Go Bowling. Se faltar algum item, o serviço volta depois."
+          },
+          "image_url": "https://www.youtube.com/watch?v=iMci8gAD0tc"
+        },
+        {
+          "key": "yasmani-robbery-jobs",
+          "title": "Yasmani: robbery jobs",
+          "title_i18n": {
+            "en": "Yasmani: robbery jobs",
+            "pt": "Yasmani: robbery jobs"
+          },
+          "description": "Chapter 3: jewelry stores, ATMs, Payday Loans, bank jobs and Tail the Security Van.",
+          "description_i18n": {
+            "en": "Chapter 3: jewelry stores, ATMs, Payday Loans, bank jobs and Tail the Security Van.",
+            "pt": "Capítulo 3: joalherias, caixas eletrônicos, Payday Loans, bancos e Tail the Security Van."
+          },
+          "details": "Yasmani also fences stolen jewelry.",
+          "details_i18n": {
+            "en": "Yasmani also fences stolen jewelry.",
+            "pt": "O Yasmani também compra joias roubadas."
+          }
+        },
+        {
+          "key": "dunk-robbery-tips",
+          "title": "Dunk's Robbery Tips",
+          "title_i18n": {
+            "en": "Dunk's Robbery Tips",
+            "pt": "Dunk's Robbery Tips"
+          },
+          "description": "Chapter 3: Dunk's robbery tutorial jobs.",
+          "description_i18n": {
+            "en": "Chapter 3: Dunk's robbery tutorial jobs.",
+            "pt": "Capítulo 3: os serviços de dicas de roubo do Dunk."
+          }
+        },
+        {
+          "key": "eddie-acosta-party",
+          "title": "Attend Eddie Acosta's Party",
+          "title_i18n": {
+            "en": "Attend Eddie Acosta's Party",
+            "pt": "Attend Eddie Acosta's Party"
+          },
+          "description": "Chapter 4: go alone to the party in Heathcliff Heights.",
+          "description_i18n": {
+            "en": "Chapter 4: go alone to the party in Heathcliff Heights.",
+            "pt": "Capítulo 4: vá sozinho à festa em Heathcliff Heights."
+          }
+        },
+        {
+          "key": "shayna-free-call",
+          "title": "Shayna: This Is a Free Call From...",
+          "title_i18n": {
+            "en": "Shayna: This Is a Free Call From...",
+            "pt": "Shayna: This Is a Free Call From..."
+          },
+          "description": "Lucia, Chapter 4.",
+          "description_i18n": {
+            "en": "Lucia, Chapter 4.",
+            "pt": "Lucia, Capítulo 4."
+          },
+          "details": "Time-limited and missable. Not required for the platinum or 100%.",
+          "details_i18n": {
+            "en": "Time-limited and missable. Not required for the platinum or 100%.",
+            "pt": "Tem prazo e pode ser perdida. Não é necessária para a platina nem para os 100%."
+          }
+        },
+        {
+          "key": "serial-killer-mystery",
+          "title": "Serial Killer Mystery",
+          "title_i18n": {
+            "en": "Serial Killer Mystery",
+            "pt": "Serial Killer Mystery"
+          },
+          "description": "Start from the Missing Persons posters at the Starlet Motel.",
+          "description_i18n": {
+            "en": "Start from the Missing Persons posters at the Starlet Motel.",
+            "pt": "Comece pelos cartazes de pessoas desaparecidas no Starlet Motel."
+          },
+          "details": "A hidden investigation that leads to a warehouse opposite Moses's garage and later an abandoned mine.",
+          "details_i18n": {
+            "en": "A hidden investigation that leads to a warehouse opposite Moses's garage and later an abandoned mine.",
+            "pt": "Uma investigação escondida que leva a um galpão em frente à garagem do Moses e depois a uma mina abandonada."
+          }
+        }
+      ]
+    },
+    {
+      "key": "secrets-and-easter-eggs",
+      "title": "Secrets and easter eggs",
+      "title_i18n": {
+        "en": "Secrets and easter eggs",
+        "pt": "Segredos e easter eggs"
+      },
+      "kind": "side",
+      "description": "Hidden quests and references. Only the UFO abduction gives a trophy.",
+      "description_i18n": {
+        "en": "Hidden quests and references. Only the UFO abduction gives a trophy.",
+        "pt": "Missões escondidas e referências. Só a abdução do OVNI dá troféu."
+      },
+      "items": [
+        {
+          "key": "ufo-abduction",
+          "title": "UFO abduction (The Truth Is Out There)",
+          "title_i18n": {
+            "en": "UFO abduction (The Truth Is Out There)",
+            "pt": "UFO abduction (The Truth Is Out There)"
+          },
+          "description": "Chapter 2 or later, alone, around 2 AM: find the abandoned car on the road north-west of the Starlet Motel, Kelly County.",
+          "description_i18n": {
+            "en": "Chapter 2 or later, alone, around 2 AM: find the abandoned car on the road north-west of the Starlet Motel, Kelly County.",
+            "pt": "A partir do Capítulo 2, sozinho, por volta das 2h: encontre o carro abandonado na estrada a noroeste do Starlet Motel, Kelly County."
+          },
+          "details": "1. Drop off your partner and play alone. 2. Around 2 AM in-game, drive the roads north-west of the Starlet Motel (east of Port Gellhorn), starting with Butternut Road. 3. Look for a car on the roadside with its doors open and lights flickering, and a trail of clothes into the woods. If it is not there, leave and come back another night: the spawn is random. 4. Follow the trail toward the bright light until you reach the UFO. 5. Talk to the floating woman: choose You Okay?, then Offer Help. 6. When asked to retrieve the car, walk back to it: the UFO takes you and you wake up days later. The trophy usually unlocks at this abduction; if it does not, finish the dream and bunker steps below.",
+          "details_i18n": {
+            "en": "1. Drop off your partner and play alone. 2. Around 2 AM in-game, drive the roads north-west of the Starlet Motel (east of Port Gellhorn), starting with Butternut Road. 3. Look for a car on the roadside with its doors open and lights flickering, and a trail of clothes into the woods. If it is not there, leave and come back another night: the spawn is random. 4. Follow the trail toward the bright light until you reach the UFO. 5. Talk to the floating woman: choose You Okay?, then Offer Help. 6. When asked to retrieve the car, walk back to it: the UFO takes you and you wake up days later. The trophy usually unlocks at this abduction; if it does not, finish the dream and bunker steps below.",
+            "pt": "1. Deixe o parceiro e jogue sozinho. 2. Por volta das 2h no jogo, rode pelas estradas a noroeste do Starlet Motel (a leste de Port Gellhorn), começando pela Butternut Road. 3. Procure um carro parado na beira da estrada com as portas abertas e as luzes piscando, e uma trilha de roupas entrando no mato. Se ele não estiver lá, saia e volte em outra noite: o aparecimento é aleatório. 4. Siga a trilha na direção da luz forte até chegar ao OVNI. 5. Fale com a mulher flutuando: escolha You Okay? e depois Offer Help. 6. Quando pedirem para buscar o carro, volte até ele: o OVNI leva você e você acorda dias depois. O troféu costuma desbloquear nessa abdução; se não vier, termine as etapas do sonho e do bunker abaixo."
+          },
+          "image_url": "https://www.youtube.com/watch?v=pmFRgNkfuRE"
+        },
+        {
+          "key": "alien-dream",
+          "title": "Alien Dreams: the dream",
+          "title_i18n": {
+            "en": "Alien Dreams: the dream",
+            "pt": "Alien Dreams: the dream"
+          },
+          "description": "Sleep as the abducted character until the alien dream plays.",
+          "description_i18n": {
+            "en": "Sleep as the abducted character until the alien dream plays.",
+            "pt": "Durma com o personagem abduzido até o sonho alienígena aparecer."
+          },
+          "details": "It can take a couple of nights; one guide says to finish Breakfast Run and sleep at the motel. In the dream, note the planets image and the tally marks: they give your personal keypad code (it is different for each player). The dream also has a light puzzle and a milk puzzle that you will repeat in the bunker.",
+          "details_i18n": {
+            "en": "It can take a couple of nights; one guide says to finish Breakfast Run and sleep at the motel. In the dream, note the planets image and the tally marks: they give your personal keypad code (it is different for each player). The dream also has a light puzzle and a milk puzzle that you will repeat in the bunker.",
+            "pt": "Pode levar algumas noites; um guia diz para terminar Breakfast Run e dormir no motel. No sonho, anote a imagem dos planetas e os risquinhos: eles dão o seu código do teclado (é diferente para cada jogador). O sonho também tem um enigma de luzes e um do leite que você vai repetir no bunker."
+          },
+          "image_url": "https://www.youtube.com/watch?v=S9J6qfiLNOc"
+        },
+        {
+          "key": "alien-bunker-rescue",
+          "title": "Alien Dreams: rescue the alien",
+          "title_i18n": {
+            "en": "Alien Dreams: rescue the alien",
+            "pt": "Alien Dreams: rescue the alien"
+          },
+          "description": "Break into the fenced radio-mast compound south of Hamlet and free the alien.",
+          "description_i18n": {
+            "en": "Break into the fenced radio-mast compound south of Hamlet and free the alien.",
+            "pt": "Invada o complexo cercado com a torre de rádio ao sul de Hamlet e liberte o alienígena."
+          },
+          "details": "The site sits in the swamp south of Hamlet, west of the river and north of the Shoeless Keys. Ram the gate with a large vehicle or drop onto the structure over the fence. Enter your dream code on the keypad by the Restricted Area sign. Downstairs: solve the light panel in the control room, take the left door to the milk canister (skip the middle radiation door), insert it in the console in the right room, pick up the alien and run to the surface; the UFO collects it and agents arrive. Bring both protagonists: each gets permanent Health, Stamina and Focus boosts.",
+          "details_i18n": {
+            "en": "The site sits in the swamp south of Hamlet, west of the river and north of the Shoeless Keys. Ram the gate with a large vehicle or drop onto the structure over the fence. Enter your dream code on the keypad by the Restricted Area sign. Downstairs: solve the light panel in the control room, take the left door to the milk canister (skip the middle radiation door), insert it in the console in the right room, pick up the alien and run to the surface; the UFO collects it and agents arrive. Bring both protagonists: each gets permanent Health, Stamina and Focus boosts.",
+            "pt": "O local fica no pântano ao sul de Hamlet, a oeste do rio e ao norte das Shoeless Keys. Arrombe o portão com um veículo grande ou caia em cima da estrutura sobre a cerca. Digite o código do seu sonho no teclado ao lado da placa Restricted Area. Lá embaixo: resolva o painel de luzes da sala de controle, pegue a porta da esquerda até o galão de leite (evite a porta do meio, com radiação), coloque-o no console da sala da direita, pegue o alienígena e corra até a superfície; o OVNI o recolhe e agentes aparecem. Leve os dois protagonistas: cada um ganha aumentos permanentes de Vida, Stamina e Foco."
+          },
+          "image_url": "https://www.youtube.com/watch?v=HUQIj9GEsok"
+        },
+        {
+          "key": "radio-tower-egg",
+          "title": "The radio tower egg",
+          "title_i18n": {
+            "en": "The radio tower egg",
+            "pt": "The radio tower egg"
+          },
+          "description": "Climb the tallest radio tower and throw the egg from the nest.",
+          "description_i18n": {
+            "en": "Climb the tallest radio tower and throw the egg from the nest.",
+            "pt": "Escale a torre de rádio mais alta e jogue o ovo do ninho."
+          },
+          "details": "The climb takes six to seven minutes and ends in a short scene.",
+          "details_i18n": {
+            "en": "The climb takes six to seven minutes and ends in a short scene.",
+            "pt": "A subida leva de seis a sete minutos e termina numa cena curta."
+          }
+        },
+        {
+          "key": "haymarket-elevator",
+          "title": "The Haymarket elevator",
+          "title_i18n": {
+            "en": "The Haymarket elevator",
+            "pt": "The Haymarket elevator"
+          },
+          "description": "West Ocean Beach, Haymarket Building, between 10 PM and 2 AM.",
+          "description_i18n": {
+            "en": "West Ocean Beach, Haymarket Building, between 10 PM and 2 AM.",
+            "pt": "West Ocean Beach, Haymarket Building, entre 22h e 2h."
+          },
+          "details": "A clown-themed scare that gives a Carnival Ticket.",
+          "details_i18n": {
+            "en": "A clown-themed scare that gives a Carnival Ticket.",
+            "pt": "Um susto com tema de palhaço que dá um Carnival Ticket."
+          }
+        },
+        {
+          "key": "research-station-crab",
+          "title": "The research station crab",
+          "title_i18n": {
+            "en": "The research station crab",
+            "pt": "The research station crab"
+          },
+          "description": "A remote research station in Gullet Marsh.",
+          "description_i18n": {
+            "en": "A remote research station in Gullet Marsh.",
+            "pt": "Uma estação de pesquisa isolada em Gullet Marsh."
+          },
+          "details": "Restore power at the fuse box and read the journal.",
+          "details_i18n": {
+            "en": "Restore power at the fuse box and read the journal.",
+            "pt": "Religue a energia na caixa de fusíveis e leia o diário."
+          }
+        },
+        {
+          "key": "vault-secret-playlist",
+          "title": "The Vault secret playlist",
+          "title_i18n": {
+            "en": "The Vault secret playlist",
+            "pt": "The Vault secret playlist"
+          },
+          "description": "Scan the red poster inside The Vault nightclub, Downtown Vice City, with WAiNK.",
+          "description_i18n": {
+            "en": "Scan the red poster inside The Vault nightclub, Downtown Vice City, with WAiNK.",
+            "pt": "Escaneie o cartaz vermelho dentro da boate The Vault, Downtown Vice City, com o WAiNK."
+          },
+          "details": "Unlocks one of the two unique playlists counted for 100%.",
+          "details_i18n": {
+            "en": "Unlocks one of the two unique playlists counted for 100%.",
+            "pt": "Desbloqueia uma das duas playlists únicas que contam para os 100%."
+          }
+        },
+        {
+          "key": "gta-iv-memoir",
+          "title": "The GTA IV memoir",
+          "title_i18n": {
+            "en": "The GTA IV memoir",
+            "pt": "The GTA IV memoir"
+          },
+          "description": "Chapter 1 only: find it in Jason's Key Lento house.",
+          "description_i18n": {
+            "en": "Chapter 1 only: find it in Jason's Key Lento house.",
+            "pt": "Só no Capítulo 1: está na casa do Jason em Key Lento."
+          },
+          "details": "Missable: the house is lost at Tourist Trap.",
+          "details_i18n": {
+            "en": "Missable: the house is lost at Tourist Trap.",
+            "pt": "Pode ser perdido: a casa some em Tourist Trap."
+          }
+        }
+      ]
+    },
+    {
+      "key": "random-events",
+      "title": "Random events",
+      "title_i18n": {
+        "en": "Random events",
+        "pt": "Eventos aleatórios"
+      },
+      "kind": "random",
+      "description": "Encounters that appear while roaming. They have no map icons (listen for shouting or sirens), most happen only once, and they are not part of the 100% checklist. Places and rewards come from early guides and can vary.",
+      "description_i18n": {
+        "en": "Encounters that appear while roaming. They have no map icons (listen for shouting or sirens), most happen only once, and they are not part of the 100% checklist. Places and rewards come from early guides and can vary.",
+        "pt": "Encontros que aparecem enquanto você explora. Não têm ícone no mapa (preste atenção em gritos ou sirenes), a maioria acontece uma vez só e eles não fazem parte da lista de 100%. Locais e recompensas vêm dos primeiros guias e podem variar."
+      },
+      "items": [
+        {
+          "key": "no-paws-clause",
+          "title": "No Paws Clause (the fox costume)",
+          "title_i18n": {
+            "en": "No Paws Clause (the fox costume)",
+            "pt": "No Paws Clause (a fantasia de raposa)"
+          },
+          "description": "Chapter 3+, 9 PM to 4 AM: Miramar Drive, Crosstown, Vice City.",
+          "description_i18n": {
+            "en": "Chapter 3+, 9 PM to 4 AM: Miramar Drive, Crosstown, Vice City.",
+            "pt": "Capítulo 3+, das 21h às 4h: Miramar Drive, Crosstown, Vice City."
+          },
+          "details": "Choose Offer Ride and help the man in the fox costume escape a 3-star wanted level. Reported reward: the Furry DW-9 SMG or a cash payout. Missable: if the police kill him, the event is gone.",
+          "details_i18n": {
+            "en": "Choose Offer Ride and help the man in the fox costume escape a 3-star wanted level. Reported reward: the Furry DW-9 SMG or a cash payout. Missable: if the police kill him, the event is gone.",
+            "pt": "Escolha Offer Ride e ajude o homem fantasiado de raposa a fugir de um nível de procurado de 3 estrelas. Recompensa relatada: a submetralhadora Furry DW-9 ou um pagamento em dinheiro. Pode ser perdido: se a polícia matá-lo, o evento acaba."
+          }
+        },
+        {
+          "key": "repo-man-fight",
+          "title": "Repo Man Fight",
+          "title_i18n": {
+            "en": "Repo Man Fight",
+            "pt": "Briga do Repo Man"
+          },
+          "description": "NE 3rd Street, Vice City, around 1 PM.",
+          "description_i18n": {
+            "en": "NE 3rd Street, Vice City, around 1 PM.",
+            "pt": "NE 3rd Street, Vice City, por volta das 13h."
+          },
+          "details": "Threaten the owner and take the car: it is the Pegassi Tempesta that Randy's wish list asks for.",
+          "details_i18n": {
+            "en": "Threaten the owner and take the car: it is the Pegassi Tempesta that Randy's wish list asks for.",
+            "pt": "Ameace o dono e leve o carro: é o Pegassi Tempesta que a lista de desejos do Randy pede."
+          }
+        },
+        {
+          "key": "injured-hunters",
+          "title": "Injured Hunters",
+          "title_i18n": {
+            "en": "Injured Hunters",
+            "pt": "Caçadores feridos"
+          },
+          "description": "Dirt roads south of Hamlet toward Grassrivers.",
+          "description_i18n": {
+            "en": "Dirt roads south of Hamlet toward Grassrivers.",
+            "pt": "Estradas de terra ao sul de Hamlet, na direção de Grassrivers."
+          },
+          "details": "Drive the injured hunter to the hospital. Reported reward: a hunting rifle and a small Focus boost.",
+          "details_i18n": {
+            "en": "Drive the injured hunter to the hospital. Reported reward: a hunting rifle and a small Focus boost.",
+            "pt": "Leve o caçador ferido ao hospital. Recompensa relatada: um rifle de caça e um pequeno aumento de Foco."
+          }
+        },
+        {
+          "key": "cool-dog",
+          "title": "Cool Dog on a jet ski",
+          "title_i18n": {
+            "en": "Cool Dog on a jet ski",
+            "pt": "O cachorro no jet ski"
+          },
+          "description": "Swim or ride far out to sea off Gambit Bay / Key Lento.",
+          "description_i18n": {
+            "en": "Swim or ride far out to sea off Gambit Bay / Key Lento.",
+            "pt": "Nade ou pilote bem longe no mar, ao largo de Gambit Bay / Key Lento."
+          },
+          "details": "Keep going for about five minutes and follow the dog. Reward: a wallet with about $1,200 and sunglasses.",
+          "details_i18n": {
+            "en": "Keep going for about five minutes and follow the dog. Reward: a wallet with about $1,200 and sunglasses.",
+            "pt": "Continue por uns cinco minutos e siga o cachorro. Recompensa: uma carteira com cerca de US$ 1.200 e óculos escuros."
+          }
+        },
+        {
+          "key": "jimmy-the-drunken-sailor",
+          "title": "Jimmy the Drunken Sailor",
+          "title_i18n": {
+            "en": "Jimmy the Drunken Sailor",
+            "pt": "Jimmy, o marinheiro bêbado"
+          },
+          "description": "La Medusa bar, Key Lento, late at night.",
+          "description_i18n": {
+            "en": "La Medusa bar, Key Lento, late at night.",
+            "pt": "Bar La Medusa, Key Lento, tarde da noite."
+          },
+          "details": "Turn him down twice, then follow him to his boat. Guides report different rewards (a weapon or a cap).",
+          "details_i18n": {
+            "en": "Turn him down twice, then follow him to his boat. Guides report different rewards (a weapon or a cap).",
+            "pt": "Recuse duas vezes e depois siga-o até o barco. Os guias relatam recompensas diferentes (uma arma ou um boné)."
+          }
+        },
+        {
+          "key": "talking-parrot",
+          "title": "The talking parrot",
+          "title_i18n": {
+            "en": "The talking parrot",
+            "pt": "O papagaio falante"
+          },
+          "description": "Strange noises at Three Sheets Liquor, Key Lento.",
+          "description_i18n": {
+            "en": "Strange noises at Three Sheets Liquor, Key Lento.",
+            "pt": "Barulhos estranhos na Three Sheets Liquor, Key Lento."
+          },
+          "details": "Search the back room for a small stash of cash.",
+          "details_i18n": {
+            "en": "Search the back room for a small stash of cash.",
+            "pt": "Procure no quarto dos fundos um pequeno esconderijo de dinheiro."
+          }
+        },
+        {
+          "key": "grandma-pickpocket",
+          "title": "Grandma robs a tourist",
+          "title_i18n": {
+            "en": "Grandma robs a tourist",
+            "pt": "A vovó que rouba turista"
+          },
+          "description": "The Key Lento pier.",
+          "description_i18n": {
+            "en": "The Key Lento pier.",
+            "pt": "O píer de Key Lento."
+          },
+          "details": "Catch her and give the wallet back.",
+          "details_i18n": {
+            "en": "Catch her and give the wallet back.",
+            "pt": "Alcance a senhora e devolva a carteira."
+          }
+        },
+        {
+          "key": "alans-missing-wife",
+          "title": "Alan's Missing Wife",
+          "title_i18n": {
+            "en": "Alan's Missing Wife",
+            "pt": "A esposa desaparecida do Alan"
+          },
+          "description": "Jason, Key Lento bars near his house.",
+          "description_i18n": {
+            "en": "Jason, Key Lento bars near his house.",
+            "pt": "Jason, bares de Key Lento perto da casa dele."
+          },
+          "details": "Check the bars (start with La Medusa) until you find the red van. Chapter 1 area, so do it before Tourist Trap.",
+          "details_i18n": {
+            "en": "Check the bars (start with La Medusa) until you find the red van. Chapter 1 area, so do it before Tourist Trap.",
+            "pt": "Procure nos bares (comece pelo La Medusa) até achar a van vermelha. É na área do Capítulo 1, então faça antes de Tourist Trap."
+          }
+        },
+        {
+          "key": "tiger-in-the-van",
+          "title": "Tiger in the Van",
+          "title_i18n": {
+            "en": "Tiger in the Van",
+            "pt": "Tigre na van"
+          },
+          "description": "A stuck van in the south-west of Key Lento (also reported in Grassrivers).",
+          "description_i18n": {
+            "en": "A stuck van in the south-west of Key Lento (also reported in Grassrivers).",
+            "pt": "Uma van atolada no sudoeste de Key Lento (também relatada em Grassrivers)."
+          },
+          "details": "Push the van or open the back, carefully. The tiger is added to your animal records.",
+          "details_i18n": {
+            "en": "Push the van or open the back, carefully. The tiger is added to your animal records.",
+            "pt": "Empurre a van ou abra a traseira, com cuidado. O tigre entra no seu registro de animais."
+          }
+        },
+        {
+          "key": "smuggler-plane-crash",
+          "title": "Smuggler plane crash",
+          "title_i18n": {
+            "en": "Smuggler plane crash",
+            "pt": "Queda de avião de contrabando"
+          },
+          "description": "Follow a smoke column in the wetlands (seen in Grassrivers and north of Port Gellhorn).",
+          "description_i18n": {
+            "en": "Follow a smoke column in the wetlands (seen in Grassrivers and north of Port Gellhorn).",
+            "pt": "Siga uma coluna de fumaça nos pântanos (vista em Grassrivers e ao norte de Port Gellhorn)."
+          },
+          "details": "The wreck holds drugs worth about $1,000 and a Flasher flare gun.",
+          "details_i18n": {
+            "en": "The wreck holds drugs worth about $1,000 and a Flasher flare gun.",
+            "pt": "Os destroços têm drogas que valem cerca de US$ 1.000 e uma pistola sinalizadora Flasher."
+          }
+        },
+        {
+          "key": "bridge-jump-dare",
+          "title": "Bridge Jump Dare",
+          "title_i18n": {
+            "en": "Bridge Jump Dare",
+            "pt": "Desafio do salto da ponte"
+          },
+          "description": "A bridge south-east of Port Gellhorn.",
+          "description_i18n": {
+            "en": "A bridge south-east of Port Gellhorn.",
+            "pt": "Uma ponte a sudeste de Port Gellhorn."
+          },
+          "details": "If you take the dare, the group may steal your car. No reward.",
+          "details_i18n": {
+            "en": "If you take the dare, the group may steal your car. No reward.",
+            "pt": "Se você aceitar o desafio, o grupo pode roubar seu carro. Sem recompensa."
+          }
+        },
+        {
+          "key": "naked-gene",
+          "title": "Naked Gene",
+          "title_i18n": {
+            "en": "Naked Gene",
+            "pt": "Gene pelado"
+          },
+          "description": "Chapter 4+, roadsides.",
+          "description_i18n": {
+            "en": "Chapter 4+, roadsides.",
+            "pt": "Capítulo 4+, beira de estrada."
+          },
+          "details": "Cover for him or give him up. Reported reward: a luxury watch.",
+          "details_i18n": {
+            "en": "Cover for him or give him up. Reported reward: a luxury watch.",
+            "pt": "Acoberte ou entregue o Gene. Recompensa relatada: um relógio de luxo."
+          }
+        },
+        {
+          "key": "bigfoot-prankster",
+          "title": "Bigfoot Prankster",
+          "title_i18n": {
+            "en": "Bigfoot Prankster",
+            "pt": "O falso Pé-Grande"
+          },
+          "description": "Grassrivers.",
+          "description_i18n": {
+            "en": "Grassrivers.",
+            "pt": "Grassrivers."
+          },
+          "details": "Leads into Kirk's Skunk Ape missions (see Strangers & Freaks).",
+          "details_i18n": {
+            "en": "Leads into Kirk's Skunk Ape missions (see Strangers & Freaks).",
+            "pt": "Leva às missões do Skunk Ape do Kirk (veja Strangers & Freaks)."
+          }
+        },
+        {
+          "key": "bud-the-ufo-believer",
+          "title": "Bud the UFO believer",
+          "title_i18n": {
+            "en": "Bud the UFO believer",
+            "pt": "Bud, o que acredita em OVNIs"
+          },
+          "description": "Lummox County wilderness, near a meditation spot.",
+          "description_i18n": {
+            "en": "Lummox County wilderness, near a meditation spot.",
+            "pt": "Mata de Lummox County, perto de um ponto de meditação."
+          },
+          "details": "Ties in with a satellite crash nearby. Separate from the UFO abduction trophy.",
+          "details_i18n": {
+            "en": "Ties in with a satellite crash nearby. Separate from the UFO abduction trophy.",
+            "pt": "Ligado a uma queda de satélite ali perto. É separado do troféu da abdução do OVNI."
+          }
+        },
+        {
+          "key": "hollow-earther",
+          "title": "The Hollow Earther",
+          "title_i18n": {
+            "en": "The Hollow Earther",
+            "pt": "O defensor da Terra oca"
+          },
+          "description": "Highway south of the Starlet Motel, Kelly County.",
+          "description_i18n": {
+            "en": "Highway south of the Starlet Motel, Kelly County.",
+            "pt": "Rodovia ao sul do Starlet Motel, Kelly County."
+          },
+          "details": "Come back a few days later: a sinkhole appears.",
+          "details_i18n": {
+            "en": "Come back a few days later: a sinkhole appears.",
+            "pt": "Volte alguns dias depois: aparece uma cratera."
+          }
+        },
+        {
+          "key": "corrupt-cops",
+          "title": "Corrupt cops",
+          "title_i18n": {
+            "en": "Corrupt cops",
+            "pt": "Policiais corruptos"
+          },
+          "description": "A checkpoint near Hamlet, then a second round in Port Gellhorn near Dunk's trailer.",
+          "description_i18n": {
+            "en": "A checkpoint near Hamlet, then a second round in Port Gellhorn near Dunk's trailer.",
+            "pt": "Uma blitz perto de Hamlet e depois uma segunda vez em Port Gellhorn, perto do trailer do Dunk."
+          },
+          "details": "The second encounter pays a few hundred dollars.",
+          "details_i18n": {
+            "en": "The second encounter pays a few hundred dollars.",
+            "pt": "O segundo encontro paga algumas centenas de dólares."
+          }
+        },
+        {
+          "key": "sahara-delivery-disaster",
+          "title": "Sahara Delivery Disaster",
+          "title_i18n": {
+            "en": "Sahara Delivery Disaster",
+            "pt": "Desastre da entrega Sahara"
+          },
+          "description": "Vice City: a delivery driver needs help.",
+          "description_i18n": {
+            "en": "Vice City: a delivery driver needs help.",
+            "pt": "Vice City: um entregador precisa de ajuda."
+          },
+          "details": "Guides disagree on the payout (a small fee and a Sahara cap, or a larger lawsuit payment).",
+          "details_i18n": {
+            "en": "Guides disagree on the payout (a small fee and a Sahara cap, or a larger lawsuit payment).",
+            "pt": "Os guias discordam do pagamento (uma taxa pequena e um boné Sahara, ou uma indenização maior)."
+          }
+        },
+        {
+          "key": "apartment-police-raid",
+          "title": "Police raid at an apartment complex",
+          "title_i18n": {
+            "en": "Police raid at an apartment complex",
+            "pt": "Batida policial num condomínio"
+          },
+          "description": "Miramar Drive & NE 4th Avenue, Bayside, Vice City.",
+          "description_i18n": {
+            "en": "Miramar Drive & NE 4th Avenue, Bayside, Vice City.",
+            "pt": "Miramar Drive com NE 4th Avenue, Bayside, Vice City."
+          },
+          "details": "After the raid, check the car trunk and the apartment for a few thousand dollars.",
+          "details_i18n": {
+            "en": "After the raid, check the car trunk and the apartment for a few thousand dollars.",
+            "pt": "Depois da batida, confira o porta-malas do carro e o apartamento: há alguns milhares de dólares."
+          }
+        },
+        {
+          "key": "street-race-challenge",
+          "title": "Spontaneous street race",
+          "title_i18n": {
+            "en": "Spontaneous street race",
+            "pt": "Racha espontâneo"
+          },
+          "description": "Vice City highways.",
+          "description_i18n": {
+            "en": "Vice City highways.",
+            "pt": "Rodovias de Vice City."
+          },
+          "details": "Win to take a tuned Annis Elegy.",
+          "details_i18n": {
+            "en": "Win to take a tuned Annis Elegy.",
+            "pt": "Vença para ganhar um Annis Elegy preparado."
+          }
+        },
+        {
+          "key": "polar-bear-protest",
+          "title": "Polar Bear Protest",
+          "title_i18n": {
+            "en": "Polar Bear Protest",
+            "pt": "Protesto do urso-polar"
+          },
+          "description": "The road to the zoo.",
+          "description_i18n": {
+            "en": "The road to the zoo.",
+            "pt": "A estrada para o zoológico."
+          },
+          "details": "Protesters block a truck. No reward.",
+          "details_i18n": {
+            "en": "Protesters block a truck. No reward.",
+            "pt": "Manifestantes bloqueiam um caminhão. Sem recompensa."
+          }
+        }
+      ]
+    },
+    {
+      "key": "robberies-and-heists",
+      "title": "Robberies and heists",
+      "title_i18n": {
+        "en": "Robberies and heists",
+        "pt": "Roubos e golpes"
+      },
+      "kind": "activity",
+      "items": [
+        {
+          "key": "stick-ups",
+          "title": "Stick Ups (50 of 91)",
+          "title_i18n": {
+            "en": "Stick Ups (50 of 91)",
+            "pt": "Stick Ups (50 of 91)"
+          },
+          "description": "Hold up stores; 50 count toward 100%.",
+          "description_i18n": {
+            "en": "Hold up stores; 50 count toward 100%.",
+            "pt": "Assalte lojas; 50 contam para os 100%."
+          }
+        },
+        {
+          "key": "retail-therapy",
+          "title": "Rob 3 shops in a row (Retail Therapy)",
+          "title_i18n": {
+            "en": "Rob 3 shops in a row (Retail Therapy)",
+            "pt": "Rob 3 shops in a row (Retail Therapy)"
+          },
+          "description": "With your partner, rob three shops back-to-back without losing the wanted level.",
+          "description_i18n": {
+            "en": "With your partner, rob three shops back-to-back without losing the wanted level.",
+            "pt": "Com o parceiro, assalte três lojas seguidas sem perder o nível de procurado."
+          }
+        },
+        {
+          "key": "smash-n-grabs",
+          "title": "Smash 'N' Grabs (34 of 35)",
+          "title_i18n": {
+            "en": "Smash 'N' Grabs (34 of 35)",
+            "pt": "Smash 'N' Grabs (34 of 35)"
+          },
+          "description": "Pawn-shop and store smash jobs, opened after Coffee Break.",
+          "description_i18n": {
+            "en": "Pawn-shop and store smash jobs, opened after Coffee Break.",
+            "pt": "Roubos rápidos em lojas e casas de penhores, abertos depois de Coffee Break."
+          }
+        },
+        {
+          "key": "jewelry-store-undetected",
+          "title": "Rob a jewelry store undetected (Sneakthief)",
+          "title_i18n": {
+            "en": "Rob a jewelry store undetected (Sneakthief)",
+            "pt": "Rob a jewelry store undetected (Sneakthief)"
+          },
+          "description": "Through Yasmani's jewelry jobs, rob a store without being detected.",
+          "description_i18n": {
+            "en": "Through Yasmani's jewelry jobs, rob a store without being detected.",
+            "pt": "Pelos serviços de joalheria do Yasmani, roube uma loja sem ser detectado."
+          }
+        },
+        {
+          "key": "armored-truck",
+          "title": "Rob an armored truck (A Classic Blitz Play)",
+          "title_i18n": {
+            "en": "Rob an armored truck (A Classic Blitz Play)",
+            "pt": "Rob an armored truck (A Classic Blitz Play)"
+          },
+          "description": "Rob an armored truck and escape.",
+          "description_i18n": {
+            "en": "Rob an armored truck and escape.",
+            "pt": "Roube um carro-forte e fuja."
+          }
+        },
+        {
+          "key": "gang-illegal-operations",
+          "title": "Illegal operations (Pest Control)",
+          "title_i18n": {
+            "en": "Illegal operations (Pest Control)",
+            "pt": "Illegal operations (Pest Control)"
+          },
+          "description": "Rob one yellow illegal operation from each of the 9 gangs; all 39 count for 100%.",
+          "description_i18n": {
+            "en": "Rob one yellow illegal operation from each of the 9 gangs; all 39 count for 100%.",
+            "pt": "Roube uma operação ilegal amarela de cada uma das 9 gangues; as 39 contam para os 100%."
+          },
+          "details": "Operations respawn slowly.",
+          "details_i18n": {
+            "en": "Operations respawn slowly.",
+            "pt": "As operações reaparecem devagar."
+          },
+          "image_url": "https://www.youtube.com/watch?v=QngkJraHXBI"
+        },
+        {
+          "key": "payday-loans-robberies",
+          "title": "Payday Loans robberies (7)",
+          "title_i18n": {
+            "en": "Payday Loans robberies (7)",
+            "pt": "Payday Loans robberies (7)"
+          },
+          "description": "Opened by Credit Check.",
+          "description_i18n": {
+            "en": "Opened by Credit Check.",
+            "pt": "Abertos por Credit Check."
+          }
+        },
+        {
+          "key": "bad-luck-i-guess",
+          "title": "Rob the prologue Payday Loans (Bad Luck, I Guess)",
+          "title_i18n": {
+            "en": "Rob the prologue Payday Loans (Bad Luck, I Guess)",
+            "pt": "Rob the prologue Payday Loans (Bad Luck, I Guess)"
+          },
+          "description": "Lucia alone: rob the Payday Loans in Little Cuba from the prologue and escape on foot.",
+          "description_i18n": {
+            "en": "Lucia alone: rob the Payday Loans in Little Cuba from the prologue and escape on foot.",
+            "pt": "Lucia sozinha: assalte a Payday Loans de Little Cuba do prólogo e fuja a pé."
+          },
+          "details": "It is the store next to the coffee shop (Map > Robberies > Payday Loans). Break the door, empty the three drawers and leave on foot; escaping by car does not count. The trophy can take a moment to pop. Save first.",
+          "details_i18n": {
+            "en": "It is the store next to the coffee shop (Map > Robberies > Payday Loans). Break the door, empty the three drawers and leave on foot; escaping by car does not count. The trophy can take a moment to pop. Save first.",
+            "pt": "É a loja ao lado da cafeteria (Mapa > Roubos > Payday Loans). Arrombe a porta, esvazie as três gavetas e saia a pé; fugir de carro não conta. O troféu pode demorar um pouco. Salve antes."
+          },
+          "image_url": "https://www.youtube.com/watch?v=FqW4sB_S7bc"
+        },
+        {
+          "key": "bank-jobs",
+          "title": "Bank jobs (22)",
+          "title_i18n": {
+            "en": "Bank jobs (22)",
+            "pt": "Bank jobs (22)"
+          },
+          "description": "Opened by Credit Check.",
+          "description_i18n": {
+            "en": "Opened by Credit Check.",
+            "pt": "Abertos por Credit Check."
+          }
+        },
+        {
+          "key": "bank-vaults",
+          "title": "Rob 5 bank vaults (Maximum Withdrawal)",
+          "title_i18n": {
+            "en": "Rob 5 bank vaults (Maximum Withdrawal)",
+            "pt": "Rob 5 bank vaults (Maximum Withdrawal)"
+          },
+          "description": "Rob and escape from five of the eight vaults, opened in Chapter 4.",
+          "description_i18n": {
+            "en": "Rob and escape from five of the eight vaults, opened in Chapter 4.",
+            "pt": "Roube e fuja de cinco dos oito cofres, abertos no Capítulo 4."
+          },
+          "details": "A vault can pay up to $205,000.",
+          "details_i18n": {
+            "en": "A vault can pay up to $205,000.",
+            "pt": "Um cofre pode render até US$ 205.000."
+          }
+        },
+        {
+          "key": "launder-marked-bills",
+          "title": "Launder $250,000 in marked bills (Dime on the Dollar)",
+          "title_i18n": {
+            "en": "Launder $250,000 in marked bills (Dime on the Dollar)",
+            "pt": "Launder $250,000 in marked bills (Dime on the Dollar)"
+          },
+          "description": "Launder marked bills through your contacts.",
+          "description_i18n": {
+            "en": "Launder marked bills through your contacts.",
+            "pt": "Lave notas marcadas com seus contatos."
+          },
+          "details": "Fencing goals for 100%: $250,000 marked bills, $100,000 jewelry, $100,000 narcotics and $200,000 vehicles.",
+          "details_i18n": {
+            "en": "Fencing goals for 100%: $250,000 marked bills, $100,000 jewelry, $100,000 narcotics and $200,000 vehicles.",
+            "pt": "Metas de receptação para os 100%: US$ 250.000 em notas marcadas, US$ 100.000 em joias, US$ 100.000 em drogas e US$ 200.000 em veículos."
+          }
+        }
+      ]
+    },
+    {
+      "key": "activities-and-pastimes",
+      "title": "Activities and pastimes",
+      "title_i18n": {
+        "en": "Activities and pastimes",
+        "pt": "Atividades e passatempos"
+      },
+      "kind": "activity",
+      "items": [
+        {
+          "key": "master-of-none",
+          "title": "Try every activity (Master of None)",
+          "title_i18n": {
+            "en": "Try every activity (Master of None)",
+            "pt": "Try every activity (Master of None)"
+          },
+          "description": "Fishing, hunting, golf, shooting range, pool, basketball, an arcade game, a race and a stunt.",
+          "description_i18n": {
+            "en": "Fishing, hunting, golf, shooting range, pool, basketball, an arcade game, a race and a stunt.",
+            "pt": "Pesca, caça, golfe, estande de tiro, sinuca, basquete, um fliperama, uma corrida e uma acrobacia."
+          },
+          "details": "Track it in Progress > Activities.",
+          "details_i18n": {
+            "en": "Track it in Progress > Activities.",
+            "pt": "Acompanhe em Progresso > Atividades."
+          }
+        },
+        {
+          "key": "personal-best",
+          "title": "Max out Strength (Personal Best)",
+          "title_i18n": {
+            "en": "Max out Strength (Personal Best)",
+            "pt": "Max out Strength (Personal Best)"
+          },
+          "description": "After Coffee Break, join a fitness club and train both characters to full Strength.",
+          "description_i18n": {
+            "en": "After Coffee Break, join a fitness club and train both characters to full Strength.",
+            "pt": "Depois de Coffee Break, entre numa academia e treine os dois personagens até a Força máxima."
+          },
+          "details": "Check Progress > Jason & Lucia > Strength.",
+          "details_i18n": {
+            "en": "Check Progress > Jason & Lucia > Strength.",
+            "pt": "Confira em Progresso > Jason & Lucia > Força."
+          },
+          "image_url": "https://www.youtube.com/watch?v=f9Ml1m_XCyU"
+        },
+        {
+          "key": "shooting-range",
+          "title": "Shooting range: all gold (The Shootist)",
+          "title_i18n": {
+            "en": "Shooting range: all gold (The Shootist)",
+            "pt": "Shooting range: all gold (The Shootist)"
+          },
+          "description": "Gold medal in all 42 shooting range challenges.",
+          "description_i18n": {
+            "en": "Gold medal in all 42 shooting range challenges.",
+            "pt": "Medalha de ouro nos 42 desafios do estande de tiro."
+          }
+        },
+        {
+          "key": "top-fun-drone-races",
+          "title": "Top Fun drone races (Top Fun)",
+          "title_i18n": {
+            "en": "Top Fun drone races (Top Fun)",
+            "pt": "Top Fun drone races (Top Fun)"
+          },
+          "description": "Win a Top Fun drone race at every location (42 time trials).",
+          "description_i18n": {
+            "en": "Win a Top Fun drone race at every location (42 time trials).",
+            "pt": "Vença uma corrida de drone Top Fun em todos os locais (42 contra o relógio)."
+          }
+        },
+        {
+          "key": "win-20-races",
+          "title": "Win 20 different races (Earn Cash, Not Kudos)",
+          "title_i18n": {
+            "en": "Win 20 different races (Earn Cash, Not Kudos)",
+            "pt": "Win 20 different races (Earn Cash, Not Kudos)"
+          },
+          "description": "Win 20 different races; 30 of the 40 count for 100%.",
+          "description_i18n": {
+            "en": "Win 20 different races; 30 of the 40 count for 100%.",
+            "pt": "Vença 20 corridas diferentes; 30 das 40 contam para os 100%."
+          }
+        },
+        {
+          "key": "race-challenges",
+          "title": "Race challenges: 10 gold",
+          "title_i18n": {
+            "en": "Race challenges: 10 gold",
+            "pt": "Race challenges: 10 gold"
+          },
+          "description": "Gold in 10 of the 13 race challenges.",
+          "description_i18n": {
+            "en": "Gold in 10 of the 13 race challenges.",
+            "pt": "Ouro em 10 dos 13 desafios de corrida."
+          }
+        },
+        {
+          "key": "stunts",
+          "title": "Complete 250 stunts (Cunning Stunts)",
+          "title_i18n": {
+            "en": "Complete 250 stunts (Cunning Stunts)",
+            "pt": "Complete 250 stunts (Cunning Stunts)"
+          },
+          "description": "250 stunts for the trophy; 300 of 397 for 100%.",
+          "description_i18n": {
+            "en": "250 stunts for the trophy; 300 of 397 for 100%.",
+            "pt": "250 acrobacias para o troféu; 300 de 397 para os 100%."
+          }
+        },
+        {
+          "key": "challenges",
+          "title": "Complete 50 challenges (One Last Thing)",
+          "title_i18n": {
+            "en": "Complete 50 challenges (One Last Thing)",
+            "pt": "Complete 50 challenges (One Last Thing)"
+          },
+          "description": "50 challenges for the trophy; 70 of 80 for 100%.",
+          "description_i18n": {
+            "en": "50 challenges for the trophy; 70 of 80 for 100%.",
+            "pt": "50 desafios para o troféu; 70 de 80 para os 100%."
+          }
+        },
+        {
+          "key": "arcade-game",
+          "title": "Finish an arcade game (Stick Fiddler)",
+          "title_i18n": {
+            "en": "Finish an arcade game (Stick Fiddler)",
+            "pt": "Finish an arcade game (Stick Fiddler)"
+          },
+          "description": "Complete an arcade game; all 4 video games count for 100%.",
+          "description_i18n": {
+            "en": "Complete an arcade game; all 4 video games count for 100%.",
+            "pt": "Termine um fliperama; os 4 videogames contam para os 100%."
+          }
+        },
+        {
+          "key": "basketball",
+          "title": "Basketball hoops (90 of 100)",
+          "title_i18n": {
+            "en": "Basketball hoops (90 of 100)",
+            "pt": "Basketball hoops (90 of 100)"
+          },
+          "description": "Shoot hoops around Leonida.",
+          "description_i18n": {
+            "en": "Shoot hoops around Leonida.",
+            "pt": "Acerte cestas pelos aros de Leonida."
+          }
+        },
+        {
+          "key": "pool",
+          "title": "Pool opponents (5 of 7)",
+          "title_i18n": {
+            "en": "Pool opponents (5 of 7)",
+            "pt": "Pool opponents (5 of 7)"
+          },
+          "description": "Beat pool opponents.",
+          "description_i18n": {
+            "en": "Beat pool opponents.",
+            "pt": "Vença adversários na sinuca."
+          }
+        },
+        {
+          "key": "mini-golf",
+          "title": "Mini golf (2 of 3)",
+          "title_i18n": {
+            "en": "Mini golf (2 of 3)",
+            "pt": "Mini golf (2 of 3)"
+          },
+          "description": "Play the mini golf courses.",
+          "description_i18n": {
+            "en": "Play the mini golf courses.",
+            "pt": "Jogue nos campos de minigolfe."
+          }
+        }
+      ]
+    },
+    {
+      "key": "trophy-one-offs",
+      "title": "Trophy one-offs and stunts",
+      "title_i18n": {
+        "en": "Trophy one-offs and stunts",
+        "pt": "Troféus avulsos e façanhas"
+      },
+      "kind": "activity",
+      "items": [
+        {
+          "key": "in-the-beginning",
+          "title": "Cocktail on Ocean Beach (In The Beginning...)",
+          "title_i18n": {
+            "en": "Cocktail on Ocean Beach (In The Beginning...)",
+            "pt": "Cocktail on Ocean Beach (In The Beginning...)"
+          },
+          "description": "Buy an Apple Martini at the Ocean View rooftop bar on Ocean Beach and drink it next to the bar.",
+          "description_i18n": {
+            "en": "Buy an Apple Martini at the Ocean View rooftop bar on Ocean Beach and drink it next to the bar.",
+            "pt": "Compre um Apple Martini no bar da cobertura do Ocean View, em Ocean Beach, e beba ao lado do balcão."
+          },
+          "image_url": "https://www.youtube.com/watch?v=dtyMTdma2J8"
+        },
+        {
+          "key": "capital-offense",
+          "title": "Showroom escape (Capital Offense)",
+          "title_i18n": {
+            "en": "Showroom escape (Capital Offense)",
+            "pt": "Showroom escape (Capital Offense)"
+          },
+          "description": "From Chapter 3 (Key Cloner): steal the blue Banshee from the showroom in southern Vice City and drive it through the glass.",
+          "description_i18n": {
+            "en": "From Chapter 3 (Key Cloner): steal the blue Banshee from the showroom in southern Vice City and drive it through the glass.",
+            "pt": "A partir do Capítulo 3 (Key Cloner): roube o Banshee azul da concessionária no sul de Vice City e saia atravessando o vidro."
+          },
+          "details": "Clone the Banshee's key with the Key Cloner, then drive out through the window. Only that Banshee counts, and the trophy can be delayed: keep driving.",
+          "details_i18n": {
+            "en": "Clone the Banshee's key with the Key Cloner, then drive out through the window. Only that Banshee counts, and the trophy can be delayed: keep driving.",
+            "pt": "Clone a chave do Banshee com o Key Cloner e saia pela vitrine. Só esse Banshee conta, e o troféu pode atrasar: continue dirigindo."
+          },
+          "image_url": "https://www.youtube.com/watch?v=aL3BSMeogas"
+        },
+        {
+          "key": "challenging-tank",
+          "title": "Steal a tank (Challenging Tank)",
+          "title_i18n": {
+            "en": "Steal a tank (Challenging Tank)",
+            "pt": "Steal a tank (Challenging Tank)"
+          },
+          "description": "Take a tank from the south side of Mile Zero Air Station, south-west Mariana County.",
+          "description_i18n": {
+            "en": "Take a tank from the south side of Mile Zero Air Station, south-west Mariana County.",
+            "pt": "Pegue um tanque no lado sul da Mile Zero Air Station, sudoeste de Mariana County."
+          },
+          "details": "Get in and keep firing at enemies until the trophy pops.",
+          "details_i18n": {
+            "en": "Get in and keep firing at enemies until the trophy pops.",
+            "pt": "Entre e continue atirando nos inimigos até o troféu aparecer."
+          },
+          "image_url": "https://www.youtube.com/watch?v=P4Pr2JMn3Ek"
+        },
+        {
+          "key": "catch-me-if-you-can",
+          "title": "Steal a jet from VCIA (Catch Me If You Can)",
+          "title_i18n": {
+            "en": "Steal a jet from VCIA (Catch Me If You Can)",
+            "pt": "Steal a jet from VCIA (Catch Me If You Can)"
+          },
+          "description": "Board a passenger jet at a VCIA terminal, take off and fly 1 km away.",
+          "description_i18n": {
+            "en": "Board a passenger jet at a VCIA terminal, take off and fly 1 km away.",
+            "pt": "Entre num avião de passageiros num terminal do VCIA, decole e voe 1 km para longe."
+          },
+          "details": "Terminals E3/E4 are the easiest. Get through the airfield fence, climb the stairs by the boarding bridge, reach the cockpit, reverse, taxi to the runway and take off.",
+          "details_i18n": {
+            "en": "Terminals E3/E4 are the easiest. Get through the airfield fence, climb the stairs by the boarding bridge, reach the cockpit, reverse, taxi to the runway and take off.",
+            "pt": "Os terminais E3/E4 são os mais fáceis. Passe pela cerca do aeroporto, suba a escada ao lado da ponte de embarque, chegue à cabine, dê ré, taxie até a pista e decole."
+          },
+          "image_url": "https://www.youtube.com/watch?v=RMWPZ3cSF3A"
+        },
+        {
+          "key": "ten-pin",
+          "title": "Bike kicks (Ten Pin)",
+          "title_i18n": {
+            "en": "Bike kicks (Ten Pin)",
+            "pt": "Bike kicks (Ten Pin)"
+          },
+          "description": "On any bike, kick 10 pedestrians within 60 seconds.",
+          "description_i18n": {
+            "en": "On any bike, kick 10 pedestrians within 60 seconds.",
+            "pt": "Em qualquer moto ou bicicleta, chute 10 pedestres em até 60 segundos."
+          },
+          "details": "Crowded Ocean Beach is the easiest spot.",
+          "details_i18n": {
+            "en": "Crowded Ocean Beach is the easiest spot.",
+            "pt": "Ocean Beach lotada é o lugar mais fácil."
+          },
+          "image_url": "https://www.youtube.com/watch?v=fA5yrWMcR4c"
+        },
+        {
+          "key": "hot-together",
+          "title": "Escape 4 stars together (Hot Together)",
+          "title_i18n": {
+            "en": "Escape 4 stars together (Hot Together)",
+            "pt": "Escape 4 stars together (Hot Together)"
+          },
+          "description": "With your partner, lose a 4-star wanted level and leave the red heat zone.",
+          "description_i18n": {
+            "en": "With your partner, lose a 4-star wanted level and leave the red heat zone.",
+            "pt": "Com o parceiro, perca um nível de procurado de 4 estrelas e saia da zona vermelha."
+          },
+          "details": "Guides suggest the train tunnel north of Ambrosia, Kelly County.",
+          "details_i18n": {
+            "en": "Guides suggest the train tunnel north of Ambrosia, Kelly County.",
+            "pt": "Os guias sugerem o túnel de trem ao norte de Ambrosia, Kelly County."
+          },
+          "image_url": "https://www.youtube.com/watch?v=oJTasZdsOqw"
+        },
+        {
+          "key": "gunslinger",
+          "title": "5 kills in one Combat Focus (Gunslinger)",
+          "title_i18n": {
+            "en": "5 kills in one Combat Focus (Gunslinger)",
+            "pt": "5 kills in one Combat Focus (Gunslinger)"
+          },
+          "description": "Take down 5 enemies in a single use of Combat Focus.",
+          "description_i18n": {
+            "en": "Take down 5 enemies in a single use of Combat Focus.",
+            "pt": "Derrube 5 inimigos num único uso do Combat Focus."
+          }
+        },
+        {
+          "key": "actions-speak-louder",
+          "title": "500 Criminal Profile actions (Actions Speak Louder)",
+          "title_i18n": {
+            "en": "500 Criminal Profile actions (Actions Speak Louder)",
+            "pt": "500 Criminal Profile actions (Actions Speak Louder)"
+          },
+          "description": "Usually earned naturally while playing.",
+          "description_i18n": {
+            "en": "Usually earned naturally while playing.",
+            "pt": "Normalmente vem naturalmente ao jogar."
+          },
+          "details": "Turn on Settings > UI > HUD Notifications > Criminal Profile to see the actions as they count.",
+          "details_i18n": {
+            "en": "Turn on Settings > UI > HUD Notifications > Criminal Profile to see the actions as they count.",
+            "pt": "Ative Configurações > UI > Notificações do HUD > Criminal Profile para ver as ações contando."
+          }
+        },
+        {
+          "key": "treat-yo-self",
+          "title": "Spend $100,000 in shops (Treat Yo Self)",
+          "title_i18n": {
+            "en": "Spend $100,000 in shops (Treat Yo Self)",
+            "pt": "Spend $100,000 in shops (Treat Yo Self)"
+          },
+          "description": "Across all shops.",
+          "description_i18n": {
+            "en": "Across all shops.",
+            "pt": "Somando todas as lojas."
+          }
+        },
+        {
+          "key": "little-boxes",
+          "title": "Buy all 8 garages (Little Boxes)",
+          "title_i18n": {
+            "en": "Buy all 8 garages (Little Boxes)",
+            "pt": "Buy all 8 garages (Little Boxes)"
+          },
+          "description": "About $160,000 through the Vice City Real Estate app, after Daily Driver.",
+          "description_i18n": {
+            "en": "About $160,000 through the Vice City Real Estate app, after Daily Driver.",
+            "pt": "Cerca de US$ 160.000 pelo app Vice City Real Estate, depois de Daily Driver."
+          }
+        },
+        {
+          "key": "on-the-spot",
+          "title": "Register 10 vehicles to Scooter Bros (On the Spot)",
+          "title_i18n": {
+            "en": "Register 10 vehicles to Scooter Bros (On the Spot)",
+            "pt": "Register 10 vehicles to Scooter Bros (On the Spot)"
+          },
+          "description": "Register ten vehicles in the Scooter Bros app.",
+          "description_i18n": {
+            "en": "Register ten vehicles in the Scooter Bros app.",
+            "pt": "Registre dez veículos no app Scooter Bros."
+          }
+        }
+      ]
+    },
+    {
+      "key": "collectibles-and-100-percent",
+      "title": "Collectibles and 100%",
+      "title_i18n": {
+        "en": "Collectibles and 100%",
+        "pt": "Colecionáveis e 100%"
+      },
+      "kind": "collectible",
+      "items": [
+        {
+          "key": "collectible-cards",
+          "title": "Collectible Cards: 3 sets (Don't Touch My Deck)",
+          "title_i18n": {
+            "en": "Collectible Cards: 3 sets (Don't Touch My Deck)",
+            "pt": "Collectible Cards: 3 sets (Don't Touch My Deck)"
+          },
+          "description": "Complete 3 card sets for the trophy; 15 of the 18 sets (480 cards) count for 100%.",
+          "description_i18n": {
+            "en": "Complete 3 card sets for the trophy; 15 of the 18 sets (480 cards) count for 100%.",
+            "pt": "Complete 3 coleções de cartas para o troféu; 15 das 18 coleções (480 cartas) contam para os 100%."
+          },
+          "image_url": "https://www.youtube.com/watch?v=foFgSKFttuM"
+        },
+        {
+          "key": "waink-locations",
+          "title": "WAiNK 100 locations (You WAiNKer!)",
+          "title_i18n": {
+            "en": "WAiNK 100 locations (You WAiNKer!)",
+            "pt": "WAiNK 100 locations (You WAiNKer!)"
+          },
+          "description": "Scan 100 WAiNK locations; guides list about 108.",
+          "description_i18n": {
+            "en": "Scan 100 WAiNK locations; guides list about 108.",
+            "pt": "Escaneie 100 locais com o WAiNK; os guias listam cerca de 108."
+          },
+          "image_url": "https://www.youtube.com/watch?v=57iO1H57hMU"
+        },
+        {
+          "key": "discover-vehicles",
+          "title": "Discover 100 vehicles (Whip It Good)",
+          "title_i18n": {
+            "en": "Discover 100 vehicles (Whip It Good)",
+            "pt": "Discover 100 vehicles (Whip It Good)"
+          },
+          "description": "Scan vehicles with WAiNK: 100 for the trophy, 200 base models for 100%.",
+          "description_i18n": {
+            "en": "Scan vehicles with WAiNK: 100 for the trophy, 200 base models for 100%.",
+            "pt": "Escaneie veículos com o WAiNK: 100 para o troféu, 200 modelos base para os 100%."
+          }
+        },
+        {
+          "key": "meditation-spots",
+          "title": "Meditate at every spot (Positive Mental Attitude)",
+          "title_i18n": {
+            "en": "Meditate at every spot (Positive Mental Attitude)",
+            "pt": "Meditate at every spot (Positive Mental Attitude)"
+          },
+          "description": "All meditation spots across Leonida (guides count 18).",
+          "description_i18n": {
+            "en": "All meditation spots across Leonida (guides count 18).",
+            "pt": "Todos os pontos de meditação de Leonida (os guias contam 18)."
+          },
+          "details": "Missable: the balcony spot at Jason's house is only available in Chapter 1, the morning after Down to Earth. Meditating with both characters counts twice.",
+          "details_i18n": {
+            "en": "Missable: the balcony spot at Jason's house is only available in Chapter 1, the morning after Down to Earth. Meditating with both characters counts twice.",
+            "pt": "Pode ser perdido: o ponto da varanda da casa do Jason só existe no Capítulo 1, na manhã depois de Down to Earth. Meditar com os dois personagens conta duas vezes."
+          },
+          "image_url": "https://www.youtube.com/watch?v=WZ9EM_i_W38"
+        },
+        {
+          "key": "kenton-underwater-discoveries",
+          "title": "Kenton's underwater discoveries",
+          "title_i18n": {
+            "en": "Kenton's underwater discoveries",
+            "pt": "Kenton's underwater discoveries"
+          },
+          "description": "Shipwreck treasures for Kenton; 5 of the 7 sets count for 100%.",
+          "description_i18n": {
+            "en": "Shipwreck treasures for Kenton; 5 of the 7 sets count for 100%.",
+            "pt": "Tesouros dos naufrágios para o Kenton; 5 das 7 coleções contam para os 100%."
+          },
+          "image_url": "https://www.youtube.com/watch?v=63cxGarallE"
+        },
+        {
+          "key": "cocaine-flamingos",
+          "title": "Cocaine flamingos (100 of 125)",
+          "title_i18n": {
+            "en": "Cocaine flamingos (100 of 125)",
+            "pt": "Cocaine flamingos (100 of 125)"
+          },
+          "description": "The black-and-white-beak flamingos.",
+          "description_i18n": {
+            "en": "The black-and-white-beak flamingos.",
+            "pt": "Os flamingos de bico preto e branco."
+          },
+          "image_url": "https://www.youtube.com/watch?v=PKK-2P4Puvs"
+        },
+        {
+          "key": "magazines-books-comics",
+          "title": "Magazines, books and comics (30 of 34)",
+          "title_i18n": {
+            "en": "Magazines, books and comics (30 of 34)",
+            "pt": "Magazines, books and comics (30 of 34)"
+          },
+          "description": "Includes the Book Swaps.",
+          "description_i18n": {
+            "en": "Includes the Book Swaps.",
+            "pt": "Inclui as trocas de livros (Book Swaps)."
+          },
+          "details": "Some Chapter 1 copies sit in story buildings that lock later; they show up elsewhere.",
+          "details_i18n": {
+            "en": "Some Chapter 1 copies sit in story buildings that lock later; they show up elsewhere.",
+            "pt": "Algumas edições do Capítulo 1 ficam em prédios da história que fecham depois; elas reaparecem em outro lugar."
+          }
+        },
+        {
+          "key": "unique-playlists",
+          "title": "Unique playlists (2)",
+          "title_i18n": {
+            "en": "Unique playlists (2)",
+            "pt": "Unique playlists (2)"
+          },
+          "description": "Includes the secret playlist from The Vault.",
+          "description_i18n": {
+            "en": "Includes the secret playlist from The Vault.",
+            "pt": "Inclui a playlist secreta da The Vault."
+          }
+        },
+        {
+          "key": "discovered-styles",
+          "title": "Discovered styles (70 of 79)",
+          "title_i18n": {
+            "en": "Discovered styles (70 of 79)",
+            "pt": "Discovered styles (70 of 79)"
+          },
+          "description": "Tattoo magazines and luxury watches.",
+          "description_i18n": {
+            "en": "Tattoo magazines and luxury watches.",
+            "pt": "Revistas de tatuagem e relógios de luxo."
+          }
+        },
+        {
+          "key": "weapons-found",
+          "title": "Standard-issue weapons (50 of 66)",
+          "title_i18n": {
+            "en": "Standard-issue weapons (50 of 66)",
+            "pt": "Standard-issue weapons (50 of 66)"
+          },
+          "description": "Find guns, melee weapons and explosives.",
+          "description_i18n": {
+            "en": "Find guns, melee weapons and explosives.",
+            "pt": "Encontre armas de fogo, armas brancas e explosivos."
+          }
+        },
+        {
+          "key": "animals-studied",
+          "title": "Animals studied (100 of 255)",
+          "title_i18n": {
+            "en": "Animals studied (100 of 255)",
+            "pt": "Animals studied (100 of 255)"
+          },
+          "description": "Photograph or study Leonida's wildlife.",
+          "description_i18n": {
+            "en": "Photograph or study Leonida's wildlife.",
+            "pt": "Fotografe ou estude a fauna de Leonida."
+          }
+        },
+        {
+          "key": "explore-leonida",
+          "title": "Explore all of Leonida (The Goodtime State)",
+          "title_i18n": {
+            "en": "Explore all of Leonida (The Goodtime State)",
+            "pt": "Explore all of Leonida (The Goodtime State)"
+          },
+          "description": "Clear the fog from the whole map.",
+          "description_i18n": {
+            "en": "Clear the fog from the whole map.",
+            "pt": "Revele o mapa inteiro."
+          }
+        },
+        {
+          "key": "optional-tasks",
+          "title": "Optional tasks (100)",
+          "title_i18n": {
+            "en": "Optional tasks (100)",
+            "pt": "Optional tasks (100)"
+          },
+          "description": "Optional mission tasks across the game.",
+          "description_i18n": {
+            "en": "Optional mission tasks across the game.",
+            "pt": "Tarefas opcionais das missões ao longo do jogo."
+          }
+        },
+        {
+          "key": "reach-100-percent",
+          "title": "Reach 100% completion (A Long Road)",
+          "title_i18n": {
+            "en": "Reach 100% completion (A Long Road)",
+            "pt": "Reach 100% completion (A Long Road)"
+          },
+          "description": "Check Progress > Stats > 100% Completion after the story.",
+          "description_i18n": {
+            "en": "Check Progress > Stats > 100% Completion after the story.",
+            "pt": "Confira em Progresso > Estatísticas > 100% depois da história."
+          },
+          "details": "Everything except a few story-period optional tasks can be finished in free roam after the credits.",
+          "details_i18n": {
+            "en": "Everything except a few story-period optional tasks can be finished in free roam after the credits.",
+            "pt": "Tudo, exceto algumas tarefas opcionais do período da história, pode ser feito em modo livre depois dos créditos."
+          }
+        }
+      ]
+    }
+  ],
+  "guides": [
+    {
+      "key": "saving-and-point-of-no-return",
+      "topic": "basics",
+      "title": "Saving and the point of no return",
+      "title_i18n": {
+        "en": "Saving and the point of no return",
+        "pt": "Saves e o ponto sem volta"
+      },
+      "summary": "Missions cannot be replayed; keep manual saves.",
+      "summary_i18n": {
+        "en": "Missions cannot be replayed; keep manual saves.",
+        "pt": "Missões não podem ser repetidas; mantenha saves manuais."
+      },
+      "body": "Story missions cannot be replayed, so every choice is final on that save. Keep a manual save before each mission with a choice and before chapter ends. Tourist Trap in Chapter 1 is a point of no return: Jason's Key Lento house, his cash on hand and personal vehicles are lost, while the Criminal Profile, relationship level and BuckMe balance carry over. Before it, finish Shirley's errands, the balcony meditation and anything in the house, and move money into Family Savings. Checking Out closes Chapter 2 and the motel; have money saved first. After the credits the game returns to just before the final mission, so the ending can be replayed.",
+      "body_i18n": {
+        "en": "Story missions cannot be replayed, so every choice is final on that save. Keep a manual save before each mission with a choice and before chapter ends. Tourist Trap in Chapter 1 is a point of no return: Jason's Key Lento house, his cash on hand and personal vehicles are lost, while the Criminal Profile, relationship level and BuckMe balance carry over. Before it, finish Shirley's errands, the balcony meditation and anything in the house, and move money into Family Savings. Checking Out closes Chapter 2 and the motel; have money saved first. After the credits the game returns to just before the final mission, so the ending can be replayed.",
+        "pt": "Missões da história não podem ser repetidas, então toda escolha é definitiva naquele save. Mantenha um save manual antes de cada missão com escolha e antes do fim de cada capítulo. Tourist Trap, no Capítulo 1, é um ponto sem volta: a casa do Jason em Key Lento, o dinheiro que ele carrega e os veículos pessoais se perdem, enquanto o Perfil Criminal, o nível de relacionamento e o saldo do BuckMe continuam. Antes dela, termine os pedidos da Shirley, a meditação da varanda e o que houver na casa, e transfira dinheiro para a Family Savings. Checking Out fecha o Capítulo 2 e o motel; tenha dinheiro guardado antes. Depois dos créditos o jogo volta para logo antes da missão final, então dá para repetir o final."
+      }
+    },
+    {
+      "key": "criminal-profile-and-relationship",
+      "topic": "progression",
+      "title": "Criminal Profile, relationship and endings",
+      "title_i18n": {
+        "en": "Criminal Profile, relationship and endings",
+        "pt": "Perfil Criminal, relacionamento e finais"
+      },
+      "summary": "How your choices add up over the story.",
+      "summary_i18n": {
+        "en": "How your choices add up over the story.",
+        "pt": "Como suas escolhas se somam ao longo da história."
+      },
+      "body": "Many actions and dialogue choices move the Criminal Profile (for example toward Hardened or Restrained) and the couple's relationship level. Turn on Settings > UI > HUD Notifications > Criminal Profile to see each change; 500 of these actions unlock Actions Speak Louder. Relationship rises with time spent together and with optional errands, and drops with some choices. The finale reads the profile, the relationship level and your savings, plus the decisions made in the last missions. Guides do not agree on how many endings exist, and no trophy requires a specific one.",
+      "body_i18n": {
+        "en": "Many actions and dialogue choices move the Criminal Profile (for example toward Hardened or Restrained) and the couple's relationship level. Turn on Settings > UI > HUD Notifications > Criminal Profile to see each change; 500 of these actions unlock Actions Speak Louder. Relationship rises with time spent together and with optional errands, and drops with some choices. The finale reads the profile, the relationship level and your savings, plus the decisions made in the last missions. Guides do not agree on how many endings exist, and no trophy requires a specific one.",
+        "pt": "Muitas ações e escolhas de diálogo movem o Perfil Criminal (por exemplo para Hardened ou Restrained) e o nível de relacionamento do casal. Ative Configurações > UI > Notificações do HUD > Criminal Profile para ver cada mudança; 500 dessas ações desbloqueiam Actions Speak Louder. O relacionamento sobe com tempo juntos e com tarefas opcionais, e cai com algumas escolhas. O final leva em conta o perfil, o relacionamento e suas economias, além das decisões das últimas missões. Os guias não concordam sobre quantos finais existem, e nenhum troféu exige um final específico."
+      }
+    },
+    {
+      "key": "what-counts-toward-100",
+      "topic": "progression",
+      "title": "What counts toward 100%",
+      "title_i18n": {
+        "en": "What counts toward 100%",
+        "pt": "O que conta para os 100%"
+      },
+      "summary": "The completion checklist and what to leave for later.",
+      "summary_i18n": {
+        "en": "The completion checklist and what to leave for later.",
+        "pt": "A lista de conclusão e o que deixar para depois."
+      },
+      "body": "The 100% screen (Progress > Stats > 100% Completion) appears after the story. It asks for the whole story plus set amounts of each activity and collectible: for example 15 of 18 card sets, 100 WAiNK locations, 200 base vehicles, 15 meditations, 100 of 125 flamingos, 30 of 34 magazines, 50 Stick Ups, 34 Smash 'N' Grabs, all 39 gang operations, all 42 shooting range golds and drone trials, 300 stunts, 70 challenges, all 15 Target Decks and 100 optional tasks. Trophies are separate. Almost everything can be done in free roam after the credits; the exceptions are Chapter 1 items lost at Tourist Trap, so handle those first.",
+      "body_i18n": {
+        "en": "The 100% screen (Progress > Stats > 100% Completion) appears after the story. It asks for the whole story plus set amounts of each activity and collectible: for example 15 of 18 card sets, 100 WAiNK locations, 200 base vehicles, 15 meditations, 100 of 125 flamingos, 30 of 34 magazines, 50 Stick Ups, 34 Smash 'N' Grabs, all 39 gang operations, all 42 shooting range golds and drone trials, 300 stunts, 70 challenges, all 15 Target Decks and 100 optional tasks. Trophies are separate. Almost everything can be done in free roam after the credits; the exceptions are Chapter 1 items lost at Tourist Trap, so handle those first.",
+        "pt": "A tela de 100% (Progresso > Estatísticas > 100%) aparece depois da história. Ela pede a história inteira e quantidades fixas de cada atividade e colecionável: por exemplo 15 de 18 coleções de cartas, 100 locais do WAiNK, 200 veículos base, 15 meditações, 100 de 125 flamingos, 30 de 34 revistas, 50 Stick Ups, 34 Smash 'N' Grabs, as 39 operações de gangues, todos os 42 ouros do estande de tiro e dos drones, 300 acrobacias, 70 desafios, os 15 Target Decks e 100 tarefas opcionais. Troféus são à parte. Quase tudo pode ser feito no modo livre depois dos créditos; as exceções são os itens do Capítulo 1 perdidos em Tourist Trap, então resolva esses primeiro."
+      }
+    }
+  ],
   "trophies": [
     {
       "key": "trophy-vice-got-a-price",
