@@ -62,11 +62,30 @@ settings still need to match the deployed origin.
 
 ## Migration and rollout status
 
-`supabase/migrations/20261119120000_google_identity.sql` is **not yet applied**. No Firebase
-production configuration has been changed and production has not been migrated. The ignored
-local task environment reuses the existing Xpot Google/Firebase public client configuration
-with the owner's approval; `SUPABASE_JWT_SECRET` is still missing. Treat this
-as development work until a separate production cutover is explicitly approved by the owner.
+**Status on 2026-12-22 — cutover half done, paused by the owner.**
+
+- `supabase/migrations/20261119120000_google_identity.sql` **is applied** to the linked
+  Supabase database, which is shared with production (`supabase migration list --linked`
+  shows it on Remote; `app_users` holds the 2 legacy accounts). The date it was applied
+  was not recorded.
+- Vercel production (`skaleclub/xplore`) has `APP_ORIGIN` and the three
+  `NEXT_PUBLIC_FIREBASE_*` variables. **`SUPABASE_JWT_SECRET` is missing** there and in
+  `.env.local`. Until it is added, server-side Supabase queries cannot sign their JWT, so
+  signed-in features (library, progress, uploads) do not work in production. The restrictive
+  `google_identity_session` policies also block any old Supabase Auth token.
+- The Google Identity code was released to production on 2026-12-22 with the rest of `dev`.
+  The owner chose to ship as is because the app has little use right now. No Google sign-in
+  has happened yet (0 `app_sessions`, 0 linked `app_users`).
+- The project's current Supabase JWT signing key is ES256. Before finishing, confirm in
+  Supabase → Settings → JWT Keys that the legacy HS256 secret is still accepted (not revoked).
+
+To finish later: confirm a recent database backup; the owner adds the legacy secret to
+`.env.local` and runs `vercel env add SUPABASE_JWT_SECRET production --scope skaleclub`;
+probe it read-only (60-second HS256 JWT with `xplore_auth=google-identity-v1`, read the
+owner's `profiles` row); redeploy; smoke-test Google sign-in (check Firebase authorized
+domains include the production host), logout and a second account; then disable the
+Supabase password provider and revoke legacy sessions. Rolling back the deployment alone
+does not restore the old login, because the database is already migrated.
 
 ### Development-first checks
 
