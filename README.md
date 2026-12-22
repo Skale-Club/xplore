@@ -108,9 +108,10 @@ Configure the required values for the matching environment in Vercel. Firebase's
 
 ## Data model
 
-Migrations live in `supabase/migrations/` (applied with the Supabase CLI:
-`supabase db push --linked`). The Google Identity migration is not applied automatically;
-follow the development and production sequence in [docs/GOOGLE-IDENTITY.md](docs/GOOGLE-IDENTITY.md).
+Migrations live in `supabase/migrations/`. Development runs on the home lab database
+([docs/local-dev-database.md](docs/local-dev-database.md)); production is applied with
+`supabase db push --linked` only with the owner's OK. The Google Identity migration is
+already applied in production; finish the cutover with [docs/GOOGLE-IDENTITY.md](docs/GOOGLE-IDENTITY.md).
 
 - `games` — `id, slug, title, title_i18n, platform, cover_url, created_by`
 - `checklist_categories` — `id, game_id, title, title_i18n, order_index`
