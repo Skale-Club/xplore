@@ -19,11 +19,11 @@ Run the remote build with `vercel deploy --prod --scope skaleclub --yes` after
 the owner's release authorization, then verify the production alias and covers.
 Never upload `.worktrees`, local dependencies or environment files.
 
-The live project's public Supabase URL matched `.env.local` on November 10, 2026.
-Treat this checkout's linked database as shared with production, not an isolated
-fake-data environment, until database separation is explicitly completed. Do not
-duplicate/import production data into a supposed development copy or create a
-new Supabase project. Deployment verification must check the actual live target.
+Database separation is done (2026-12-22): development uses the home lab database
+described in `docs/local-dev-database.md`, and the Supabase project is production only.
+Never point a development checkout at it, never copy production data into development
+and never create a new Supabase project. Deployment verification must check the actual
+live target.
 
 <!-- journal-protocol:v1 -->
 ## App Journal and backlog
@@ -64,8 +64,9 @@ Xplore is a bilingual game‑completion checklist tracker (Next.js 16 + Supabase
   and pass strings to client components as props. Localizable **content** is stored in JSONB
   `*_i18n` columns and read with `pick(row.field_i18n, locale, row.field)`. New content writes
   should set both the plain fallback column and `{ [locale]: value }`.
-- **Migrations**: add SQL to `supabase/migrations/` and apply with
-  `supabase db push --linked`. Keep `src/types/supabase.ts` in sync by hand.
+- **Migrations**: add SQL to `supabase/migrations/`, apply it to the home lab development
+  database first (`docs/local-dev-database.md`), and to production with
+  `supabase db push --linked` only with the owner's OK. Keep `src/types/supabase.ts` in sync by hand.
 - **Verify before shipping**: `npx tsc --noEmit`, `npm run lint`, `npm run build` must pass.
 - **Curated game content lives in `content/games/<slug>.json`** and is synced with
   `scripts/games/sync.mjs` (npm: `games:export` / `games:import`). This is the official way
